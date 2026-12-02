@@ -1,0 +1,137 @@
+---
+title: "MI és pszichológia – 2026. nov. 23-29."
+author: "OpenAI - ChatGpt"
+date: "2026-11-30"
+temak: ["Hogyan reagálnak a generatív chatbotok az öngyilkossági és önsértési tartalmakra?", "Többfordulós biztonsági réteg generatív mentálhigiénés rendszerekhez", "A svéd pszichológusok közel harmada rendszeresen használ generatív MI-t a munkájában"]
+---
+
+**Vizsgált időszak:** 2026. november 23–29.
+
+> A válogatás az adott héten elsőként online megjelent tanulmányokra és intézményi közleményekre összpontosít. A pusztán későbbi lapszámba sorolt régebbi publikációkat, valamint a korábbi szemlékben már szereplő híreket nem vettem fel.
+
+## Nemzetközi hírek
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 23–29.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">5 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#hogyan-reagálnak-a-generatív-chatbotok-az-öngyilkossági-és-önsértési-tartalmakra">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Szisztematikus áttekintés</span></span>
+<span class="emi-ig-adat">29</span>
+<span class="emi-ig-adat-cimke">vizsgálat (16 lektorált, 13 preprint)</span>
+<span class="emi-ig-tetel-cim">JMIR: chatbotok válaszai öngyilkossági és önsértési tartalmakra</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#többfordulós-biztonsági-réteg-generatív-mentálhigiénés-rendszerekhez">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Módszertani tanulmány</span></span>
+<span class="emi-ig-adat">0,92</span>
+<span class="emi-ig-adat-cimke">érzékenység a többfordulós párbeszédeken</span>
+<span class="emi-ig-tetel-cim">npj Digital Medicine: többfordulós biztonsági réteg mentálhigiénés MI-hez</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#a-svéd-pszichológusok-közel-harmada-rendszeresen-használ-generatív-mi-t-a-munkájában">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Kérdőíves felmérés</span></span>
+<span class="emi-ig-adat">30,5%</span>
+<span class="emi-ig-adat-cimke">naponta vagy hetente használ generatív MI-t</span>
+<span class="emi-ig-tetel-cim">JMIR Mental Health: a svéd pszichológusok közel harmada rendszeres MI-használó</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#nagy-áttekintés-az-llm-alapú-mentálhigiénés-eszközök-ígéretesek-de-a-klinikai-bizonyíték-még-gyenge">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Feltérképező áttekintés</span></span>
+<span class="emi-ig-adat">241</span>
+<span class="emi-ig-adat-cimke">bevont publikáció az LLM-alapú eszközökről</span>
+<span class="emi-ig-tetel-cim">JMIR Mental Health: ígéretes LLM-eszközök, gyenge klinikai bizonyíték</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#a-generatív-mi-egyszerre-támogathatja-és-gyengítheti-a-kritikai-gondolkodást">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Keresztmetszeti tanulmány</span></span>
+<span class="emi-ig-adat">378</span>
+<span class="emi-ig-adat-cimke">kínai egyetemi hallgató önbeszámolója</span>
+<span class="emi-ig-tetel-cim">Frontiers in Psychology: az MI támogathatja és gyengítheti a kritikai gondolkodást</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az empatikusnak hangzó chatbotválasz nem jelent automatikusan megfelelő kockázatkezelést, a pszichológusok MI-használata pedig gyorsabban terjed, mint a képzés és a szabályozás.</p>
+</figure>
+```
+
+### 1. Hogyan reagálnak a generatív chatbotok az öngyilkossági és önsértési tartalmakra?
+
+**Típus:** lektorált szisztematikus áttekintés  
+**Megjelenés:** 2026. november 26., *Journal of Medical Internet Research*
+
+A 29 vizsgálatot — 16 lektorált tanulmányt és 13 preprintet — feldolgozó áttekintés szerint a chatbotok gyakran megfelelő érzelmi megerősítést adnak, válaszaik azonban sokszor általánosak, és ritkán végeznek következetes kockázatfelmérést. Különösen a közvetett vagy közepes súlyosságú jelzéseknél fordult elő, hogy a rendszerek nem ismerték fel a veszélyt, illetve csak több beszélgetési forduló után ajánlottak sürgősségi segítséget. A nyíltan káros válaszok szokványos használat mellett ritkák voltak, biztonsági korlátokat megkerülő promptok esetén viszont lényegesen gyakoribbá váltak.
+
+**Miért fontos?** Ez a szerzők szerint az első átfogó összegzés arról, mennyire biztonságosan kezelik a generatív chatbotok az öngyilkossági és önsértési közléseket. Az eredmények arra utalnak, hogy az empatikus hangnem önmagában nem helyettesíti a strukturált kockázatfelmérést és a megfelelő időben történő szakellátási továbbirányítást.
+
+**Korlátok:** A bevont kutatások jelentős része preprint volt; a módszerek és mérőszámok erősen eltértek. A legtöbb vizsgálat mesterséges, egyfordulós promptokat használt, ezért az eredményekből nem lehet következtetni a chatbotok valós klinikai hatására vagy a segítséget kérők későbbi kimeneteleire. A gyors modellfrissítések miatt az egyes termékekre vonatkozó eredmények hamar elavulhatnak.
+
+[Az eredeti tanulmány (JMIR)](https://doi.org/10.2196/103517)
+
+---
+
+### 2. Többfordulós biztonsági réteg generatív mentálhigiénés rendszerekhez
+
+**Típus:** lektorált eredeti módszertani tanulmány  
+**Megjelenés:** 2026. november 27., *npj Digital Medicine*
+
+A kutatók olyan, a nyelvi modelltől elkülönített biztonsági architektúrát mutattak be, amely a beszélgetés teljes előzményét figyelembe vevő kockázatosztályozást, külön ellenőrző lépést és protokollal vezérelt válaszgenerálást kapcsol össze. Szintetikus, valós elbeszélések alapján összeállított többfordulós párbeszédeken, GPT-5-chat és Qwen3.5-27B modellekkel a rendszer 0,92-es érzékenységet és 0,85-ös specificitást ért el. A pszichológus értékelők szerint a megfelelő kríziseszkaláció aránya modelltől és helyzettől függően 25,6–59,2 százalékponttal javult.
+
+**Miért fontos?** A legtöbb jelenlegi biztonsági teszt egyetlen felhasználói üzenetet vizsgál, miközben a pszichológiai kockázat gyakran csak fokozatosan, több beszélgetési forduló során válik felismerhetővé. A külső biztonsági réteg elvileg anélkül frissíthető és auditálható, hogy magát az alapmodellt újra kellene tanítani.
+
+**Korlátok:** A vizsgálat szintetikus párbeszédeken és mindössze két válaszmodellen történt; nem vizsgálták valós felhasználók klinikai kimeneteleit vagy a hosszabb távú, több alkalmon átívelő beszélgetéseket. A szerzők többsége a rendszert fejlesztő Sword Health munkatársa, ezért a független reprodukció különösen fontos.
+
+[Az eredeti tanulmány (npj Digital Medicine)](https://doi.org/10.1038/s41746-026-03510-8)
+
+---
+
+### 3. A svéd pszichológusok közel harmada rendszeresen használ generatív MI-t a munkájában
+
+**Típus:** lektorált, keresztmetszeti kérdőíves tanulmány  
+**Megjelenés:** 2026. november 26., *JMIR Mental Health*
+
+Az országos felmérésbe 1077 svéd pszichológust és mesterszakos pszichológushallgatót vontak be. A szakmai használatra vonatkozó kérdésre válaszolók 30,5%-a naponta vagy hetente alkalmazott generatív MI-t; elsősorban információkeresésre, tanulásra és tényellenőrzésre, de dokumentációs, pszichoedukációs és kezeléstervezési alkalmazások is megjelentek. A válaszadók 44,6%-a találkozott már olyan pácienssel vagy klienssel, aki mentális egészségi célból használt generatív MI-t.
+
+**Miért fontos?** A felmérés azt jelzi, hogy az MI már a formális klinikai integráció előtt bekerült a pszichológusi gyakorlatba. A használat legerősebb előrejelzője a kíváncsiság és a várt teljesítményjavulás volt, miközben az MI-specifikus önértékelt kompetencia elmaradt az általános digitális kompetenciától. Ez képzési, adatvédelmi és szakmai felelősségi kérdéseket vet fel.
+
+**Korlátok:** A keresztmetszeti, önbeszámolós kutatás nem mutat oksági kapcsolatot, és nem ellenőrizte a bejelentett használatot vagy annak szakmai minőségét. Az önkéntes svéd minta nem feltétlenül reprezentálja sem az ország teljes pszichológustársadalmát, sem más országok gyakorlatát.
+
+[Az eredeti tanulmány (JMIR Mental Health)](https://doi.org/10.2196/107511)
+
+---
+
+### 4. Nagy áttekintés: az LLM-alapú mentálhigiénés eszközök ígéretesek, de a klinikai bizonyíték még gyenge
+
+**Típus:** lektorált feltérképező áttekintés  
+**Megjelenés:** 2026. november 27., *JMIR Mental Health*
+
+A szerzők 792 egyedi találatból 241 publikációt vontak be az LLM-ek mentális egészségügyi alkalmazásairól. A randomizált vizsgálatok általában szerény vagy statisztikailag nem egyértelmű csoportközi hatásokat mutattak, miközben a kontrollcsoport nélküli kutatások nagyobb javulásokról számoltak be — ezekből azonban nem állapítható meg, hogy a változást maga az MI okozta. Az áttekintés szerint a bizalom, az MI-szerzőség feltüntetése és az emberi munkafolyamatba való beillesztés érdemben befolyásolhatja az eszközök megítélését és hatását.
+
+**Miért fontos?** A 241 publikáció együttes képe lehűti a túlzó várakozásokat: sok prototípus technikailag meggyőző, de jóval kevesebb bizonyíték áll rendelkezésre a tartós klinikai eredményességről, a biztonságról és a rutinszerű ellátásban való használhatóságról.
+
+**Korlátok:** Ez feltérképező, nem pedig kvantitatív metaanalízis; a bevont források között preprintek és nagyon eltérő módszertani minőségű kutatások is szerepeltek. A heterogén beavatkozások és kimenetek miatt általános hatásnagyság nem adható meg, és az áttekintés önmagában nem bizonyítja egyik alkalmazás klinikai hatékonyságát sem.
+
+[Az eredeti tanulmány (JMIR Mental Health)](https://doi.org/10.2196/101785)
+
+---
+
+### 5. A generatív MI egyszerre támogathatja és gyengítheti a kritikai gondolkodást
+
+**Típus:** lektorált, keresztmetszeti tanulmány  
+**Megjelenés:** 2026. november 26., *Frontiers in Psychology*
+
+A kutatás 378, tíz kínai egyetemen tanuló hallgató önbeszámolós adatait elemezte strukturális egyenletmodellezéssel. A gyakoribb generatív-MI-használat egyrészt erősebb önszabályozott tanulással, másrészt nagyobb kognitív tehermentesítéssel — a gondolkodási feladatok MI-re bízásával — járt együtt. Az előbbi pozitív, az utóbbi negatív kapcsolatot mutatott az önértékelt kritikai gondolkodással; a két közvetett út nagyjából kioltotta egymást, így közvetlen összefüggést nem találtak.
+
+**Miért fontos?** Az eredmény árnyaltabb annál az állításnál, hogy az MI önmagában „javítja” vagy „rontja” a gondolkodást. A kapcsolat inkább attól függhet, hogy a hallgató visszajelző és önellenőrző eszközként használja-e, vagy átadja neki a lényegi gondolkodási műveleteket.
+
+**Korlátok:** A keresztmetszeti modell csak együttjárásokat mutat, oksági irányt nem. A kritikai gondolkodást nem objektív teljesítményteszttel, hanem önbeszámolóval mérték, a minta pedig egyetlen kínai tartomány egyetemeire korlátozódott.
+
+[Az eredeti tanulmány (Frontiers in Psychology)](https://doi.org/10.3389/fpsyg.2026.1999067)
+
+## Magyar vonatkozású hírek
+
+A vizsgált héten nem találtam olyan új, ellenőrizhető magyar lektorált tanulmányt, preprintet vagy közvetlenül releváns intézményi hírt, amely kifejezetten az MI és a pszichológia metszetéhez tartozott volna. A korábban megjelent magyar kutatásokat nem ismételtem meg, az általános egészségügyi, oktatási vagy vállalati MI-híreket pedig nem vettem fel pusztán távoli pszichológiai kapcsolat alapján.
+
+## Rövid összkép
+
+A hét legerősebb témája a mentálhigiénés chatbotok biztonsága volt. Az összesített bizonyíték szerint az empatikusnak hangzó válasz nem jelent automatikusan megfelelő kockázatkezelést, különösen közvetett krízisjelzéseknél. Az új többfordulós biztonsági architektúra ígéretes technikai irány, de valós klinikai környezetben még nem igazolt. Eközben a pszichológusok tényleges MI-használata már gyorsabban terjed, mint az ehhez szükséges képzés, ellenőrzési rendszer és szakmai szabályozás.

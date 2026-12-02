@@ -1,0 +1,745 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. december 2."
+author: "OpenAI - ChatGpt"
+date: "2026-12-02"
+temak: ["Amazon Ergo: új, gyors és kedvező árú nyílt súlyú frontier-modell jelent meg", "AWS Greenlight: matematikailag ellenőrizhető működési korlátokat kapnak az autonóm MI-ügynökök", "OpenAI és AWS: 25 millió dolláros támogatási kerettel erősítenék a kritikus infrastruktúrák kibervédelmét"]
+---
+
+**Hírlezárás:** 2026. december 2., 09:43 (CET)  
+**Vizsgált időszak:** elsősorban 2026. december 1–2.  
+**Tartalom:** 7 nemzetközi hír és 4 magyar vonatkozás.  
+**Kiemelt témák:** nyílt súlyú frontier-modellek, autonóm MI-ügynökök, matematikailag ellenőrizhető biztonság, adatszuverenitás, kiberbiztonság és európai MI-szabályozás.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+December második napjának meghatározó fejleményei az Amazon AWS re:Invent és az NVIDIA washingtoni GTC konferenciájához kapcsolódnak. Mindkét vállalat jelentős modell-, hardver- és infrastruktúra-fejlesztéseket jelentett be.
+
+**A nap legfontosabb hírei:**
+
+- Az Amazon bemutatta Ergo nevű nyílt súlyú frontier-modelljét, amely kedvező árazással és kiemelkedő válaszadási sebességgel lép piacra.
+- Az AWS Greenlight matematikai módszerekkel ellenőrizhető működési korlátokat biztosít az autonóm MI-ügynökök számára.
+- Az OpenAI és az Amazon kibővítette kiberbiztonsági és vállalati együttműködését.
+- Az Anthropic Claude modelljei első alkalommal válhatnak elérhetővé vállalati tulajdonú adatközpontokban, az AWS által üzemeltetett infrastruktúrán.
+- Az NVIDIA bejelentette a Nemotron 4 modellcsaládot, új robotikai modelleket és a Cerebrasszal kötött stratégiai együttműködését.
+- Kanada kormányzati hálózatait feltételezhetően MI-vel támogatott kibertámadás érte, amelynek során jelentős mennyiségű dokumentum került illetéktelen kezekbe.
+- A Cursor programozási környezet Grok Build néven folytatja működését.
+- Brüsszelben megtárgyalták az emberi kontroll megőrzésére irányuló magyar MI-szabályozási kezdeményezést.
+- Ma lejár az MI-generált tartalmak géppel felismerhető jelölésére vonatkozó uniós átmeneti időszak.
+
+**A nap fő üzenete:** a mesterséges intelligencia képességeinek növelése mellett egyre nagyobb stratégiai jelentőséget kap az autonóm rendszerek ellenőrizhetősége, a működtetési költségek csökkentése és az érzékeny adatok feletti kontroll.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 2.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#amazon-ergo-új-gyors-és-kedvező-árú-nyílt-súlyú-frontier-modell-jelent-meg">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Nyílt súlyú modell</span></span>
+<span class="emi-ig-adat">2200 token/s</span>
+<span class="emi-ig-adat-cimke">a Turbo üzemmód maximális válaszgenerálási sebessége</span>
+<span class="emi-ig-tetel-cim">Amazon Ergo: gyors, kedvező árú nyílt súlyú frontier-modell</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#aws-greenlight-matematikailag-ellenőrizhető-működési-korlátokat-kapnak-az-autonóm-mi-ügynökök">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">MI-biztonság</span></span>
+<span class="emi-ig-adat">Greenlight</span>
+<span class="emi-ig-adat-cimke">formálisan ellenőrzött működési szabályok MI-ügynököknek</span>
+<span class="emi-ig-tetel-cim">AWS Greenlight: matematikailag ellenőrizhető korlátok az MI-ügynököknek</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#openai-és-aws-25-millió-dolláros-támogatási-kerettel-erősítenék-a-kritikus-infrastruktúrák-kibervédelmét">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Kiberbiztonság</span></span>
+<span class="emi-ig-adat">25 M USD</span>
+<span class="emi-ig-adat-cimke">legfeljebb ennyi AWS-kredit a kibervédelem támogatására</span>
+<span class="emi-ig-tetel-cim">OpenAI és AWS: támogatási keret a kritikus infrastruktúrák kibervédelmére</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#anthropic-a-claude-első-alkalommal-válhat-elérhetővé-vállalati-tulajdonú-adatközpontokban">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Szuverén MI</span></span>
+<span class="emi-ig-adat">AI Factories</span>
+<span class="emi-ig-adat-cimke">ügyféltulajdonú adatközpontban futó, AWS által kezelt MI</span>
+<span class="emi-ig-tetel-cim">Anthropic és AWS: Claude ügyféltulajdonú adatközpontokban</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#nvidia-új-nyílt-modellek-fejlettebb-robotikai-rendszerek-és-stratégiai-együttműködés-a-cerebrasszal">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Nyílt modellek</span></span>
+<span class="emi-ig-adat">Nemotron 4</span>
+<span class="emi-ig-adat-cimke">várhatóan 2027 elején megjelenő modellcsalád</span>
+<span class="emi-ig-tetel-cim">NVIDIA: új nyílt modellek, robotika és együttműködés a Cerebrasszal</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#kanada-jelentős-adatvédelmi-incidens-történt-egy-feltételezhetően-mi-vel-támogatott-kibertámadás-során">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Állami kiberbiztonság</span></span>
+<span class="emi-ig-adat">125 000</span>
+<span class="emi-ig-adat-cimke">kompromittálódott kormányzati dokumentum</span>
+<span class="emi-ig-tetel-cim">Kanada: adatlopás egy feltételezhetően MI-vel támogatott támadásban</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#a-cursor-grok-build-néven-folytatja-működését-tovább-koncentrálódik-az-autonóm-programozási-mi-piaca">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">Autonóm programozás</span></span>
+<span class="emi-ig-adat">Grok Build</span>
+<span class="emi-ig-adat-cimke">a Cursor asztali alkalmazás új neve</span>
+<span class="emi-ig-tetel-cim">Cursor: Grok Build néven folytatódik az MI-alapú fejlesztői környezet</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI-képességek növelése mellett egyre nagyobb stratégiai jelentőséget kap az autonóm rendszerek ellenőrizhetősége, a működtetési költség és az érzékeny adatok feletti kontroll.</p>
+</figure>
+```
+
+## 1. Amazon Ergo: új, gyors és kedvező árú nyílt súlyú frontier-modell jelent meg
+
+**Dátum:** 2026. december 1.  
+**Kategória:** nagy nyelvi modellek, autonóm programozás, modellverseny  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Amazon az AWS re:Invent konferencián bemutatta **Amazon Ergo** nevű új, nyílt súlyú mesterségesintelligencia-modelljét.
+
+A fejlesztést elsősorban összetett programozási feladatokra, vállalati munkafolyamatokra és autonóm MI-ügynökök működtetésére optimalizálták.
+
+Az Ergo egyik legfontosabb versenyelőnye a modellarchitektúra, a saját fejlesztésű Trainium hardver és a futtatási szoftver együttes optimalizálása.
+
+### A modell fontosabb jellemzői
+
+| Mutató | Bejelentett érték |
+|---|---:|
+| Normál válaszgenerálási sebesség | Több mint 400 token/másodperc |
+| Turbo üzemmód maximális sebessége | 2200 token/másodperc |
+| Bemeneti tokenek ára | 1 USD / millió token |
+| Kimeneti tokenek ára | 3 USD / millió token |
+| Modellhozzáférés | Nyílt súlyok |
+| Fő alkalmazási terület | Programozás és autonóm ügynökök |
+
+Az Amazon szerint az Ergo a vállalat által közölt hét programozási benchmark mindegyikében első helyen végzett a vizsgált amerikai nyílt súlyú modellek között.
+
+**Források:**
+
+[Amazon – Introducing Amazon Ergo, hivatalos modellbejelentés](https://www.aboutamazon.com/amazon-ergo)
+
+[Reuters – Amazon unveils new open-weight AI model, faster chip at annual conference](https://www.investing.com/news/stock-market-news/amazon-unveils-new-openweight-ai-model-faster-chip-at-annual-conference-5059340)
+
+### Új MI-gyorsító is érkezik
+
+Az Amazon bemutatta a Trainium3SR rendszert is, amely a meglévő Trainium3 processzort egy speciális, SRAM-alapú gyorsítóval egészíti ki.
+
+A technológia célja a már betanított modellek válaszgenerálásának felgyorsítása.
+
+[Amazon – Trainium3SR, Trainium4 és további hardverfejlesztések](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+
+### Miért lényeges?
+
+Az Amazon ezzel közvetlenebb versenytársa lehet az OpenAI, az Anthropic és a vezető kínai modellfejlesztők szolgáltatásainak.
+
+A vállalati MI-alkalmazásoknál egyre fontosabb, hogy egy rendszer milyen gyorsan és milyen költséggel képes végrehajtani egy teljes munkafolyamatot.
+
+A nyílt modellsúlyok emellett lehetőséget biztosítanak a saját infrastruktúrán történő futtatásra és a modell testreszabására.
+
+**Fontos:** a sebesség- és benchmarkadatok az Amazon saját méréseiből származnak. A Turbo üzemmód korlátozott előzetes hozzáférésben érhető el, árazása még nem ismert. Az Ergo saját felhasználási feltételekkel rendelkező nyílt súlyú modell, nem korlátozásmentes nyílt forráskódú rendszer.
+
+---
+
+## 2. AWS Greenlight: matematikailag ellenőrizhető működési korlátokat kapnak az autonóm MI-ügynökök
+
+**Dátum:** december 1.  
+**Kategória:** MI-biztonság, formális ellenőrzés, vállalati automatizáció  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Amazon Web Services bemutatta **AWS Greenlight** nevű új szolgáltatását, amely az autonóm MI-ügynökök műveleteinek ellenőrzésére alkalmaz matematikai következtetési és formális verifikációs módszereket.
+
+A rendszer egyik legfontosabb újítása, hogy a működési szabályokat nem kizárólag természetes nyelvű utasításként adja át a modellnek.
+
+A jóváhagyott szabályokat az MI-ügynöktől elkülönített ellenőrzési réteg érvényesíti.
+
+### A Greenlight működésének főbb elemei
+
+- A vállalati szabályzatokból és munkafolyamatokból ellenőrizhető szabályokat készít.
+- Felismerheti az egymásnak ellentmondó előírásokat.
+- Vizsgálhatja a hozzáférési jogosultságok nem kívánt kombinációit.
+- Az ügynök műveleteit végrehajtás előtt ellenőrizheti.
+- Az új feladatok és adatforrások megjelenésekor további szabályokat javasolhat.
+
+A szolgáltatás előzetes hozzáférésben már használható többek között a Kiro, a Claude Code és a Codex fejlesztői környezetekhez kapcsolódóan.
+
+Az európai AWS-régiók közül Frankfurtban, Írországban és Stockholmban is elérhető az előzetes változat.
+
+**Források:**
+
+[AWS – AWS Greenlight Preview, hivatalos szolgáltatásbejelentés](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/)
+
+[Amazon – AWS Greenlight lets organizations trust AI agents with their most complex work](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents)
+
+### Miért lényeges?
+
+Ez a nap egyik legfontosabb technológiai fejleménye.
+
+A jelenlegi MI-modellek esetében egy szöveges utasítás vagy biztonsági prompt önmagában nem feltétlenül garantálja, hogy az ügynök minden körülmények között betartja a vállalati előírásokat.
+
+Egy külső, determinisztikus ellenőrzési réteg ezzel szemben megakadályozhat bizonyos nem engedélyezett műveleteket, függetlenül a modell által előállított választól.
+
+Ez különösen fontos lehet a pénzügyi tranzakciók, egészségügyi adatkezelés, vállalati jogosultságok és közigazgatási munkafolyamatok automatizálásában.
+
+**A fő tanulság:** az autonóm MI-rendszerek biztonságát egyre inkább a köréjük épített ellenőrzési architektúra határozhatja meg.
+
+**Fontos:** a matematikai ellenőrzés a megfelelően formalizált szabályokra és az ellenőrzött műveletekre vonatkozik. Nem bizonyítja automatikusan a teljes MI-rendszer hibamentességét vagy valamennyi lehetséges kockázat kizárását.
+
+---
+
+## 3. OpenAI és AWS: 25 millió dolláros támogatási kerettel erősítenék a kritikus infrastruktúrák kibervédelmét
+
+**Dátum:** december 1.  
+**Kategória:** MI-kiberbiztonság, vállalati integráció, kritikus infrastruktúra  
+**Jelentőség:** 🔴 KIEMELT
+
+Az OpenAI és az Amazon Web Services kibővítette stratégiai együttműködését.
+
+A megállapodás keretében a jogosult vállalati ügyfelek az Amazon Bedrock szolgáltatáson keresztül is hozzáférhetnek az OpenAI fejlett kiberbiztonsági modelljeihez.
+
+A kezdeményezés célja a vállalati rendszerek sérülékenységeinek azonosítása, a biztonsági ellenőrzések támogatása és az MI-alapú védekezés fejlesztése.
+
+### A bejelentés főbb elemei
+
+| Terület | Újdonság |
+|---|---|
+| GPT-6 Cyber | Hozzáférés jogosult AWS-ügyfelek számára |
+| Daybreak program | MI-vel támogatott kibervédelmi vizsgálatok |
+| Bedrock Managed Agents | Hosszabb munkafolyamatokat támogató ügynökök |
+| Közös mérnöki program | Vállalati MI-integráció támogatása |
+| Teljes támogatási keret | Legfeljebb 25 millió USD |
+| Egy vállalatra jutó támogatás | Legfeljebb 50 000 USD |
+
+A támogatás elsősorban az alapvető szolgáltatásokat biztosító szervezeteket célozza, többek között az egészségügyben, energetikában, vízellátásban és pénzügyi szektorban.
+
+**Források:**
+
+[OpenAI – OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026/)
+
+[The Indian Express – OpenAI brings GPT-6 Cyber to Amazon Bedrock](https://indianexpress.com/article/technology/artificial-intelligence/openai-brings-gpt-6-cyber-to-amazon-bedrock-sam-altman-10987387/)
+
+### Miért lényeges?
+
+Az MI-kiberbiztonságban egyre fontosabbá válik, hogy a védekező szervezetek ugyanolyan fejlett technológiákhoz férjenek hozzá, mint amelyekkel a potenciális támadók felgyorsíthatják tevékenységüket.
+
+A vállalati integráció megkönnyítheti, hogy a biztonsági szakemberek saját informatikai környezetükben alkalmazzák a fejlett modelleket.
+
+**Magyar vonatkozás:** a hazai bankok, közintézmények, energetikai vállalatok és egészségügyi szolgáltatók számára is stratégiai jelentőségű lehet az MI-alapú kibervédelmi kompetenciák fejlesztése.
+
+**Fontos:** a támogatási összegek AWS-kreditek, nem közvetlen készpénztámogatások. A program meghatározott jogosultsági feltételekhez kötött; a magyar szervezetek konkrét részvételi lehetőségeit külön kell ellenőrizni.
+
+---
+
+## 4. Anthropic: a Claude első alkalommal válhat elérhetővé vállalati tulajdonú adatközpontokban
+
+**Dátum:** december 1.  
+**Kategória:** szuverén MI, vállalati adatbiztonság, helyi infrastruktúra  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Anthropic és az AWS bejelentette, hogy a Claude modelljei az AWS AI Factories szolgáltatásán keresztül ügyféltulajdonú adatközpontokban is működtethetők lesznek.
+
+Az infrastruktúrát fizikailag az ügyfél telephelyén helyezik el, miközben annak működtetését az AWS biztosítja.
+
+Ez olyan szervezetek számára lehet különösen érdekes, amelyek érzékeny adataikat nem szeretnék hagyományos, megosztott felhőinfrastruktúrán feldolgozni.
+
+Az együttműködés az Amazon Bedrock rendszerébe integrált Claude-ügynökök vállalati alkalmazására is kiterjed.
+
+**Forrás:**
+
+[TechCrunch – AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
+
+### Miért lényeges?
+
+A fejlett, zárt súlyú MI-modellek egyik fontos vállalati alkalmazási korlátja eddig az volt, hogy működtetésük jellemzően külső szolgáltatói infrastruktúrához kapcsolódott.
+
+A helyi telepítési lehetőség csökkentheti ezt az akadályt, és olyan ágazatokban is megkönnyítheti a fejlett MI használatát, ahol szigorú adatkezelési követelmények érvényesek.
+
+Különösen fontos alkalmazási területek lehetnek:
+
+- Pénzügyi szolgáltatások.
+- Egészségügyi kutatás.
+- Gyógyszeripar.
+- Közigazgatás.
+- Kritikus infrastruktúrák.
+- Bizalmas ipari fejlesztések.
+
+**Fontos:** ez nem jelenti a Claude modellsúlyainak nyilvánosságra hozatalát vagy a modell teljesen önálló, szolgáltatófüggetlen futtatását. A bejelentett megoldás továbbra is az AWS által kezelt infrastruktúrára épül.
+
+---
+
+## 5. NVIDIA: új nyílt modellek, fejlettebb robotikai rendszerek és stratégiai együttműködés a Cerebrasszal
+
+**Dátum:** december 1.  
+**Kategória:** nyílt súlyú modellek, fizikai MI, robotika, félvezetőipar  
+**Jelentőség:** 🔴 KIEMELT
+
+Az NVIDIA a washingtoni GTC konferencián átfogó modell- és infrastruktúra-fejlesztési programot jelentett be.
+
+A következő generációs **Nemotron 4** modellcsalád első tagja, a Nemotron 4 Super várhatóan 2027 elején jelenik meg.
+
+A vállalat elsősorban vállalati tudásfeldolgozásra, összetett programozási feladatokra és autonóm MI-ügynökök működtetésére optimalizálja a rendszert.
+
+### A bejelentett modellek és fejlesztések
+
+| Modell vagy rendszer | Fő alkalmazási terület |
+|---|---|
+| Nemotron 4 Super | Vállalati ügynökök és programozás |
+| Nemotron 3.5 Decision | Gyors, strukturált döntési feladatok |
+| Kumo | Táblázatos adatok és előrejelzések |
+| GR00T 2 | Robotikai tanulás és összetett fizikai feladatok |
+| Alpamayo 2 Edge | Autonóm ipari és mobil rendszerek |
+| CodonFM 5B | Biológiai és terápiás kutatások |
+| Model Risk Bench | Vállalati modellkockázatok értékelése |
+
+Az NVIDIA szerint a Nemotron 4 Super architektúrája a modell kategóriájában jelentős válaszgenerálási hatékonyságot biztosíthat.
+
+**Forrás:**
+
+[NVIDIA – NVIDIA Open Models Advance Frontier for Enterprises and Industries](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries)
+
+### NVIDIA–Cerebras: új hardverarchitektúra az MI-ügynökök gyorsítására
+
+Az NVIDIA többéves stratégiai együttműködést jelentett be a Cerebrasszal.
+
+A megközelítés különválasztja a bemeneti információk feldolgozását és a válasz tokenenkénti előállítását.
+
+A kezdeti konfigurációban az NVIDIA rendszerei a bemenet feldolgozását, míg a Cerebras gyorsítói a válaszgenerálást támogatják.
+
+[NVIDIA – Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference)
+
+### Miért lényeges?
+
+A mesterséges intelligencia hardverpiacán egyre fontosabbá válik a különböző feladatokra optimalizált számítási rendszerek együttműködése.
+
+Egy hosszabb autonóm munkafolyamat során az MI-modellek rendkívül nagy mennyiségű információt dolgozhatnak fel és generálhatnak.
+
+A gyorsabb és energiahatékonyabb inferencia jelentősen befolyásolhatja az ilyen rendszerek gazdaságosságát.
+
+A robotikai és biológiai modellek megjelenése emellett azt jelzi, hogy az NVIDIA egyre inkább teljes körű, iparág-specifikus MI-ökoszisztéma kialakítására törekszik.
+
+**Fontos:** a Nemotron 4 Super egyelőre bejelentett, később megjelenő modell. A fejlesztő teljesítményállításait független tesztekkel is szükséges ellenőrizni.
+
+---
+
+## 6. Kanada: jelentős adatvédelmi incidens történt egy feltételezhetően MI-vel támogatott kibertámadás során
+
+**Első hivatalos közlés:** november 30.  
+**Új részletek:** december 1–2.  
+**Kategória:** MI-kiberbiztonság, állami infrastruktúra, adatvédelem  
+**Jelentőség:** 🔴 KIEMELT
+
+A kanadai kormány megerősítette, hogy az elmúlt hetekben jogosulatlan tevékenységet észleltek kormányzati informatikai hálózatokon.
+
+A hatóságok szerint a támadók feltehetően mesterséges intelligenciával támogatott eszközöket alkalmaztak.
+
+Az Associated Press újabb beszámolója szerint a külügyminisztérium exportengedélyezési rendszerét érintő incidensben jelentős mennyiségű dokumentum kompromittálódott.
+
+### Az incidens eddig ismert adatai
+
+| Mutató | Közölt adat |
+|---|---:|
+| Kompromittálódott dokumentumok | Körülbelül 125 000 |
+| Érintett személyek és szervezetek | Körülbelül 4600 |
+| Az exportengedélyezési incidens észlelése | November 25. |
+| A rendszer helyreállítása | November 28. |
+
+A kanadai kormány arra is figyelmeztetett, hogy egyes nyilvános digitális szolgáltatásokat átmenetileg elérhetetlenné tehetnek a szükséges biztonsági frissítések végrehajtása érdekében.
+
+**Források:**
+
+[Kanada kormánya – Hivatalos közlemény a kormányzati hálózatokat érintő kibervédelmi incidensről](https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html)
+
+[Associated Press – Canada confirms government data stolen in cyberattack as Carney warns of AI threat](https://apnews.com/article/4cc18333bebf1a7a27f72a5de243c35c)
+
+[Canadian Centre for Cyber Security – Cyber threat actors increasingly use automated and AI-enabled tools in cyber attacks](https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks)
+
+### Miért lényeges?
+
+A kanadai incidens az elmúlt hetekben nyilvánosságra került európai és brit esetek mellett újabb figyelmeztetés arra, hogy az MI-vel támogatott kibertámadások gyakorlati következményekkel járhatnak.
+
+A támadások automatizálása csökkentheti azt az időt, amely a sérülékenységek felfedezése és kihasználása között rendelkezésre áll.
+
+A magyar közintézmények számára ezért különösen fontos a gyors biztonsági frissítés, a rendszeres sérülékenységvizsgálat, a megfelelő jogosultságkezelés és az incidenskezelési felkészültség.
+
+**Fontos:** az adatvédelmi incidens megtörténtét megerősítették, de a támadók kiléte, az MI alkalmazásának pontos szerepe és az egyéb nemzetközi incidensekkel való esetleges kapcsolat továbbra is vizsgálat alatt áll.
+
+---
+
+## 7. A Cursor Grok Build néven folytatja működését – tovább koncentrálódik az autonóm programozási MI piaca
+
+**Eredeti bejelentés:** november 30.  
+**Friss szakmai visszhang:** december 1.  
+**Kategória:** autonóm programozás, MI-ügynökök, technológiai verseny  
+**Jelentőség:** 🟠 FONTOS
+
+A Cursor népszerű MI-alapú fejlesztői környezetet a Grok termékcsaládba integrálták.
+
+A vállalat hivatalos bejelentése szerint a Cursor asztali alkalmazása a továbbiakban **Grok Build** néven működik.
+
+A meglévő programozási környezet, az ügynökmunkamenetek és a külső szolgáltatók modelljeinek támogatása a közlés szerint megmarad.
+
+Az új fejlesztések egyike a párhuzamosan működő MI-ügynökök kezelését megkönnyítő felület, amely jelenleg nyílt bétaállapotban érhető el.
+
+### Fontosabb változások
+
+- A Cursor asztali alkalmazás Grok Build néven folytatódik.
+- A terminálalapú programozási eszköz integrálja a Cursor ügynökarchitektúráját.
+- Megmarad a külső MI-modellek támogatása.
+- December 7-től a kapcsolódó alkalmazásokban az @Cursor helyett az @Build megjelölést kell használni.
+
+**Forrás:**
+
+[Grok – Cursor is now Grok Build, hivatalos termékbejelentés](https://grok.com/news/cursor-is-now-grok-build)
+
+### Miért lényeges?
+
+Az autonóm MI-alapú szoftverfejlesztés egyre koncentráltabb versenypiaccá válik.
+
+Az OpenAI Codex, az Anthropic Claude Code, a Google fejlesztői eszközei, az Amazon Kiro és a Grok Build egyaránt a teljes fejlesztési munkafolyamat automatizálására törekszik.
+
+A következő időszakban a modellek programozási teljesítménye mellett felértékelődhet az ügynökök koordinálása, a verziókezelés, a hosszabb feladatok végrehajtása és a vállalati fejlesztőrendszerek integrációja.
+
+**Fontos:** a már meglévő funkciók megtartására vonatkozó állítások vállalati közlésből származnak. A hosszabb távú termék- és árazási stratégia változhat.
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 2.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#brüsszelben-tárgyalták-az-emberi-kontroll-megőrzésére-irányuló-magyar-mi-szabályozási-kezdeményezést">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">MI-szabályozás</span></span>
+<span class="emi-ig-adat">Brüsszel</span>
+<span class="emi-ig-adat-cimke">uniós távközlési miniszteri tanácskozás, dec. 1.</span>
+<span class="emi-ig-tetel-cim">Tanács Zoltán: Brüsszelben tárgyalták a magyar MI-biztonsági javaslatot</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#eu-ai-act-ma-lejár-az-mi-generált-tartalmak-technikai-jelölésére-vonatkozó-átmeneti-időszak">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">EU AI Act</span></span>
+<span class="emi-ig-adat">dec. 2.</span>
+<span class="emi-ig-adat-cimke">lejár a technikai jelölés átmeneti időszaka (50. cikk)</span>
+<span class="emi-ig-tetel-cim">EU AI Act: lejár az MI-generált tartalmak jelölésének átmeneti ideje</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#bme-és-mol-ma-a-nagyvállalatok-mi-alapú-átalakításáról-tartanak-szakmai-előadást">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Vállalati MI</span></span>
+<span class="emi-ig-adat">dec. 2.</span>
+<span class="emi-ig-adat-cimke">12:15, BME GTK, előadás a MOL szakértőjétől</span>
+<span class="emi-ig-tetel-cim">BME és MOL: nagyvállalati MI-transzformáció a gyakorlatban</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#mome-a-generatív-mi-a-design-és-a-kulturális-örökség-kapcsolatáról-rendeznek-konferenciát">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Kreatív MI</span></span>
+<span class="emi-ig-adat">MOME</span>
+<span class="emi-ig-adat-cimke">dec. 2., 14:00, Heritage in Motion Lab konferencia</span>
+<span class="emi-ig-tetel-cim">MOME: generatív MI, design és kulturális örökség konferencia</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Magyarország számára kiemelt fejlemény a hazai MI-biztonsági kezdeményezés brüsszeli megvitatása és az MI-tartalmak jelölésére vonatkozó uniós átmeneti időszak lejárta.</p>
+</figure>
+```
+
+## 1. Brüsszelben tárgyalták az emberi kontroll megőrzésére irányuló magyar MI-szabályozási kezdeményezést
+
+**Dátum:** 2026. december 1.  
+**Kategória:** magyar MI-stratégia, nemzetközi szabályozás, MI-biztonság  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+Az Európai Unió távközlésért felelős minisztereinek keddi brüsszeli tanácskozásán napirendre került a mesterséges intelligencia biztonságos fejlesztésével és alkalmazásával kapcsolatos magyar kezdeményezés.
+
+Tanács Zoltán tudományos és technológiai miniszter beszámolója szerint a tagállamok megvitatták a Magyarország által októberben készített informális vitaanyagot.
+
+A magyar javaslat központi kérdése, hogy miként tartható fenn az emberi ellenőrzés a mesterséges intelligencia képességeinek gyors növekedése mellett.
+
+A miniszter szerint az Európai Uniónak nemzetközi megállapodást kell kezdeményeznie, mivel a fejlett MI-rendszerekkel kapcsolatos kockázatok nem korlátozódnak az uniós határokra.
+
+A tanácskozáson az európai számítási infrastruktúra és technológiai önállóság fejlesztése is szóba került.
+
+**Források:**
+
+[Portfolio – Tanács Zoltán: Brüsszelben tárgyalták a magyar AI-javaslatot](https://www.portfolio.hu/uzlet/20261201/tanacs-zoltan-brusszelben-targyaltak-a-magyar-ai-javaslatot-880592)
+
+[444 – Nemzetközi megállapodásra van szükség a mesterséges intelligencia biztonságos fejlesztéséről](https://444.hu/2026/12/01/tanacs-zoltan-nemzetkozi-megallapodasra-van-szukseg-a-mesterseges-intelligencia-biztonsagos-fejleszteserol)
+
+[Az Európai Unió Tanácsa – A december 1-i távközlési miniszteri tanácskozás hivatalos eredményei](https://www.consilium.europa.eu/el/meetings/tte/2026/12/01/)
+
+### Miért lényeges?
+
+A magyar kezdeményezés közvetlenül kapcsolódik az OpenAI és az Anthropic elmúlt napokban megfogalmazott nemzetközi MI-biztonsági javaslataihoz.
+
+Különösen fontos, hogy a magyar szakpolitika nem kizárólag az MI gazdasági alkalmazásával, hanem a legfejlettebb rendszerek hosszú távú ellenőrizhetőségével is foglalkozik.
+
+A hazai egyetemek és kutatóintézetek számára ez új szakmai együttműködési lehetőségeket teremthet az MI-biztonság, a formális ellenőrzés, az etika és a szabályozás területén.
+
+**Fontos:** a tanácskozás nem eredményezett már elfogadott nemzetközi MI-egyezményt. A magyar javaslat támogatottságáról szóló részletes értékelés elsősorban a magyar miniszter beszámolóján alapul.
+
+---
+
+## 2. EU AI Act: ma lejár az MI-generált tartalmak technikai jelölésére vonatkozó átmeneti időszak
+
+**Határidő:** 2026. december 2.  
+**Kategória:** magyar vállalati MI, európai szabályozás, digitális tartalom  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A mai naptól az EU AI Act 50. cikkének technikai jelölési követelményeit azoknak az érintett generatív MI-rendszereknek a szolgáltatói is kötelesek teljesíteni, amelyek már 2026. augusztus 2. előtt forgalomba kerültek.
+
+A korábban forgalomba hozott rendszerek számára biztosított átmeneti időszak december 2-án ér véget.
+
+### A követelmények fontosabb területei
+
+| Terület | Követelmény |
+|---|---|
+| MI-generált szöveg | Géppel felismerhető jelölés, ahol alkalmazandó |
+| Generált képek | Az MI-eredet technikai azonosíthatósága |
+| Generált hanganyagok | Megfelelő jelölési és felismerési megoldás |
+| Generált videók | Géppel feldolgozható eredetjelölés |
+| Deepfake-tartalmak | Külön, ember számára érzékelhető tájékoztatási kötelezettség |
+
+A technikai megoldások közé tartozhatnak a megfelelő metaadatok, digitális vízjelek és más eredetazonosítási módszerek.
+
+Az Európai Bizottság külön gyakorlati kódexet is kidolgozott a követelmények teljesítésének támogatására.
+
+**Források:**
+
+[Európai Bizottság – Transparency obligations under Article 50 of the AI Act](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act)
+
+[Európai Bizottság – Code of Practice on Transparency of AI-Generated Content](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content)
+
+[Business Online / EY – Sok magyar céget érhet váratlanul: december 2-án lejár az AI-türelmi idő](https://bonline.hu/cikk/166793/)
+
+### Miért lényeges?
+
+A változás a magyar szoftverfejlesztőket, tartalomgeneráló szolgáltatásokat fejlesztő vállalkozásokat és bizonyos saját márkás MI-megoldásokat kínáló szervezeteket is érintheti.
+
+Az egyetemek, kutatóintézetek, médiavállalatok és digitális oktatási szolgáltatók számára szintén fontos annak tisztázása, hogy milyen kötelezettségek vonatkoznak saját fejlesztéseikre és felhasználási eseteikre.
+
+### Gyakorlati következtetések
+
+- Érdemes nyilvántartani az alkalmazott generatív MI-rendszereket.
+- Külön kell választani a szolgáltatói és felhasználói kötelezettségeket.
+- Ellenőrizni kell a technikai jelölések működését.
+- Dokumentálni kell az emberi szerkesztési és ellenőrzési folyamatokat.
+
+**Fontos:** nem minden MI-vel előállított szöveget kell automatikusan látható címkével ellátni. A szolgáltatói technikai jelölés és a felhasználói tájékoztatás eltérő kötelezettség. A mai határidő kifejezetten az 50. cikk (2) bekezdésében szereplő technikai jelölési és felismerhetőségi kötelezettség átmeneti időszakához kapcsolódik.
+
+---
+
+## 3. BME és MOL: ma a nagyvállalatok MI-alapú átalakításáról tartanak szakmai előadást
+
+**Dátum:** december 2., 12:15  
+**Helyszín:** Budapesti Műszaki és Gazdaságtudományi Egyetem  
+**Kategória:** magyar vállalati MI, felsőoktatás, szervezeti transzformáció  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A BME Gazdaság- és Társadalomtudományi Karának december 1-jei tájékoztatása szerint Georgiu Achilles, a MOL Csoport Data, AI & Innovation szervezeti egységének vezetője ma szakmai előadást tart a nagyvállalatok mesterségesintelligencia-alapú átalakulásáról.
+
+Az előadás címe:
+
+**„Az AI nem ketchup, amit mindenre rá lehet önteni – nagyvállalati AI-transzformáció a gyakorlatban.”**
+
+A rendezvény központi kérdése, hogyan alakítja át a mesterséges intelligencia azokat a nagyvállalatokat, amelyek alaptevékenysége nem közvetlenül az információtechnológiához kapcsolódik.
+
+**Forrás:**
+
+[BME GTK – Az AI nem ketchup, amit mindenre rá lehet önteni – hivatalos eseményajánló](https://www.gtk.bme.hu/blog/az-ai-nem-ketchup-amit-mindenre-ra-lehet-onteni-nagyvallalati-ai-transzformacio-a-gyakorlatban/)
+
+### Miért lényeges?
+
+A mesterséges intelligencia gazdasági értéke jelentős részben nem magából a technológiából, hanem annak megfelelő szervezeti integrációjából származik.
+
+A nagy ipari vállalatoknál az MI alkalmazása olyan területeket érinthet, mint az energiafelhasználás optimalizálása, a prediktív karbantartás, a logisztika, az üzleti tervezés és a belső tudásmenedzsment.
+
+Az egyetemek és a nagyvállalatok közötti tudásmegosztás segíthet abban, hogy a felsőoktatási képzések a tényleges ipari igényekhez igazodjanak.
+
+**Fontos:** a rendezvény a reggeli hírlezárás után kezdődik. A meghirdetett program ismert, de az előadáson esetlegesen bemutatott új vállalati eredmények még nem.
+
+---
+
+## 4. MOME: a generatív MI, a design és a kulturális örökség kapcsolatáról rendeznek konferenciát
+
+**Dátum:** december 2., 14:00  
+**Helyszín:** Moholy-Nagy Művészeti Egyetem, Budapest  
+**Kategória:** magyar MI-kutatás, kreatívipar, kulturális örökség  
+**Jelentőség:** 🟠 FONTOS MAGYAR VONATKOZÁS
+
+A meghirdetett program szerint a MOME Heritage in Motion Lab MI-kutatócsoportja ma szakmai konferenciát rendez a generatív mesterséges intelligencia, a design, a kulturális örökség és a felsőoktatás kapcsolódási pontjairól.
+
+A rendezvény célja a generatív MI kulturális és oktatási alkalmazásainak vizsgálata, különös tekintettel a múzeumi gyűjteményekre és a digitális kulturális adatokra.
+
+A meghirdetett témák között szerepel a kulturális adatok felelős kezelése, a kreatív MI-alkalmazások fejlesztése és a kulturális intézmények együttműködése.
+
+**Forrás:**
+
+[Programradar – Tech Konferencia 2026, MOME, december 2.](https://programradar.hu/e/d459b22d31e7cfc0)
+
+### Miért lényeges?
+
+A mesterséges intelligencia magyarországi alkalmazása nem korlátozódik az informatikai, mérnöki és gazdasági tudományokra.
+
+A kulturális örökség digitalizálása, a múzeumi gyűjtemények intelligens kereshetősége és a magyar kulturális adatok feldolgozása olyan terület, ahol a hazai intézmények sajátos tudással és értékes adatvagyonnal rendelkeznek.
+
+A technológia hosszabb távon új kutatási, oktatási és kulturális szolgáltatások kialakítását támogathatja.
+
+**Fontos:** a rendezvényt nyilvános eseményajánló alapján ismertetem. A MOME saját weboldalát nem sikerült közvetlenül ellenőrizni, ezért ezt a tételt rendezvényelőzetesként, alacsonyabb forrásbizonyossággal szerepeltetem.
+
+---
+
+# 📊 DECEMBER 2. LEGFONTOSABB MI-TRENDJEI
+
+## 1. A frontier-MI piacán felértékelődik a sebesség és a gazdaságosság
+
+Az Amazon Ergo modellje, az új Trainium3SR gyorsító és az NVIDIA–Cerebras együttműködés ugyanazt a fejlődési irányt képviseli.
+
+A következő MI-generációk versenyképességét már nem kizárólag a modellek intelligenciája határozza meg.
+
+Legalább ilyen fontos lesz:
+
+- A válaszgenerálás sebessége.
+- A feladatonkénti számítási költség.
+- Az energiahatékonyság.
+- A párhuzamos ügynökmunkafolyamatok kezelése.
+- A meglévő vállalati infrastruktúrával való kompatibilitás.
+
+**Következtetés:** az MI-ügynökök tömeges alkalmazásának egyik alapfeltétele a gazdaságosan működtethető inferencia.
+
+---
+
+## 2. Az autonóm MI-ügynökök biztonsága a külső ellenőrzési architektúrák felé mozdul
+
+Az AWS Greenlight bejelentése különösen fontos változást jelez.
+
+Ahelyett, hogy kizárólag a modell belső viselkedésének megfelelő szabályozására támaszkodnának, a fejlesztők egyre inkább olyan külső rendszereket építenek, amelyek meghatározzák, milyen műveleteket hajthat végre az MI.
+
+A következő generációs vállalati MI-rendszerekben felértékelődhet:
+
+- A formális verifikáció.
+- A determinisztikus szabályellenőrzés.
+- A hozzáférési jogosultságok korlátozása.
+- A műveletek előzetes jóváhagyása.
+- A teljes körű naplózás.
+
+**Következtetés:** az intelligens és a megbízható MI-rendszer kialakítása két egymással összefüggő, de eltérő mérnöki feladat.
+
+---
+
+## 3. A nyílt súlyú és zárt modellek közötti verseny új szakaszba lép
+
+Az Amazon Ergo és az NVIDIA Nemotron modellcsaládja jelentősen bővítheti a nyílt súlyú amerikai MI-modellek választékát.
+
+Eközben az Anthropic a Claude helyi adatközponti telepítésének lehetőségével próbálhatja csökkenteni a zárt modellek adatkezelési és infrastrukturális hátrányait.
+
+A vállalatok számára így többféle működési modell válhat elérhetővé:
+
+- Hagyományos felhőalapú MI-szolgáltatás.
+- Saját infrastruktúrán futtatott nyílt súlyú modell.
+- Ügyféltulajdonú adatközpontban működő, szolgáltató által kezelt MI.
+- Többmodellű hibrid architektúra.
+
+**Következtetés:** a vállalati MI jövője várhatóan nem egyetlen modellre vagy infrastruktúrára épül.
+
+---
+
+## 4. Az MI-kiberbiztonságban felgyorsul a támadók és a védekező szervezetek versenye
+
+A kanadai kormányzati incidens és az OpenAI–AWS együttműködés ugyanannak a folyamatnak két eltérő oldalát mutatja.
+
+A fejlett MI egyszerre növelheti a kibertámadások automatizálhatóságát és a védekező szervezetek elemzési képességeit.
+
+A következő időszakban egyre fontosabbá válhat az informatikai rendszerek folyamatos ellenőrzése és a biztonsági hibák gyors javítása.
+
+---
+
+## 5. Az MI-szabályozás egyre inkább gyakorlati technológiai követelménnyé válik
+
+A mai uniós jelölési határidő jól mutatja, hogy az AI Act végrehajtása nem kizárólag jogi vagy adminisztratív kérdés.
+
+A megfeleléshez bizonyos esetekben konkrét technológiai fejlesztések szükségesek:
+
+- Géppel felismerhető tartalomjelölés.
+- Eredetazonosítás.
+- Ellenőrizhető adatkezelés.
+- Dokumentált emberi felügyelet.
+- A rendszerek működésének átláthatósága.
+
+**Következtetés:** az MI-megfelelés egyre inkább a szoftverfejlesztés és a szervezeti működés integrált részévé válik.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | December 2. kiemelt fejleménye |
+|---|---|
+| Nyílt súlyú frontier-MI | Amazon Ergo |
+| MI-gyorsítók | Amazon Trainium3SR |
+| Autonóm ügynökök biztonsága | AWS Greenlight, formális ellenőrzés |
+| MI-kiberbiztonság | OpenAI–AWS: legfeljebb 25 millió USD támogatási keret |
+| Vállalati adatszuverenitás | Claude ügyféltulajdonú adatközpontokban |
+| NVIDIA-modellfejlesztés | Nemotron 4, GR00T 2, CodonFM 5B |
+| Inferenciaoptimalizáció | NVIDIA–Cerebras együttműködés |
+| Állami kiberbiztonság | Kanada: jelentős adatvédelmi incidens |
+| Autonóm programozás | Cursor integrálása a Grok Build termékcsaládba |
+| Magyar MI-stratégia | Brüsszelben tárgyalt magyar MI-biztonsági kezdeményezés |
+| Magyar vállalati megfelelés | Lejár az MI-tartalmak technikai jelölésének átmeneti határideje |
+| Magyar ipari MI | BME–MOL szakmai előadás |
+| Magyar kreatív MI | MOME: generatív MI és kulturális örökség |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG SZÁMÁRA
+
+## 1. Az MI-biztonság önálló kutatási és oktatási területté válhat
+
+Az AWS formális ellenőrzési fejlesztése és a magyar nemzetközi szabályozási kezdeményezés egyaránt arra utal, hogy a megbízható MI-rendszerek kialakítása egyre fontosabb stratégiai feladat.
+
+A magyar felsőoktatásban indokolt lehet erősíteni:
+
+- A formális módszerek oktatását.
+- Az autonóm rendszerek ellenőrzését.
+- A modellkockázatok értékelését.
+- Az MI-alapú kiberbiztonságot.
+- Az ember–MI együttműködés kutatását.
+
+## 2. A hazai egyetemek számára felértékelődik a saját infrastruktúrán működtethető MI
+
+Az új nyílt súlyú modellek és a helyi adatközponti megoldások lehetőséget teremthetnek olyan kutatási környezetek kialakítására, amelyekben az intézmények érzékeny adataikat fokozott ellenőrzés mellett dolgozhatják fel.
+
+Ez különösen fontos lehet az egészségügyi, pszichológiai, társadalomtudományi és ipari kutatásokban.
+
+## 3. Az autonóm ügynökök oktatásában a munkafolyamat-tervezésre és az ellenőrzésre is koncentrálni kell
+
+A korszerű MI-jártasság egyre kevésbé korlátozódhat a chatbotok használatára és a promptok megfogalmazására.
+
+Fontosabbá válhat az ügynökök koordinálása, az adatforrások megfelelő kiválasztása, a feladatok sikerességének mérése és a biztonságos jogosultságkezelés.
+
+## 4. A magyar szervezeteknek felül kell vizsgálniuk generatív MI-tartalmaik kezelését
+
+A mai uniós határidő alkalmat teremt az intézményi MI-használati szabályzatok és a technológiai megfelelés áttekintésére.
+
+Az egyetemeknél és kutatóintézeteknél különösen fontos a tudományos integritás, a tartalmak eredetének dokumentálása, valamint az emberi ellenőrzési és szerkesztési felelősség meghatározása.
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A kiadás elsősorban december 1-jén és december 2-án elérhetővé vált információkra épül.
+- Az AWS re:Invent és az NVIDIA GTC konferencia esetében az eredeti vállalati közleményeket részesítettem előnyben.
+- Az Amazon Ergo sebesség- és teljesítményadatai fejlesztői mérések.
+- Az AWS Greenlight előzetes hozzáférésben érhető el; nem garantálja minden lehetséges MI-kockázat kizárását.
+- Az OpenAI–AWS támogatási program meghatározott feltételekhez kötött szolgáltatási krediteket biztosít.
+- A Claude helyi adatközponti telepítése nem jelenti a modellsúlyok nyilvánosságra hozatalát.
+- A Nemotron 4 Super megjelenése 2027 elejére tervezett.
+- A kanadai adatvédelmi incidens megerősített esemény, de az MI alkalmazásának pontos szerepe még vizsgálat alatt áll.
+- A magyar MI-biztonsági kezdeményezés megvitatása nem azonos egy új nemzetközi egyezmény elfogadásával.
+- Az EU AI Act mai határidejét az Európai Bizottság hivatalos tájékoztatása alapján ismertettem.
+- A BME és a MOME mai rendezvényei programelőzetesként szerepelnek, nem már lezajlott események eredményeiként.
+- A MOME-rendezvény elsődleges intézményi forrását nem sikerült közvetlenül ellenőrizni.
+- A válogatásban az AWS és az NVIDIA hírei a két jelentős technológiai konferencia miatt a szokásosnál nagyobb súlyt kaptak.
+- Az előző napi összefoglalóban részletesen tárgyalt Anthropic-betanítási halasztást és kriptográfiai eredményeket az ismétlések elkerülése érdekében nem szerepeltettem újra.
+
+---
+
+**Napi összegzés – 2026. december 2.: A mesterséges intelligencia fejlődésében egyre markánsabban megjelenik az intelligencia, a gazdaságosság és az ellenőrizhetőség együttes optimalizálása. Az Amazon és az NVIDIA fejlesztései gyorsabb és hatékonyabb MI-rendszereket ígérnek, miközben az AWS Greenlight új irányt mutat az autonóm ügynökök matematikailag ellenőrizhető működtetésében. Magyarország számára különösen fontos fejlemény a hazai MI-biztonsági kezdeményezés brüsszeli megvitatása és az európai átláthatósági követelmények mai határideje. A következő MI-korszak egyik meghatározó kérdése az lesz, hogyan lehet a rendkívül fejlett rendszereket úgy integrálni a gazdaságba, az oktatásba és a közigazgatásba, hogy közben az emberi ellenőrzés, a tudományos megbízhatóság és az adatbiztonság is megmaradjon.**

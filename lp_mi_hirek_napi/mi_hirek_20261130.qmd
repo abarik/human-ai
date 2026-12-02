@@ -1,0 +1,715 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. november 30."
+author: "OpenAI - ChatGpt"
+date: "2026-11-30"
+temak: ["Google DeepMind: az MI-képességek gyorsulásában már az önmagát erősítő fejlesztés is szerepet játszik", "Huszonegy vezető kriptográfus független csoportot alapított az esetleges titkosítási áttörések kezelésére", "A matematikusok újragondolják a tudományos kutatás szerepét az MI által generált bizonyítások korában"]
+---
+
+**Hírlezárás:** 2026. november 30., 09:49 (CET)  
+**Vizsgált időszak:** elsősorban 2026. november 27–30.  
+**Tartalom:** 7 nemzetközi hír és 4 magyar vonatkozás.  
+**Kiemelt témák:** önmagát gyorsító MI-kutatás, kriptográfia, tudományos felfedezések, autonóm vásárlási ügynökök, robotika, adatbiztonság és egészségügyi MI.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A november utolsó napjára készült MI-hírösszefoglaló középpontjában a mesterséges intelligencia tudományos képességeinek gyors fejlődése és annak gazdasági, információbiztonsági következményei állnak.
+
+**A nap legfontosabb fejleményei:**
+
+- A Google DeepMind vezetője szerint az MI fejlődésének közelmúltbeli felgyorsulásában már az önmagát erősítő kutatás is jelentős szerepet játszik.
+- Huszonegy vezető kriptográfus független szakértői csoportot hozott létre a titkosítási áttörések következményeinek kezelésére.
+- A matematikai kutatói közösség egyre intenzívebben foglalkozik az MI által előállított tudományos eredményekkel és a matematikusok változó szerepével.
+- A Black Friday során megduplázódott az amerikai webáruházakhoz MI-eszközökről érkező forgalom.
+- A Liquid AI új, döntési feladatokra specializált modellje az Artificial Analysis rangsorának élére került.
+- A kínai Robbyant nyilvánosan hozzáférhető térbeli memóriával rendelkező robotnavigációs modellt mutatott be.
+- A japán Timee megerősítette, hogy alkalmazottainak egyes Notion AI-beszélgetései kiszivárogtak egy külső technológiai szolgáltatónál történt adatvédelmi incidensben.
+- A Semmelweis Egyetem vizsgálatában a ChatGPT-5 93,1%-os pontosságot ért el a pikkelysömör felismerésében.
+- A BME ma nemzetközi tudományos fórumot rendez a felelős mesterséges intelligenciáról.
+
+**A nap fő üzenete:** az MI egyre inkább önálló tudományos, gazdasági és technológiai infrastruktúrává válik. A képességek gyors fejlődésével párhuzamosan az eredmények ellenőrizhetősége, a biztonság és az emberi felelősség jelentősége is növekszik.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 30.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#google-deepmind-az-mi-képességek-gyorsulásában-már-az-önmagát-erősítő-fejlesztés-is-szerepet-játszik">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Frontier-MI</span></span>
+<span class="emi-ig-adat">Önfejlesztés</span>
+<span class="emi-ig-adat-cimke">MI-vel támogatott MI-fejlesztés a gyorsulás mögött</span>
+<span class="emi-ig-tetel-cim">Google DeepMind: az önmagát erősítő fejlesztés is gyorsítja az MI-t</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#huszonegy-vezető-kriptográfus-független-csoportot-alapított-az-esetleges-titkosítási-áttörések-kezelésére">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Kriptográfia</span></span>
+<span class="emi-ig-adat">21 szakértő</span>
+<span class="emi-ig-adat-cimke">a független CIRG kriptográfiai csoport tagjai</span>
+<span class="emi-ig-tetel-cim">CIRG: kriptográfusok csoportja az esetleges titkosítási áttörésekre</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#a-matematikusok-újragondolják-a-tudományos-kutatás-szerepét-az-mi-által-generált-bizonyítások-korában">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Tudományos MI</span></span>
+<span class="emi-ig-adat">Royal Society</span>
+<span class="emi-ig-adat-cimke">matematikusok százainak tanácskozása</span>
+<span class="emi-ig-tetel-cim">Matematikusok: a kutatás szerepének újragondolása az MI-bizonyítások korában</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#black-friday-2026-megduplázódott-az-mi-eszközökről-érkező-webáruházi-forgalom">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">E-kereskedelem</span></span>
+<span class="emi-ig-adat">~100%</span>
+<span class="emi-ig-adat-cimke">az MI-eszközökről érkező webáruházi forgalom növekedése</span>
+<span class="emi-ig-tetel-cim">Black Friday 2026: megduplázódott az MI-eszközökről érkező webshopforgalom</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#liquid-ai-új-döntéshozatali-feladatokra-specializált-modell-került-a-független-benchmark-élére">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Specializált modell</span></span>
+<span class="emi-ig-adat">76 pont</span>
+<span class="emi-ig-adat-cimke">Decision Index, 1. hely 27 vizsgált modell között</span>
+<span class="emi-ig-tetel-cim">Liquid AI: a d1.3-ultra döntési modell a benchmark élén</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#robbyant-nyíltan-hozzáférhető-térbeli-memóriával-rendelkező-robotnavigációs-modell-jelent-meg">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Robotika</span></span>
+<span class="emi-ig-adat">511</span>
+<span class="emi-ig-adat-cimke">rekonstruált valós környezet a nyílt adatkészletben</span>
+<span class="emi-ig-tetel-cim">Robbyant: nyílt robotnavigációs modell térbeli memóriával</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#japán-a-timee-alkalmazottainak-notion-ai-beszélgetései-szivárogtak-ki-egy-külső-szolgáltatónál-történt-incidensben">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">Adatvédelem</span></span>
+<span class="emi-ig-adat">Notion AI</span>
+<span class="emi-ig-adat-cimke">kiszivárgott munkatársi MI-beszélgetések forrása</span>
+<span class="emi-ig-tetel-cim">Timee: Notion AI-beszélgetések szivárogtak ki egy külső szolgáltatónál</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI egyre inkább önálló tudományos, gazdasági és technológiai infrastruktúrává válik, ezért nő az ellenőrizhetőség, a biztonság és az emberi felelősség jelentősége.</p>
+</figure>
+```
+
+## 1. Google DeepMind: az MI-képességek gyorsulásában már az önmagát erősítő fejlesztés is szerepet játszik
+
+**Dátum:** 2026. november 29.  
+**Kategória:** frontier-MI, rekurzív önfejlesztés, AGI  
+**Jelentőség:** 🔴 KIEMELT
+
+Koray Kavukcuoglu, a Google DeepMind vezetője a Financial Timesnak adott interjújában arról beszélt, hogy a mesterséges intelligencia képességeinek közelmúltbeli ugrásszerű fejlődése részben az MI-vel támogatott MI-fejlesztésnek köszönhető.
+
+A fejlett modelleket egyre intenzívebben használják a következő modellgenerációk kutatásában, programozásában és optimalizálásában.
+
+Ez olyan visszacsatolási folyamatot eredményezhet, amelyben a jobb modellek hatékonyabb kutatási eszközökké válnak, ezáltal hozzájárulva a még fejlettebb modellek létrehozásához.
+
+A DeepMind vezetője szerint:
+
+- A legfejlettebb MI-rendszerek fejlesztése elsődleges stratégiai prioritás.
+- Az általános mesterséges intelligencia továbbra is meghatározó kutatási cél.
+- Az új modellek fejlesztési ciklusai gyorsulnak.
+- Az emberi felügyelet továbbra is nélkülözhetetlen.
+
+A beszámoló szerint a Google új Neon modellje gyorsan növekvő használatot mutat a vállalat programozási és fogyasztói szolgáltatásaiban.
+
+**Forrás:**
+
+[Financial Times – Google DeepMind chief says recent leap in AI capabilities is from self-improvement](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1)
+
+### Miért lényeges?
+
+Az MI-kutatás automatizálása alapvetően megváltoztathatja a technológiai fejlődés sebességét.
+
+Ha a modellek egyre hatékonyabban támogatják az algoritmuskutatást, a programozást és a tudományos kísérletezést, a következő modellgenerációk fejlesztési ideje jelentősen lerövidülhet.
+
+Ez összhangban áll az Anthropic kutatási folyamatairól korábban közzétett METR-vizsgálat következtetéseivel.
+
+**Fontos:** az MI-vel támogatott kutatás nem azonos a teljesen autonóm, emberi felügyelet nélküli rekurzív önfejlesztéssel. Az interjú önmagában nem igazolja, hogy az általános mesterséges intelligencia már létrejött volna.
+
+---
+
+## 2. Huszonegy vezető kriptográfus független csoportot alapított az esetleges titkosítási áttörések kezelésére
+
+**Dátum:** november 29–30.  
+**Kategória:** MI-biztonság, kriptográfia, kritikus infrastruktúra  
+**Jelentőség:** 🔴 KIEMELT
+
+Nyilvánosságra lépett a **Cryptography Incident Review Group (CIRG)**, amelynek tagjai között a Stanford, az MIT, a Johns Hopkins Egyetem, a Cornell és az IBM Research kutatói is megtalálhatók.
+
+A 21 szakemberből álló csoport célja, hogy segítséget nyújtson a jelentős kriptográfiai felfedezések szakmai értékelésében és az esetleges biztonsági következmények kezelésében.
+
+### A szervezet főbb feladatai
+
+- A kriptográfiai áttörések értékelése.
+- Az újonnan feltárt sérülékenységek felelős nyilvánosságra hozatalának támogatása.
+- Az érintett szervezetek tájékoztatásának elősegítése.
+- A titkosítási infrastruktúrák ellenálló képességének fejlesztése.
+
+A csoport megjelenése egybeesik azokkal a találgatásokkal, amelyek szerint egyes MI-laboratóriumok jelentős matematikai eredményeket érhettek el a kriptográfia területén.
+
+A CIRG honlapján ugyanakkor egyelőre csak egy később közzéteendő állásfoglalás szerepel.
+
+**Források:**
+
+[CIRG – Cryptography Incident Review Group, hivatalos honlap](https://cirg.org/)
+
+[CoinDesk – Top cryptographers prepare for AI advances as rumors of encryption breakthroughs spread](https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption)
+
+### Miért lényeges?
+
+A digitális gazdaság alapvető biztonsági infrastruktúrája a kriptográfiára épül.
+
+Egy valóban jelentős matematikai áttörés hatással lehetne a banki rendszerekre, az elektronikus aláírásokra, a bizalmas kommunikációra és a kritikus infrastruktúrák működésére.
+
+A CIRG létrejötte fontos intézményi válasz lehet az ilyen eredmények felelős kezelésére.
+
+**Fontos:** november 30. reggelig nincs nyilvánosan ellenőrizhető bizonyíték arra, hogy valamelyik MI-laboratórium feltörte volna az RSA-2048 titkosítást vagy a széles körben alkalmazott digitális aláírási rendszereket. A csoport létrejötte nem igazolja az interneten terjedő állításokat.
+
+---
+
+## 3. A matematikusok újragondolják a tudományos kutatás szerepét az MI által generált bizonyítások korában
+
+**Dátum:** november 29.  
+**Kategória:** tudományos MI, matematika, felsőoktatás  
+**Jelentőség:** 🔴 KIEMELT
+
+A The Guardian beszámolója szerint a brit Royal Society rendezvényén matematikusok százai vitatták meg a mesterséges intelligencia közelmúltbeli tudományos eredményeinek következményeit.
+
+A szakmai közösség különösen azzal foglalkozik, hogyan változtatják meg az MI által támogatott matematikai bizonyítások a kutatás hagyományos módszereit és a tudományos teljesítmény értékelését.
+
+A közelmúltban számos, korábban megoldatlan matematikai problémára születtek MI-vel támogatott megoldási javaslatok.
+
+A kutatók szerint azonban alapvető különbség van:
+
+- Egy matematikai állítás bizonyítása.
+- A bizonyítás helyességének ellenőrzése.
+- A mögöttes matematikai összefüggések megértése.
+- Az eredmény más problémákra történő alkalmazása között.
+
+Az MI által előállított rendkívül hosszú formális bizonyítások nem minden esetben teszik érthetővé az eredmény mögött álló matematikai gondolatokat.
+
+**Forrás:**
+
+[The Guardian – Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions](https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions)
+
+### Miért lényeges?
+
+A tudományos kutatás értéke nem kizárólag új eredmények előállításából áll.
+
+Legalább ilyen fontos az eredmények értelmezése, ellenőrzése, általánosítása és továbbadása.
+
+Ha az MI egyre hatékonyabban old meg matematikai problémákat, a kutatók szerepében felértékelődhet a megfelelő kérdések megfogalmazása, a tudományos magyarázat és az új eredmények megbízható ellenőrzése.
+
+**Magyar vonatkozás:** a hazai matematikai és informatikai képzésekben különösen fontos lehet a formális bizonyítási rendszerek, az MI-vel támogatott kutatás és a kritikus gondolkodás együttes oktatása.
+
+**Fontos:** az MI-vel támogatott, nagy jelentőségű matematikai bizonyítási állításokat nem szabad automatikusan elfogadott tudományos eredményként kezelni.
+
+---
+
+## 4. Black Friday 2026: megduplázódott az MI-eszközökről érkező webáruházi forgalom
+
+**Vizsgált esemény:** november 27.  
+**Friss eredmények:** november 28–30.  
+**Kategória:** autonóm MI-ügynökök, e-kereskedelem, fogyasztói magatartás  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Adobe Analytics, a Salesforce és más kereskedelmi adatszolgáltatók közzétették a Black Friday első eredményeit.
+
+Az adatok szerint a mesterséges intelligencia egyre fontosabb szerepet játszik a vásárlások előkészítésében, az árak összehasonlításában és a termékek kiválasztásában.
+
+### A fontosabb eredmények
+
+| Mutató | Eredmény |
+|---|---:|
+| Amerikai online Black Friday-költés | 13,1 milliárd USD |
+| Éves online költésnövekedés | 11,1% |
+| MI-eszközökről érkező amerikai webáruházi forgalom növekedése | Körülbelül 100% |
+| Globális online értékesítés a Salesforce becslése szerint | 82,7 milliárd USD |
+| Online rendelési volumen növekedése a Salesforce adatai szerint | 5% |
+
+A Stripe Link fizetési szolgáltatásának adatairól szóló beszámolók szerint a tényleges vásárlásokat végrehajtó MI-ügynökök aktivitása szintén rekordot ért el.
+
+A Black Friday során azonban továbbra is jelentős különbség volt az MI-t termékkeresésre használó fogyasztók és az autonóm ügynökökre tényleges vásárlást bízó ügyfelek száma között.
+
+**Források:**
+
+[Associated Press – US shoppers spent billions on Black Friday while seeking wide-ranging deals](https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b)
+
+[The Financial Express – Cyber week online spending set to hit record $47.5 billion as Black Friday sales jump 11.1%](https://www.financialexpress.com/world-news/us-news/cyber-week-online-spending-set-to-hit-record-47-5-billion-as-black-friday-sales-jump-111/4396104/)
+
+[The Guardian – Retailers enter the unknown with AI shopping assistants on Black Friday](https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse)
+
+### Miért lényeges?
+
+A mesterséges intelligencia fokozatosan új értékesítési csatornává válik.
+
+A webáruházak számára már nemcsak a keresőmotorokban és a közösségi médiában való megjelenés lehet fontos, hanem az is, hogy termékeiket az MI-asszisztensek megfelelően megtalálják, értelmezzék és ajánlják.
+
+Ez hosszabb távon átalakíthatja az online marketinget, a termékinformációk kezelését és a fizetési infrastruktúrát.
+
+**Fontos:** az MI-eszközökről érkező forgalom növekedése nem azonos az autonóm ügynökök által lebonyolított vásárlások növekedésével. A teljes online értékesítési növekedés sem tulajdonítható kizárólag az MI-nek.
+
+---
+
+## 5. Liquid AI: új, döntéshozatali feladatokra specializált modell került a független benchmark élére
+
+**Modellmegjelenés:** november 27.  
+**Friss szakmai értékelések:** november 28–29.  
+**Kategória:** specializált MI-modellek, vállalati automatizáció  
+**Jelentőség:** 🔴 KIEMELT
+
+A Liquid AI bemutatta **d1.3-ultra** nevű modelljét, amelyet nem hagyományos chatbotként, hanem strukturált döntési, osztályozási és információkinyerési feladatokra fejlesztettek.
+
+A rendszer meghatározott válaszlehetőségeket értékelhet, rangsorolhat és valószínűségi becsléseket adhat.
+
+### Az Artificial Analysis által közölt eredmények
+
+| Mutató | Eredmény |
+|---|---:|
+| Decision Index | 76 pont |
+| Helyezés | 1. a 27 vizsgált modell között |
+| Átlagos feladatvégzési idő | 191 ms |
+| Egymillió benchmarkfeladat becsült költsége | 133 USD |
+| Bemeneti tokenek ára | 0,042 USD / millió token |
+| Kontextusablak | Körülbelül 66 ezer token |
+
+A fejlesztés különösen alkalmas lehet nagy mennyiségű dokumentum osztályozására, információk kinyerésére és szabályalapú munkafolyamatok támogatására.
+
+**Források:**
+
+[Artificial Analysis – d1.3-ultra: Release, Decision Index Score, Performance & Price](https://artificialanalysis.ai/decision-models/d1-3-ultra)
+
+[Times of AI – Liquid AI's d1.3-ultra ties for first place on the Decision Index](https://timesof.ai/2026/11/liquid-ai-d1-3-ultra-ties-bison-31b-decision-index-60-percent-cheaper)
+
+### Miért lényeges?
+
+A vállalati automatizációban nem minden feladathoz szükséges egy rendkívül nagy, általános célú nyelvi modell.
+
+Egy jól optimalizált, specializált rendszer megfelelő feladatokon gyorsabb és gazdaságosabb lehet.
+
+Különösen fontos alkalmazási területek:
+
+- Dokumentumok automatikus osztályozása.
+- Ügyfélszolgálati megkeresések továbbítása.
+- Számlák és bizonylatok feldolgozása.
+- Szerződésekben található információk kinyerése.
+- Előre meghatározott üzleti szabályok ellenőrzése.
+
+**A fő tanulság:** a következő vállalati MI-korszak egyik fontos iránya a feladatspecifikus modellek alkalmazása lehet.
+
+**Fontos:** a benchmarkon mért költség és teljesítmény nem feltétlenül egyezik meg egy konkrét vállalati rendszer tényleges működési adataival.
+
+---
+
+## 6. Robbyant: nyíltan hozzáférhető, térbeli memóriával rendelkező robotnavigációs modell jelent meg
+
+**Eredeti kiadás:** november 26.  
+**Friss szakmai visszhang:** november 27–29.  
+**Kategória:** fizikai MI, robotika, térbeli intelligencia  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Ant Grouphoz kapcsolódó Robbyant két új robotikai modellt tett közzé:
+
+- **LingBot-Map 2.0:** folyamatos háromdimenziós környezetrekonstrukció.
+- **LingBot-Navi:** korábbi megfigyeléseket is felhasználó robotnavigáció.
+
+A fejlesztések célja, hogy a robotok ne kizárólag az aktuálisan látható környezet alapján tájékozódjanak, hanem korábban megszerzett térbeli információkat is képesek legyenek újra felhasználni.
+
+A LingBot-Navi kiadása a modell súlyait, a futtatási programkódot és egy 511 rekonstruált valós környezetet tartalmazó adatkészletet is magában foglalja.
+
+### Fontosabb képességek
+
+- Tárgyak helyének azonosítása.
+- Korábban megfigyelt környezetek újrafelhasználása.
+- Nyelvi utasítások alapján történő tájékozódás.
+- Háromdimenziós útvonaltervezés.
+- Térbeli kérdések értelmezése.
+
+**Források:**
+
+[GitHub – Robbyant LingBot-Navi: Scene-aware Navigation with Spatial Memory](https://github.com/Robbyant/lingbot-navi)
+
+[Business Wire / Morningstar – Robbyant Open-Sources LingBot-Map 2.0 and LingBot-Navi](https://www.morningstar.com/news/business-wire/20261126690702/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots)
+
+### Miért lényeges?
+
+A robotika egyik alapvető kihívása, hogy a robotok hosszabb időn keresztül is képesek legyenek értelmezni és megjegyezni környezetüket.
+
+A térbeli memória csökkentheti a szükségtelen ismételt felderítést, és hatékonyabbá teheti az egymást követő fizikai feladatokat.
+
+A technológia hosszabb távon fontos lehet az ipari automatizációban, a logisztikában, a szolgáltatórobotikában és az autonóm mobil robotok fejlesztésében.
+
+**Fontos:** a kutatási modellek nyilvánosságra hozatala nem jelent minden környezetben megbízható, kész ipari robotrendszert.
+
+---
+
+## 7. Japán: a Timee alkalmazottainak Notion AI-beszélgetései szivárogtak ki egy külső szolgáltatónál történt incidensben
+
+**Hivatalos vállalati közlés:** november 27.  
+**Friss nemzetközi visszhang:** november 29.  
+**Kategória:** vállalati MI, adatvédelem, beszállítói kockázatok  
+**Jelentőség:** 🔴 KIEMELT
+
+A japán Timee vállalat hivatalosan megerősítette, hogy munkatársainak bizonyos Notion AI-beszélgetései illetéktelen kezekbe kerültek.
+
+Az incidens a Fireworks AI-nál történt, amely a Notion egyik külső technológiai szolgáltatója.
+
+A kiszivárgott adatok között munkavállalói és üzleti partneri információk is szerepeltek.
+
+A Timee tájékoztatása szerint a vállalat saját informatikai rendszereibe nem történt közvetlen behatolás, és nem azonosították az álláskeresők regisztrációs adatainak kiszivárgását.
+
+**Források:**
+
+[Timee – Hivatalos vállalati tájékoztatás az adatvédelmi incidensről, japán nyelven](https://corp.timee.co.jp/news/detail-7478/)
+
+[Safeguard – Fireworks AI, Notion and Apify Breaches: AI Vendor Risk Guide](https://www.safeguard.sh/resources/blog/fireworks-ai-notion-apify-breaches-ai-vendor-risk-november-2026)
+
+### Miért lényeges?
+
+A vállalati MI-rendszerek gyakran több szolgáltató és adatfeldolgozó infrastruktúrájára támaszkodnak.
+
+Egy szervezet akkor is érintetté válhat egy adatvédelmi incidensben, ha saját informatikai rendszereinek biztonsága megfelelő.
+
+A magyar vállalatok és felsőoktatási intézmények számára különösen fontos:
+
+- A külső MI-szolgáltatók adatkezelési feltételeinek ellenőrzése.
+- Az alvállalkozói és adatfeldolgozói kapcsolatok feltérképezése.
+- A bizalmas dokumentumok kezelésének szabályozása.
+- Az adatmegőrzési beállítások ellenőrzése.
+- Az incidenskezelési folyamatok kialakítása.
+
+**A fő tanulság:** a vállalati MI-biztonság nem ér véget az elsődleges szolgáltató kiválasztásánál.
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 30.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#semmelweis-egyetem-931-os-pontossággal-ismerte-fel-a-chatgpt-5-a-pikkelysömört">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Egészségügyi MI</span></span>
+<span class="emi-ig-adat">93,1%</span>
+<span class="emi-ig-adat-cimke">a ChatGPT-5 pikkelysömör-felismerési pontossága</span>
+<span class="emi-ig-tetel-cim">Semmelweis Egyetem: MI-vel felismert pikkelysömör klinikai fényképeken</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#bme-ma-rendezik-meg-a-felelős-mesterséges-intelligenciáról-szóló-magyarerdélyi-tudományos-fórumot">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Felsőoktatás</span></span>
+<span class="emi-ig-adat">nov. 30.</span>
+<span class="emi-ig-adat-cimke">15:00, BME, magyar–erdélyi workshop</span>
+<span class="emi-ig-tetel-cim">BME: tudományos fórum a felelős mesterséges intelligenciáról</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-közigazgatás-ismét-napirendre-került-az-mi-által-támogatott-döntések-emberi-ellenőrzése">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Közigazgatás</span></span>
+<span class="emi-ig-adat">Emberi döntés</span>
+<span class="emi-ig-adat-cimke">az MI-vel támogatott hatósági munka alapelve</span>
+<span class="emi-ig-tetel-cim">NMHH és eGov Hírlevél: az MI-támogatott döntések emberi ellenőrzése</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#cyber-monday-a-magyar-webáruházak-számára-is-felértékelődhet-az-mi-alapú-keresési-és-vásárlási-láthatóság">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">E-kereskedelem</span></span>
+<span class="emi-ig-adat">GEO</span>
+<span class="emi-ig-adat-cimke">Generative Engine Optimization</span>
+<span class="emi-ig-tetel-cim">Cyber Monday: felértékelődhet az MI-alapú láthatóság a magyar webáruházaknál</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> A hazai tudományos szakértelem, a felsőoktatási MI-kompetenciák és a biztonságos, emberi felügyelet alatti alkalmazások összekapcsolása teremthet tartós versenyelőnyt.</p>
+</figure>
+```
+
+A hétfő reggeli hazai hírforgalom visszafogottabb. A magyar blokk ezért egy friss kutatási beszámolót, egy mai tudományos rendezvényt, egy újra napirendre került közigazgatási témát és egy aktuális e-kereskedelmi vonatkozást tartalmaz.
+
+---
+
+## 1. Semmelweis Egyetem: 93,1%-os pontossággal ismerte fel a ChatGPT-5 a pikkelysömört
+
+**Egyetemi közlemény:** november 25.  
+**Új hazai sajtóbeszámoló:** november 29.  
+**Kategória:** magyar egészségügyi MI, tudományos kutatás, diagnosztikai döntéstámogatás  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Semmelweis Egyetem kutatói nemzetközi vizsgálatban elemezték, hogy az általános célú mesterségesintelligencia-modellek milyen pontossággal képesek klinikai fényképek alapján felismerni a pikkelysömört.
+
+A kutatás eredményeit a Frontiers in Medicine tudományos folyóiratban publikálták.
+
+### A vizsgálat főbb adatai
+
+| Mutató | Eredmény |
+|---|---:|
+| Vizsgált betegek | 160 |
+| Klinikai fényképek | 303 |
+| Pikkelysömörös képek | 163 |
+| Hasonló bőrelváltozásokat ábrázoló képek | 140 |
+| Vizsgált MI-modellek | 4 |
+| ChatGPT-5 felismerési pontossága | 93,1% |
+| Súlyosság helyes meghatározása a felismert esetekben | 93,3% |
+| Megfelelő kezelési javaslat a helyesen felismert esetekben | 83,7% |
+
+A vizsgálatban a ChatGPT-5, a ChatGPT-4o, a Claude Sonnet 4.5 és a Gemini 2.5 Flash rendszereket hasonlították össze.
+
+**Források:**
+
+[Semmelweis Egyetem – A mesterséges intelligencia már egyetlen fénykép alapján is felismerheti a pikkelysömört és annak súlyosságát](https://semmelweis.hu/hirek/2026/11/25/a-mesterseges-intelligencia-mar-egyetlen-fenykep-alapjan-is-felismerheti-a-pikkelysomort-es-annak-sulyossagat/)
+
+[Promotions – November 29-i beszámoló a Semmelweis Egyetem kutatásáról](https://promotions.hu/belfoldi-hirek/2026/11/29/semmelweis-egyetem-kutatas-mesterseges-intelligencia-pikkelysomor-felismeres)
+
+### Miért lényeges?
+
+Ez fontos magyar kutatási eredmény az általános célú MI-modellek egészségügyi alkalmazhatóságáról.
+
+A vizsgálat arra utal, hogy a multimodális modellek bizonyos körülmények között támogathatják a betegségek korai felismerését és az orvosi döntés-előkészítést.
+
+Különösen értékes, hogy a kutatás nem egyetlen modellt vizsgált, hanem több, széles körben hozzáférhető rendszert hasonlított össze.
+
+**Fontos:** a vizsgálat ellenőrzött körülmények között készített klinikai fényképekre épült. Az eredmények nem általánosíthatók automatikusan otthoni mobiltelefonos képekre. A mesterséges intelligencia nem helyettesíti a bőrgyógyászati vizsgálatot, és az eredmények nem jelentenek önálló diagnosztikai vagy terápiás engedélyt.
+
+---
+
+## 2. BME: ma rendezik meg a felelős mesterséges intelligenciáról szóló magyar–erdélyi tudományos fórumot
+
+**Dátum:** 2026. november 30., 15:00  
+**Helyszín:** Budapesti Műszaki és Gazdaságtudományi Egyetem  
+**Kategória:** magyar MI-kutatás, felsőoktatás, magyarázható MI  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A BME a Magyar Tudomány Ünnepéhez kapcsolódóan ma rendezi meg a **„Mesterséges Intelligencia Felelősségteljes Módon – Kihívások és Megoldások”** című tudományos workshopot.
+
+A rendezvény szervezésében a BME Távközlési és Mesterséges Intelligencia Tanszéke, a Babeș–Bolyai Tudományegyetem és a Kolozsvári Műszaki Egyetem vesz részt.
+
+A program a mesterséges intelligencia megbízhatóságával és felelős alkalmazásával kapcsolatos kutatási kérdésekre koncentrál.
+
+**Forrás:**
+
+[BME – Mesterséges Intelligencia Felelősségteljes Módon: Kihívások és Megoldások, hivatalos program](https://tudprog.bme.hu/tudomany_unnepe/2026/MTA-MI-TMIT26.html)
+
+### Miért lényeges?
+
+A nemzetközi frontier-MI fejlesztések gyorsulásával párhuzamosan egyre fontosabbá válik a rendszerek értelmezhetősége, ellenőrizhetősége és megbízhatósága.
+
+A magyar és erdélyi felsőoktatási intézmények együttműködése elősegítheti a közös kutatási programok és oktatási kompetenciák fejlődését.
+
+**Fontos:** a rendezvény a november 28-i összefoglalóban előzetesként már szerepelt. Ma aktuális eseményként emelem ki; a konferencia eredményei a reggeli hírlezáráskor még nem ismertek.
+
+---
+
+## 3. Magyar közigazgatás: ismét napirendre került az MI által támogatott döntések emberi ellenőrzése
+
+**Eredeti NMHH-közlemény:** október 1.  
+**Új szakmai hírlevél:** november 30.  
+**Kategória:** magyar MI-szabályozás, közigazgatás, emberi felügyelet  
+**Jelentőség:** 🟠 FONTOS MAGYAR VONATKOZÁS
+
+Az eGov Hírlevél november 30-i kiadása ismét kiemelte a Nemzeti Média- és Hírközlési Hatóság korábbi szakmai konferenciájának megállapításait.
+
+A konferencia központi kérdése az volt, hogyan alkalmazható a mesterséges intelligencia a közigazgatásban úgy, hogy az emberi döntési felelősség és a jogszerű működés biztosított maradjon.
+
+A szakértők szerint az MI jelentősen támogathatja a hatósági munkát, ugyanakkor különös figyelmet igényel az előállított információk ellenőrzése és a döntések indokolhatósága.
+
+**Források:**
+
+[eGov Hírlevél – 48. szám, 2026. november 30.](https://hirlevel.egov.hu/hirlevel-2/2026-2/48-szam-2026-november-30/)
+
+[NMHH – Az emberi kontroll az MI hatósági alkalmazásának alapja](https://nmhh.hu/cikk/261702/Az_emberi_kontroll_az_MI_hatosagi_alkalmazasanak_alapja)
+
+### Miért lényeges?
+
+A közintézményekben alkalmazott mesterséges intelligenciánál a hatékonyság mellett alapvető követelmény az elszámoltathatóság.
+
+Egy hatósági döntésnek akkor is indokolhatónak, ellenőrizhetőnek és szükség esetén korrigálhatónak kell lennie, ha annak előkészítésében MI-rendszer vett részt.
+
+A magyar közigazgatás számára ezért az MI bevezetését adatvédelmi, információbiztonsági, jogi és oktatási intézkedésekkel együtt célszerű megvalósítani.
+
+**Fontos:** ez nem új november 30-i hatósági döntés vagy jogszabály. Egy korábbi szakmai álláspont aktualizált hírlevélbeli kiemeléséről van szó.
+
+---
+
+## 4. Cyber Monday: a magyar webáruházak számára is felértékelődhet az MI-alapú keresési és vásárlási láthatóság
+
+**Aktuális dátum:** november 30.  
+**Kapcsolódó nemzetközi adatok:** november 27–29.  
+**Kategória:** magyar e-kereskedelem, digitális marketing, autonóm MI-ügynökök  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A mai Cyber Monday előtt közzétett nemzetközi kereskedelmi adatok arra utalnak, hogy a mesterséges intelligencia egyre fontosabb szerepet kap a vásárlási döntések előkészítésében.
+
+Az Adobe Analytics szerint a november 27-i amerikai Black Friday során az MI-eszközökről a webáruházakhoz érkező forgalom körülbelül megduplázódott az előző évhez képest.
+
+Ez a magyar webáruházak számára is fontos stratégiai jelzés.
+
+A hagyományos keresőoptimalizálás mellett egyre nagyobb szerepet kaphat a **GEO (Generative Engine Optimization)**, vagyis annak elősegítése, hogy egy vállalat és termékei pontosan jelenjenek meg a generatív MI-rendszerek válaszaiban.
+
+**Források:**
+
+[The Financial Express – Black Friday és Cyber Monday értékesítési adatok, MI-alapú forgalom](https://www.financialexpress.com/world-news/us-news/cyber-week-online-spending-set-to-hit-record-47-5-billion-as-black-friday-sales-jump-111/4396104/)
+
+[Reuters – Adobe: US Black Friday online sales to cross $13 billion](https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031)
+
+### Miért lényeges Magyarország számára?
+
+A magyar vállalkozásoknak a következő években egyre inkább fel kell készülniük arra, hogy ügyfeleik nem közvetlenül keresőmotorokon vagy webáruházakon keresztül tájékozódnak, hanem MI-asszisztensek segítségével.
+
+Ennek megfelelően felértékelődhet:
+
+- A strukturált és naprakész termékinformáció.
+- Az egyértelmű ár- és készletadat.
+- A hiteles vásárlói értékelések kezelése.
+- A géppel feldolgozható termékkatalógus.
+- Az MI-ügynökökkel kompatibilis fizetési és rendelési infrastruktúra.
+
+**Fontos:** ez nem önálló magyar piaci mérés, hanem a friss nemzetközi eredmények magyar gazdasági vonatkozásának elemzése. A magyar Cyber Monday tényleges forgalmi adatai a reggeli hírlezáráskor még nem állnak rendelkezésre.
+
+---
+
+# 📊 A NOVEMBER 30-I NAP LEGFONTOSABB MI-TRENDJEI
+
+## 1. Az MI egyre nagyobb mértékben járul hozzá saját fejlesztéséhez
+
+A Google DeepMind vezetőjének interjúja és a korábbi független kutatások egyaránt arra utalnak, hogy az MI-kutatásban egyre fontosabb szerepet játszanak maguk a fejlett MI-rendszerek.
+
+Ez gyorsíthatja:
+
+- Az algoritmusok fejlesztését.
+- A programozási feladatok végrehajtását.
+- A kutatási kísérletek tervezését.
+- A modellek optimalizálását.
+- A tudományos hipotézisek ellenőrzését.
+
+**Következtetés:** az MI-technológia fejlődési sebességét egyre inkább maga az MI is meghatározhatja.
+
+---
+
+## 2. A tudományos eredmények ellenőrizhetősége stratégiai jelentőségűvé válik
+
+A matematikai kutatók tanácskozása, a kriptográfiai szakértői csoport létrejötte és a Semmelweis Egyetem vizsgálata különböző oldalról világít rá ugyanarra a kérdésre.
+
+A mesterséges intelligencia által előállított eredmények értéke attól is függ, hogy:
+
+- Ellenőrizhetők-e.
+- Reprodukálhatók-e.
+- Megfelelően értelmezhetők-e.
+- Biztonságosan alkalmazhatók-e a gyakorlatban.
+
+**Következtetés:** a tudományos MI következő fontos fejlődési területe a generálás és a formális, kísérleti vagy szakértői validáció összekapcsolása.
+
+---
+
+## 3. Az MI-ügynökök önálló gazdasági szereplőkké válhatnak
+
+A Black Friday eredményei azt mutatják, hogy az MI már nemcsak információkat keres, hanem egyre gyakrabban támogat konkrét vásárlási műveleteket is.
+
+Ez átalakíthatja a vállalatok ügyfélszerzési, marketing- és értékesítési stratégiáit.
+
+A következő években az MI-ügynökök számára biztosított megfelelő információk, jogosultságok és tranzakciós lehetőségek ugyanolyan fontosak lehetnek, mint korábban a mobilalkalmazások vagy a keresőoptimalizálás.
+
+---
+
+## 4. A specializált modellek új vállalati lehetőségeket teremtenek
+
+A Liquid AI döntési modellje arra utal, hogy a nagy általános célú modellek mellett jelentős szerepet kaphatnak a kisebb, meghatározott feladatokra optimalizált rendszerek.
+
+A vállalati alkalmazásokban egyre fontosabb lehet a megfelelő egyensúly megtalálása:
+
+- Teljesítmény.
+- Válaszadási idő.
+- Feladatonkénti költség.
+- Megbízhatóság.
+- Adatbiztonság.
+- Emberi ellenőrzés.
+
+**Következtetés:** nem feltétlenül minden feladathoz a legerősebb MI-modell a legjobb választás.
+
+---
+
+## 5. A fizikai MI fejlődésében felértékelődik a memória
+
+A Robbyant robotikai fejlesztései azt mutatják, hogy a mesterséges intelligencia egyre intenzívebben kapcsolódik össze a fizikai világ érzékelésével és a térbeli információk feldolgozásával.
+
+A következő robotikai generációknál fontos képesség lehet, hogy a rendszerek hosszabb ideig megőrizzék és újra felhasználják környezetükre vonatkozó ismereteiket.
+
+Ez különösen fontos lehet az ipari és logisztikai feladatok automatizálásában.
+
+---
+
+## 6. A vállalati MI-biztonság teljes beszállítói láncot érint
+
+A Timee adatvédelmi incidense arra figyelmeztet, hogy az MI-rendszereket alkalmazó vállalatoknak nemcsak közvetlen szolgáltatóikat, hanem azok technológiai partnereit is figyelembe kell venniük.
+
+Az adatkezelés, a jogosultságok és a beszállítói kockázatok ellenőrzése a vállalati MI-irányítás alapvető részévé válhat.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | November 30. kiemelt fejleménye |
+|---|---|
+| Frontier-MI | Google DeepMind: az MI-vel támogatott MI-fejlesztés gyorsulása |
+| Kriptográfia | 21 szakértőből álló CIRG létrejötte |
+| Tudományos MI | A matematikusok szerepének újragondolása |
+| Autonóm kereskedelem | Megduplázódott az MI-eszközökről érkező amerikai webáruházi forgalom |
+| Specializált modellek | Liquid AI d1.3-ultra döntési modell |
+| Fizikai MI | Robbyant LingBot-Navi térbeli memória |
+| Vállalati adatbiztonság | Timee–Notion AI–Fireworks AI adatvédelmi incidens |
+| Magyar egészségügyi MI | Semmelweis: 93,1%-os pikkelysömör-felismerési pontosság |
+| Magyar felsőoktatás | BME: felelős mesterséges intelligencia workshop |
+| Magyar közigazgatás | Az emberi ellenőrzés jelentősége az MI-alapú döntésekben |
+| Magyar e-kereskedelem | Cyber Monday és az MI-alapú termékkeresés stratégiai jelentősége |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG SZÁMÁRA
+
+## 1. A tudományos MI és a szakterületi tudás összekapcsolása kiemelt lehetőség
+
+A Semmelweis Egyetem eredménye jól mutatja, hogy a nemzetközi MI-modellek és a hazai szaktudás összekapcsolásával értékes tudományos kutatások végezhetők.
+
+Magyarország számára különösen ígéretes lehet az egészségügyi, gyógyszeripari, matematikai és mérnöki MI-alkalmazások fejlesztése.
+
+## 2. Az MI-oktatásnak az eredmények ellenőrzésére is fel kell készítenie
+
+A korszerű MI-jártasság nem merülhet ki a promptok megfogalmazásában.
+
+Egyre fontosabbá válik:
+
+- A modellek kiválasztása és összehasonlítása.
+- Az eredmények kritikus ellenőrzése.
+- A források és hivatkozások validálása.
+- Az automatizált munkafolyamatok tervezése.
+- Az MI-ügynökök megfelelő felügyelete.
+
+## 3. A magyar vállalatoknak fel kell készülniük az autonóm MI-ügynökök megjelenésére
+
+A kereskedelmi, adminisztratív és informatikai munkafolyamatokban egyre több feladatot végezhetnek MI-rendszerek.
+
+A gazdasági előnyök kiaknázásához azonban szükség van megfelelő jogosultságkezelésre, ellenőrizhető működésre és a tényleges eredmények mérésére.
+
+## 4. Az adatbiztonság és a beszállítói kockázatok kezelése nem halasztható
+
+A vállalati és intézményi MI-stratégiáknak az adatfeldolgozási lánc egészére ki kell terjedniük.
+
+Az érzékeny adatok kezelésénél különösen fontos a szolgáltatói szerződések, az adatmegőrzési feltételek és az esetleges további adatfeldolgozók rendszeres felülvizsgálata.
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A kiadás elsősorban november 27–30-i, ellenőrizhető fejleményeket tartalmaz.
+- A nemzetközi válogatásban az elsődleges kutatási, vállalati és intézményi forrásokat, valamint a megbízható sajtóbeszámolókat részesítettem előnyben.
+- A korábbi kiadásokban szereplő híreket lehetőség szerint nem ismételtem meg.
+- A CIRG létrejötte új fejlemény; a kriptográfiai áttörésekkel kapcsolatos korábbi találgatások továbbra sem tekinthetők igazolt eredménynek.
+- A Google DeepMind vezetőjének állításai nem bizonyítják az emberi felügyelet nélküli teljes rekurzív önfejlesztés megvalósulását.
+- A Black Friday adatai különböző szolgáltatók eltérő mérési módszereiből származnak.
+- A Liquid AI benchmarkadatai meghatározott tesztfeladatokra vonatkoznak.
+- A Robbyant technológiája kutatási és fejlesztési célú kiadás.
+- A Timee adatvédelmi incidensét hivatalos vállalati közlemény erősítette meg.
+- A Semmelweis Egyetem eredményei nem jelentenek önálló orvosi diagnosztikai engedélyt.
+- A BME mai rendezvényét programelőzetesként ismertettem.
+- A hétfő reggeli hazai hírforgalomban nem sikerült négy önálló, új november 30-i magyar MI-bejelentést azonosítani. Ezért a magyar blokkban a friss kutatási beszámolót, a mai eseményt, a korábbi szakmai álláspont aktualizált kiemelését és egy nemzetközi hír magyar vonatkozását egyértelműen elkülönítettem.
+- Egyes nemzetközi sajtóforrások előfizetéshez kötöttek lehetnek.
+
+---
+
+**Napi összegzés – 2026. november 30.: A mesterséges intelligencia egyre nagyobb szerepet játszik saját fejlesztésében, a tudományos kutatásban, a kereskedelmi tranzakciókban és a fizikai világ automatizálásában. A technológiai fejlődés mellett az ellenőrizhetőség, az adatbiztonság és az emberi felelősség jelentősége is növekszik. Magyarország számára a hazai tudományos szakértelem, a felsőoktatási MI-kompetenciák és a biztonságos vállalati alkalmazások összekapcsolása teremthet tartós versenyelőnyt.**

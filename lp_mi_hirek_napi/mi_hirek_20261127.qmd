@@ -1,0 +1,701 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. november 27."
+author: "OpenAI - ChatGpt"
+date: "2026-11-27"
+temak: ["Bank of England: az MI-finanszírozás már a globális pénzügyi stabilitásra is kockázatot jelenthet", "Reuters: az amerikai korlátozások miatt jelentősen lassulhat a kínai frontier-MI fejlesztése", "NVIDIA: négy délkelet-ázsiai országba irányuló MI-szerverek szállítását függeszthették fel"]
+---
+
+**Hírlezárás:** 2026. november 27., 09:40 (CET)  
+**Vizsgált időszak:** elsősorban 2026. november 26–27.  
+**Tartalom:** 7 nemzetközi hír és 5 magyar vonatkozás.  
+**Kiemelt témák:** MI-finanszírozás, geopolitika, nyílt súlyú modellek, autonóm kibertámadások, vállalati automatizáció és oktatás.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A mai MI-hírekben a technológiai fejlődés gazdasági, geopolitikai és társadalmi következményei kerülnek előtérbe.
+
+**A nap legfontosabb fejleményei:**
+
+- A Bank of England szerint a legnagyobb technológiai infrastruktúra-szolgáltatók adósságai és szerződéses kötelezettségei együttesen meghaladhatják a 4000 milliárd dollárt.
+- Az amerikai chipkorlátozások és a modellek desztillációja elleni intézkedések lassíthatják a kínai MI-fejlesztéseket.
+- Az NVIDIA a Financial Times értesülése szerint négy délkelet-ázsiai országba irányuló MI-szerverek szállítását függesztette fel.
+- Svájcban megerősítették az első öt, MI-ügynökök segítségével végrehajtott kibertámadást.
+- Az orosz Sber bemutatta 708 milliárd paraméteres, nyílt súlyú GigaChat 4 modelljét.
+- Los Angeles iskolái ideiglenesen letiltották a Google kereső MI-generált összefoglalóit a diákok eszközein.
+- A német SAP sajtóértesülések szerint legalább tízezer munkahely megszüntetését mérlegeli.
+- Magyarországon konkrét vállalati MI-hatékonysági eredményeket ismertettek, ma pedig Veszprémben rendezik meg az AI Éjszakáját.
+
+**A nap fő üzenete:** a mesterséges intelligencia már nem csupán technológiai innováció, hanem a pénzügyi stabilitást, a nemzetközi kereskedelmet, a kritikus infrastruktúrákat, az oktatást és a vállalati működést egyaránt alakító stratégiai tényező.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 27.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#bank-of-england-az-mi-finanszírozás-már-a-globális-pénzügyi-stabilitásra-is-kockázatot-jelenthet">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">MI-finanszírozás</span></span>
+<span class="emi-ig-adat">4000 Mrd USD</span>
+<span class="emi-ig-adat-cimke">adósság és kötelezettség együttes potenciális értéke</span>
+<span class="emi-ig-tetel-cim">Bank of England: az MI-finanszírozás pénzügyi stabilitási kockázat lehet</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#reuters-az-amerikai-korlátozások-miatt-jelentősen-lassulhat-a-kínai-frontier-mi-fejlesztése">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Kínai MI</span></span>
+<span class="emi-ig-adat">GLM-5.5</span>
+<span class="emi-ig-adat-cimke">a Z.ai novemberre tervezett, csúszó modellje</span>
+<span class="emi-ig-tetel-cim">Reuters: az amerikai korlátozások lassíthatják a kínai frontier-MI fejlesztését</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#nvidia-négy-délkelet-ázsiai-országba-irányuló-mi-szerverek-szállítását-függeszthették-fel">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Exportkorlátozás</span></span>
+<span class="emi-ig-adat">4 ország</span>
+<span class="emi-ig-adat-cimke">délkelet-ázsiai célország, ahová a szállítás szünetel</span>
+<span class="emi-ig-tetel-cim">NVIDIA: felfüggesztett MI-szerver-szállítások Délkelet-Ázsiába</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#svájc-öt-mi-ügynökös-kibertámadást-erősítettek-meg-kritikus-infrastruktúrák-is-érintettek">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Kiberbiztonság</span></span>
+<span class="emi-ig-adat">5 eset</span>
+<span class="emi-ig-adat-cimke">megerősített MI-ügynökös támadás Svájcban</span>
+<span class="emi-ig-tetel-cim">Svájc: öt MI-ügynökös kibertámadás, kritikus infrastruktúrák is érintettek</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#oroszország-megjelent-a-708-milliárd-paraméteres-gigachat-4-nyílt-súlyú-modell">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Nyílt súlyú modell</span></span>
+<span class="emi-ig-adat">708 Mrd</span>
+<span class="emi-ig-adat-cimke">paraméter, 1 millió tokenes kontextusablak</span>
+<span class="emi-ig-tetel-cim">Sber: megjelent a GigaChat 4 nyílt súlyú modellcsalád</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#los-angeles-iskolái-letiltották-a-google-mi-generált-keresési-összefoglalóit">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">MI és oktatás</span></span>
+<span class="emi-ig-adat">AI Overview</span>
+<span class="emi-ig-adat-cimke">ideiglenesen letiltott Google-funkció a tanulói eszközökön</span>
+<span class="emi-ig-tetel-cim">Los Angeles iskolái letiltották a Google MI-generált keresési összefoglalóit</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#sap-legalább-tízezer-munkahely-megszüntetését-mérlegelhetik-az-mi-átalakulás-részeként">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">Munkaerőpiac</span></span>
+<span class="emi-ig-adat">10 000+</span>
+<span class="emi-ig-adat-cimke">mérlegelt leépítés, a létszám kb. egytizede</span>
+<span class="emi-ig-tetel-cim">SAP: legalább tízezer munkahely megszüntetését mérlegelhetik</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI már a pénzügyi stabilitást, a nemzetközi kereskedelmet, a kritikus infrastruktúrákat, az oktatást és a vállalati működést egyaránt alakító stratégiai tényező.</p>
+</figure>
+```
+
+## 1. Bank of England: az MI-finanszírozás már a globális pénzügyi stabilitásra is kockázatot jelenthet
+
+**Dátum:** 2026. november 26.  
+**Kategória:** MI-gazdaság, pénzügyi stabilitás, adatközpontok  
+**Jelentőség:** 🔴 KIEMELT
+
+A brit jegybank közzétette novemberi pénzügyi stabilitási jelentését, amelyben kiemelten foglalkozik a mesterséges intelligenciához kapcsolódó beruházások finanszírozásával.
+
+A Bank of England szerint az MI-infrastruktúra gyors bővülése egyre összetettebb pénzügyi kapcsolatokat hoz létre a technológiai vállalatok, adatközpont-üzemeltetők, bankok, biztosítók és magánhitelezők között.
+
+### A jelentés fontosabb számai
+
+| Mutató | Érték |
+|---|---:|
+| A hyperscalerek várható 2026-os kötvénykibocsátása | Több mint 305 milliárd USD |
+| A globális befektetési kategóriájú kötvénykibocsátásból való részesedésük | Körülbelül 8% |
+| Adósságok és mérlegen kívüli szerződéses kötelezettségek együttes potenciális értéke | Több mint 4000 milliárd USD |
+| MI-infrastruktúrához kapcsolódó hitelfelvétel | Közel kétszerese a 2025-ös szintnek |
+
+A jegybank szerint különösen nehezen átláthatóvá teszi a kockázatokat, hogy egyes technológiai vállalatok egyszerre befektetői, beszállítói és ügyfelei ugyanazon MI-ökoszisztéma szereplőinek.
+
+**Források:**
+
+[Bank of England – Financial Stability Report, November 2026](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026)
+
+[Reuters – Bank of England sees growing financial risks as AI borrowing surges](https://www.investing.com/news/economy-news/bank-of-england-sees-growing-financial-risks-as-ai-borrowing-surges-5052592)
+
+### Miért lényeges?
+
+Az MI-infrastruktúra finanszírozásában jelentkező problémák már nem feltétlenül maradnának a technológiai szektoron belül.
+
+Egy komolyabb beruházási vagy bevételi visszaesés a hitelezési piacokat, befektetési alapokat és más gazdasági ágazatokat is érinthetné.
+
+**Fontos:** a 4000 milliárd dolláros érték nem kizárólag MI-adósságot jelent. A nagy technológiai vállalatok adósságainak és egyéb szerződéses kötelezettségeinek becsült együttes potenciális értékéről van szó.
+
+---
+
+## 2. Reuters: az amerikai korlátozások miatt jelentősen lassulhat a kínai frontier-MI fejlesztése
+
+**Dátum:** november 26.  
+**Kategória:** kínai MI, modellfejlesztés, geopolitika  
+**Jelentőség:** 🔴 KIEMELT
+
+A Reuters több, az érintett vállalatok működését ismerő forrás alapján arról számolt be, hogy a kínai Z.ai és Moonshot AI következő generációs modelljeinek fejlesztése késedelmet szenvedhet.
+
+A Z.ai eredetileg novemberre tervezte a GLM-5.5 modell bemutatását, de a fejlesztés a Reuters értesülései szerint elmaradt az ütemtervtől.
+
+A Moonshot AI esetében a nagyobb modellgenerációk közötti időtartam akár a korábbi hat hónapról egy évre vagy még hosszabb időre növekedhet, amennyiben a vállalat elveszíti külföldi számítási kapacitásainak egy részét.
+
+### A két legfontosabb akadály
+
+- Az amerikai exportkorlátozások a külföldi adatközpontokon keresztüli számítási hozzáférést is érintik.
+- Az OpenAI és az Anthropic hatékonyabban próbálja megakadályozni, hogy más fejlesztők saját modelljeiket az általuk előállított válaszokon tanítsák.
+
+Utóbbi eljárást modelldesztillációnak nevezik, amely bizonyos esetekben jelentősen csökkentheti a versenyképes modellek létrehozásához szükséges ráfordítást.
+
+**Forrás:**
+
+[Reuters – US chip curbs, distillation crackdown threaten Chinese AI model development, sources say](https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154)
+
+### Miért lényeges?
+
+A kínai MI-vállalatok egyik fontos versenyelőnye az volt, hogy viszonylag alacsonyabb költséggel tudtak fejlett modelleket létrehozni.
+
+Ha egyszerre válik nehezebbé a számítási infrastruktúrához és az erősebb modellek tanításra használható válaszaihoz való hozzáférés, az megváltoztathatja a nemzetközi modellverseny ütemét.
+
+**Fontos:** a konkrét modellmegjelenési időpontok névtelen iparági források becslései, nem hivatalosan megerősített vállalati ütemtervek.
+
+---
+
+## 3. NVIDIA: négy délkelet-ázsiai országba irányuló MI-szerverek szállítását függeszthették fel
+
+**Dátum:** november 26–27.  
+**Kategória:** félvezetőipar, adatközpontok, exportkorlátozások  
+**Jelentőség:** 🔴 KIEMELT
+
+A Financial Times értesülései szerint az NVIDIA arra utasította gyártópartnereit, hogy függesszék fel bizonyos MI-szerverek szállítását négy délkelet-ázsiai országba.
+
+Az érintett országok:
+
+- Malajzia.
+- Szingapúr.
+- Thaiföld.
+- Indonézia.
+
+A beszámoló szerint a Dell és a Supermicro egyes ügyfeleit már tájékoztatta a szállítási korlátozásokról.
+
+A döntés hátterében a november 19-én életbe lépett amerikai exportellenőrzési követelmények állnak, amelyek célja annak megakadályozása, hogy kínai vállalatok harmadik országokon keresztül jussanak fejlett amerikai számítási kapacitáshoz.
+
+**Források:**
+
+[Malay Mail – A Financial Times beszámolója az NVIDIA délkelet-ázsiai szállításainak felfüggesztéséről](https://www.malaymail.com/news/money/2026/11/26/ft-nvidia-stops-ai-shipments-to-malaysia-singapore-thailand-indonesia-as-us-tightens-china-curbs/244856)
+
+[The Times – Nvidia halts server shipments to southeast Asian countries](https://www.thetimes.com/business/companies-markets/article/nvidia-halts-server-shipments-to-southeast-asian-countries-03vclf9qv)
+
+### Miért lényeges?
+
+Délkelet-Ázsia az elmúlt években a nemzetközi adatközponti beruházások egyik fontos célpontjává vált.
+
+A szigorodó amerikai szabályok nemcsak a kínai modellfejlesztőket érinthetik, hanem a regionális felhőszolgáltatók és adatközpontok üzleti terveit is.
+
+**A fő tanulság:** a fejlett MI-számítási kapacitás eloszlását egyre inkább geopolitikai és exportengedélyezési szempontok határozzák meg.
+
+**Fontos:** a szállítási felfüggesztés időtartama nem ismert. Nem minden NVIDIA-termékre vonatkozó, általános értékesítési tilalomról van szó.
+
+---
+
+## 4. Svájc: öt MI-ügynökös kibertámadást erősítettek meg, kritikus infrastruktúrák is érintettek
+
+**Első hivatalos közlés:** november 24.  
+**Új részletek:** november 26.  
+**Kategória:** autonóm MI-ügynökök, kiberbiztonság, kritikus infrastruktúrák  
+**Jelentőség:** 🔴 KIEMELT
+
+A svájci szövetségi kiberbiztonsági hivatal vezetője, Florian Schütz a svájci közszolgálati médiának adott interjúban új részleteket ismertetett az országban észlelt MI-támogatott kibertámadásokról.
+
+### Az eddig ismert adatok
+
+| Mutató | Eredmény |
+|---|---:|
+| Megerősített támadási esetek | 5 |
+| Érintett kritikusinfrastruktúra-üzemeltetők | 3 |
+| Sikeres rendszerkompromittálások az interjú szerint | 4 |
+| Jelentős szolgáltatáskiesés | Nem számoltak be ilyenről |
+
+A támadások vállalatokat és kritikus infrastruktúrákat egyaránt érintettek.
+
+Az érintett szervezetek pontos nevét és a támadók személyazonosságát nem hozták nyilvánosságra.
+
+**Források:**
+
+[Svájci Szövetségi Kiberbiztonsági Hivatal – Cyberattacks involving AI agents: First confirmed cases in Switzerland](https://www.bacs.admin.ch/en/26-ki-agenten-1-en)
+
+[SRF – Fünf bestätigte Fälle: Erstmals Cyberangriffe mit KI-Agenten in der Schweiz](https://www.srf.ch/news/schweiz/fuenf-bestaetigte-faelle-erstmals-cyberangriffe-mit-ki-agenten-in-der-schweiz)
+
+A fejleményhez kapcsolódóan a Microsoft november 25-én részletes biztonsági jelentést tett közzé arról, hogy állami hátterű és pénzügyileg motivált támadócsoportok egyaránt alkalmaznak MI-ügynökökre épülő támogató rendszereket.
+
+[Microsoft Security Blog – What defenders need to know about ARTEX, the agentic AI framework threat actors abuse](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/)
+
+### Miért lényeges?
+
+Az MI-ügynökök jelentősen felgyorsíthatják a már ismert informatikai sérülékenységek kihasználását.
+
+A vállalatoknak és közintézményeknek ezért különösen fontos a gyors biztonsági frissítés, a többtényezős hitelesítés, a minimális szükséges jogosultságok alkalmazása és a folyamatos rendszerfelügyelet.
+
+**Magyar vonatkozás:** az energetikai, vízügyi, közlekedési, pénzügyi és távközlési infrastruktúrák üzemeltetői számára ezek a fejlemények közvetlenül relevánsak.
+
+---
+
+## 5. Oroszország: megjelent a 708 milliárd paraméteres GigaChat 4 nyílt súlyú modell
+
+**Dátum:** november 26.  
+**Kategória:** nagy nyelvi modellek, nyílt súlyú MI, modellarchitektúrák  
+**Jelentőség:** 🔴 KIEMELT
+
+Az orosz Sber bemutatta GigaChat 4 modellcsaládját, amely két eltérő méretű, Mixture-of-Experts architektúrára épülő modellből áll.
+
+### A modellek főbb jellemzői
+
+| Mutató | GigaChat 4 708B | GigaChat 4 37B |
+|---|---:|---:|
+| Teljes paraméterszám | 708 milliárd | 37 milliárd |
+| Aktív paraméterek | Körülbelül 41 milliárd | Körülbelül 4 milliárd |
+| Kontextusablak | 1 millió token | 1 millió token |
+| Válaszadási mód | Instant és Reasoning | Instant és Reasoning |
+| Licenc | MIT | Korlátozott, nem kereskedelmi |
+
+A nagyobb modell egyetlen modellváltozatban támogatja a gyors válaszadást és az összetettebb következtetési feladatokat.
+
+### A fejlesztő által közölt benchmarkeredmények
+
+| Benchmark | GigaChat 4 708B | Korábbi GigaChat 3.5 |
+|---|---:|---:|
+| SWE-bench Verified | 80,89% | 64,70% |
+| Terminal-Bench 2.0 | 71,26% | 30,30% |
+| LiveCodeBench v6 | 88,82% | 85,40% |
+
+**Források:**
+
+[GigaChat 4 – Hivatalos technikai jelentés](https://giga.chat/blog/en/posts/gigachat-4-tech-report)
+
+[Hugging Face – GigaChat4-708B-A41B modell és benchmarkadatok](https://huggingface.co/ai-sage/GigaChat4-708B-A41B-GGUF)
+
+[Unite.AI – GigaChat 4 Debuts With 1M-Token Context and Two Model Sizes](https://www.unite.ai/gigachat-4-debuts-with-1m-token-context-and-two-model-sizes/)
+
+### Miért lényeges?
+
+A fejlemény azt mutatja, hogy a nagyméretű, nyílt súlyú modellek fejlesztése már nem kizárólag az Egyesült Államokra és Kínára koncentrálódik.
+
+Az ilyen modellek bővíthetik a saját infrastruktúrán működtethető MI-rendszerek választékát.
+
+**Fontos:** a benchmarkeredmények a fejlesztő saját mérésein alapulnak. A magyar nyelvi teljesítmény, a biztonsági tulajdonságok és a gyakorlati vállalati alkalmazhatóság külön vizsgálatot igényelnek. A két modell licencfeltételei eltérnek.
+
+---
+
+## 6. Los Angeles iskolái letiltották a Google MI-generált keresési összefoglalóit
+
+**Friss nemzetközi beszámoló:** november 26.  
+**Kategória:** MI és oktatás, gyermekvédelem, digitális kompetenciák  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Associated Press beszámolója szerint a Los Angeles-i tankerület ideiglenesen letiltotta a Google AI Overview funkcióját az iskolák által biztosított tanulói eszközökön.
+
+A döntés célja, hogy a diákok életkoruknak megfelelő, biztonságos digitális környezetben tanulhassanak.
+
+A tankerület korábban már korlátozta a Google beszélgetésalapú AI Mode funkcióját is a tanulók számára.
+
+A Google ugyanakkor arra hívta fel a figyelmet, hogy a mesterséges intelligencia egyre szorosabban beépül a keresési szolgáltatásokba, ezért az MI-funkciók teljes elkülönítése technológiai és termékfejlesztési szempontból is problémás.
+
+**Forrás:**
+
+[Associated Press – As Google threatens to cut schools' search access, Los Angeles blocks AI features](https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1)
+
+### Miért lényeges?
+
+Az oktatásban az egyik legfontosabb kérdés, hogyan lehet úgy használni a mesterséges intelligenciát, hogy az ne helyettesítse a tanulók önálló gondolkodását.
+
+A Los Angeles-i eset arra is rámutat, hogy az oktatási intézményeknek egyre nehezebb lesz teljesen elkülöníteniük a hagyományos digitális szolgáltatásokat az MI-funkcióktól.
+
+A következő években ezért az MI-jártasság, a kritikus forrásértékelés és az önálló problémamegoldás oktatása egyre fontosabbá válhat.
+
+**Fontos:** a döntés ideiglenes korlátozás, nem az MI minden oktatási alkalmazásának végleges elutasítása.
+
+---
+
+## 7. SAP: legalább tízezer munkahely megszüntetését mérlegelhetik az MI-átalakulás részeként
+
+**Friss beszámoló:** november 27.  
+**Kategória:** európai technológiai ipar, munkaerőpiac, vállalati MI  
+**Jelentőség:** 🔴 KIEMELT
+
+A Financial Times értesülése szerint az SAP vezetői olyan szervezeti átalakítást mérlegelnek, amely legalább tízezer munkahelyet érinthet.
+
+Ez a vállalat jelenlegi munkavállalói létszámának megközelítőleg egytizedét jelentené.
+
+A német szoftvervállalat üzleti modellje fokozatosan a hagyományos szoftverlicencektől a felhőalapú előfizetések és az MI-vel támogatott vállalati szolgáltatások felé mozdul el.
+
+A tervezett átalakulás hátterében az MI alkalmazása mellett költséghatékonysági, piaci és versenyképességi szempontok is állhatnak.
+
+**Forrás:**
+
+[Financial Times – SAP explores at least 10,000 job cuts](https://www.ft.com/content/ef05b4ab-7944-44ae-ad00-15475f8c1ec9)
+
+### Miért lényeges?
+
+Az SAP Európa egyik legfontosabb technológiai vállalata, rendszereit világszerte számos nagyvállalat használja.
+
+Az eset azt mutatja, hogy a mesterséges intelligencia nemcsak a technológiai vállalatok termékeit, hanem saját belső működésüket és munkaerőigényüket is átalakíthatja.
+
+**Magyar vonatkozás:** a hazai vállalatirányítási rendszerek fejlesztői, SAP-tanácsadói és üzleti szolgáltatóközpontjai számára felértékelődhet az MI-integrációval és folyamat-automatizációval kapcsolatos szakértelem.
+
+**Fontos:** a leépítési terv sajtóértesülés, nem végleges vállalati döntés. Magyarországi létszámcsökkentést nem sikerült megerősíteni. A Financial Times teljes cikke előfizetéshez kötött.
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 27.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">5 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#magyar-vállalati-sikertörténet-3045-perc-helyett-fél-egy-perc-alatt-készülnek-el-a-megbeszélések-összefoglalói">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Vállalati MI</span></span>
+<span class="emi-ig-adat">30–60 mp</span>
+<span class="emi-ig-adat-cimke">összefoglaló-készítés a korábbi 30–45 perc helyett</span>
+<span class="emi-ig-tetel-cim">Poliext: másodpercek alatt készülnek a megbeszélések MI-összefoglalói</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-fejlesztőcégek-az-mi-alapú-programozás-már-a-szervezeti-működést-is-átalakítja">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Szoftverfejlesztés</span></span>
+<span class="emi-ig-adat">3 cég</span>
+<span class="emi-ig-adat-cimke">pilot, ahol az eredmény egyezett a könyvelőével</span>
+<span class="emi-ig-tetel-cim">SMP Solutions és AI Budapest: az MI-alapú programozás a szervezetet is átalakítja</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-vállalatok-komoly-jogi-és-adatvédelmi-kockázatot-jelenthet-az-ellenőrizetlen-mi-használat">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">MI-megfelelés</span></span>
+<span class="emi-ig-adat">Shadow AI</span>
+<span class="emi-ig-adat-cimke">engedély nélkül használt MI-eszközök kockázata</span>
+<span class="emi-ig-tetel-cim">Taylor Wessing: jogi és adatvédelmi kockázat az ellenőrizetlen MI-használat</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyarország-saját-vizsgálatokkal-készítené-elő-a-tesla-fejlett-vezetéstámogató-rendszerének-engedélyezését">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Közlekedési MI</span></span>
+<span class="emi-ig-adat">Tesla FSD</span>
+<span class="emi-ig-adat-cimke">a vezetéstámogató rendszer saját hazai vizsgálata</span>
+<span class="emi-ig-tetel-cim">Vitézy Dávid: hazai vizsgálatok előzhetik meg a Tesla-rendszer engedélyezését</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#ma-veszprémben-rendezik-meg-az-ai-éjszakáját">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Tudománykommunikáció</span></span>
+<span class="emi-ig-adat">nov. 27.</span>
+<span class="emi-ig-adat-cimke">14:00–22:00, Pannon Egyetem, Veszprém</span>
+<span class="emi-ig-tetel-cim">MTA VEAB: Az AI Éjszakája a Pannon Egyetemen</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Magyarországon egyre több konkrét vállalati MI-eredmény jelenik meg, miközben a megfelelés, a biztonság és az MI-jártasság is felértékelődik.</p>
+</figure>
+```
+
+A hazai blokk a november 26-i vállalati konferencia konkrét tapasztalatait, a közlekedési MI-szabályozás fejleményeit és egy november 27-i tudományos rendezvényt tartalmaz.
+
+---
+
+## 1. Magyar vállalati sikertörténet: 30–45 perc helyett fél-egy perc alatt készülnek el a megbeszélések összefoglalói
+
+**Dátum:** november 26.  
+**Kategória:** magyar vállalati MI, termelékenység, automatizáció  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Portfolio AI & Digital Transformation 2026 konferenciáján Fehérvári Krisztina, a Poliext vezetője konkrét eredményeket ismertetett a vállalat MI-alapú munkafolyamatainak bevezetéséről.
+
+A 183 munkavállalót foglalkoztató vállalat több mint két éve használja a Minuteory rendszerét, amely a megbeszélések feldolgozását a feladatok és felelősök követésével kapcsolja össze.
+
+### A bemutatott eredmények
+
+| Mutató | Eredmény |
+|---|---|
+| Korábbi összefoglaló-készítési idő | 30–45 perc |
+| MI-vel támogatott összefoglaló-készítés | 30–60 másodperc |
+| Vállalati szervezeti egységek | 13 |
+| Exportpiacok | Több mint 35 ország |
+
+A rendszer az elhangzott információk mellett a döntéseket, felelősöket, határidőket és nyitott kérdéseket is rendszerezi.
+
+A vállalat vezetője az időmegtakarítás mellett a szervezeti átláthatóság és a feladatkövetés javulását emelte ki.
+
+**Forrás:**
+
+[Portfolio – Fél perc a korábbi fél óra helyett: így aknázza ki hatékonyan az AI-t egy magyar cég](https://www.portfolio.hu/uzlet/20261126/fel-perc-a-korabbi-fel-ora-helyett-igy-aknazza-ki-hatekonyan-az-ai-t-egy-magyar-ceg-879352)
+
+### Miért lényeges?
+
+Ez olyan hazai példa, amely nem pusztán általános MI-stratégiáról vagy kísérleti fejlesztésről szól, hanem konkrét munkafolyamatban tapasztalt időmegtakarításról.
+
+Különösen fontos tanulság, hogy az MI-megoldás értéke nemcsak a szövegek előállításában jelentkezik, hanem a vezetői információáramlás és a feladatkövetés javításában is.
+
+**Fontos:** az időmegtakarítás vállalati esettanulmányból származik. Nem tekinthető minden vállalatnál automatikusan elérhető eredménynek.
+
+---
+
+## 2. Magyar fejlesztőcégek: az MI-alapú programozás már a szervezeti működést is átalakítja
+
+**Dátum:** november 26.  
+**Kategória:** magyar szoftverfejlesztés, MI-ügynökök, vállalati innováció  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Portfolio konferenciáján az SMP Solutions és az AI Budapest szakemberei gyakorlati példákon keresztül mutatták be az MI-alapú szoftverfejlesztés fejlődését.
+
+Debreczi János, az SMP Solutions szakembere szerint az MI-alapú programozás egyik legfontosabb kihívása már nem önmagában a kód előállítása, hanem a fejlesztési és szervezeti folyamatok átalakítása.
+
+Gaál Norbert, az AI Budapest társalapítója egy könyvelést automatizáló kísérleti rendszert is bemutatott.
+
+Beszámolója szerint a rendszer egy könyvelőirodai pilotprojektben három vállalat esetében a könyvelőével egyező eredményeket állított elő.
+
+**Forrás:**
+
+[Portfolio – AI & Digital Transformation 2026: a konferencia részletes szakmai beszámolója](https://www.portfolio.hu/uzlet/20261126/jon-a-nagy-fordulat-a-ceges-vilagban-feje-tetejere-allitja-a-szervezetek-mukodeset-az-ai-forradalom-879280)
+
+### Miért lényeges?
+
+A magyar informatikai vállalatok számára egyre fontosabb kérdés, hogyan változtatható meg a teljes fejlesztési folyamat az autonóm MI-rendszerek alkalmazásával.
+
+A programozók szerepe fokozatosan eltolódhat a következő feladatok felé:
+
+- Rendszerarchitektúra megtervezése.
+- Üzleti követelmények meghatározása.
+- MI-ügynökök koordinálása.
+- Programkód és eredmények ellenőrzése.
+- Információbiztonsági és minőségi felügyelet.
+
+**Fontos:** a konferencián bemutatott egyedi pilotprojekt nem független, reprezentatív vizsgálat. Nem igazolja a könyvelői vagy fejlesztői munkakörök teljes kiválthatóságát.
+
+---
+
+## 3. Magyar vállalatok: komoly jogi és adatvédelmi kockázatot jelenthet az ellenőrizetlen MI-használat
+
+**Dátum:** november 26.  
+**Kategória:** magyar MI-szabályozás, AI Act, GDPR, Shadow AI  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+Kopasz János, a Taylor Wessing ügyvédi iroda szakértője a Portfolio konferenciáján arra figyelmeztetett, hogy a vállalatoknak már jelenleg is figyelembe kell venniük az MI-használathoz kapcsolódó adatvédelmi, információbiztonsági és szabályozási követelményeket.
+
+Az egyik kiemelt probléma a **Shadow AI**, vagyis a munkavállalók által a szervezet tudta vagy jóváhagyása nélkül alkalmazott MI-eszközök használata.
+
+Különösen kockázatos lehet üzleti dokumentumok, személyes adatok vagy bizalmas információk feltöltése nem engedélyezett MI-szolgáltatásokba.
+
+A vállalatoknak azt is vizsgálniuk kell, hogy az általuk beszerzett MI-megoldások milyen külső szolgáltatóktól, felhőinfrastruktúrától és adatfeldolgozóktól függenek.
+
+**Forrás:**
+
+[Portfolio – Hatalmas buktatóra figyelmeztet a szakértő: óriási büntetést hozhat a mesterséges intelligencia ellenőrizetlen használata](https://www.portfolio.hu/befektetes/20261126/hatalmas-buktatora-figyelmeztet-a-szakerto-oriasi-buntetest-hozhat-a-mesterseges-intelligencia-ellenorizetlen-hasznalata-879426)
+
+### Miért lényeges?
+
+A magyar vállalatok MI-stratégiájának szerves részévé kell válnia az információbiztonságnak, a kockázatkezelésnek és a dolgozók képzésének.
+
+### Gyakorlati következtetések
+
+- Az engedélyezett MI-eszközök nyilvántartása.
+- Egyértelmű adatkezelési szabályzat.
+- Munkavállalói MI-jártassági képzések.
+- Kockázatos felhasználási esetek előzetes értékelése.
+- Az autonóm ügynökök jogosultságainak korlátozása.
+- Emberi jóváhagyási és ellenőrzési pontok kialakítása.
+
+**Fontos:** az elhangzottak szakértői jogi értékelések. Az egyes kötelezettségek alkalmazhatósága a szervezet és az adott MI-rendszer körülményeitől függ.
+
+---
+
+## 4. Magyarország saját vizsgálatokkal készítené elő a Tesla fejlett vezetéstámogató rendszerének engedélyezését
+
+**Eredeti közlés:** november 25.  
+**Friss hazai sajtóvisszhang:** november 26.  
+**Kategória:** autonóm közlekedés, magyar szabályozás, járműipari MI  
+**Jelentőség:** 🟠 FONTOS MAGYAR VONATKOZÁS
+
+Vitézy Dávid közlekedési és beruházási miniszter egy friss tájékoztatásában a Tesla fejlett, MI-alapú vezetéstámogató rendszerének magyarországi engedélyezéséről beszélt.
+
+A tájékoztatás szerint Magyarország saját vizsgálatok alapján kíván meggyőződni arról, hogy a technológia megfelelően és biztonságosan működik-e a hazai közlekedési környezetben.
+
+Az engedélyezés során fontos szempont lehet:
+
+- A magyar közlekedési szabályok betartása.
+- A helyi útviszonyok kezelése.
+- A közlekedésbiztonsági teljesítmény.
+- A járművezetők felelősségének egyértelmű meghatározása.
+
+**Forrás:**
+
+[Villanyautósok – Vitézy Dávid szerint nem szabad elsietni a Tesla FSD hazai engedélyezését](https://villanyautosok.hu/2026/11/25/vitezy-david-szerint-nem-szabad-elsietni-a-tesla-fsd-hazai-engedelyezeset/)
+
+### Miért lényeges?
+
+A közlekedésben alkalmazott mesterséges intelligencia közvetlenül befolyásolhatja az emberek fizikai biztonságát.
+
+Ezért a technológia bevezetésénél nem elegendő a gyártói teljesítményadatokra támaszkodni: szükség van a helyi körülményekhez igazodó vizsgálatokra és egyértelmű felelősségi szabályokra.
+
+**Fontos:** a vezetéstámogató rendszer nem azonos a teljesen autonóm, emberi felügyelet nélkül működő önvezető járművel. A nyilatkozat nem jelent már megadott magyarországi engedélyt.
+
+---
+
+## 5. Ma Veszprémben rendezik meg az AI Éjszakáját
+
+**Dátum:** 2026. november 27., 14:00–22:00  
+**Helyszín:** Pannon Egyetem, Felső Kampusz, Veszprém  
+**Kategória:** magyar MI-kutatás, oktatás, robotika, tudománykommunikáció  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Magyar Tudományos Akadémia Veszprémi Akadémiai Bizottságának Mesterséges Intelligencia és Jövőkutatás Munkabizottsága interdiszciplináris tudományos fórumot szervez **Az AI Éjszakája** címmel.
+
+A rendezvény előadásokkal, workshopokkal, kutatói konzultációkkal és interaktív bemutatókkal ismerteti meg a résztvevőket a mesterséges intelligencia különböző alkalmazási területeivel.
+
+### A meghirdetett program főbb témái
+
+- Humanoid robotika.
+- Dróntechnológia.
+- MI az oktatásban.
+- Egészségügyi MI-alkalmazások.
+- A generált információk megbízhatósága.
+- Adatvédelem és kiberbiztonság.
+- Az MI etikai és társadalmi következményei.
+
+**Forrás:**
+
+[Magyar Tudományos Akadémia – Az AI Éjszakája, hivatalos eseményprogram](https://mta.hu/esemenynaptar/2026-11-27-az-ai-ejszakaja-6488)
+
+### Miért lényeges?
+
+A magyar MI-kompetenciák fejlesztéséhez nemcsak felsőoktatási képzésekre és vállalati beruházásokra van szükség, hanem szélesebb körű tudományos ismeretterjesztésre is.
+
+Az ilyen rendezvények segíthetik a kutatók, hallgatók, oktatók, vállalkozások és érdeklődők közötti kapcsolatépítést.
+
+**Fontos:** a rendezvény ma délután kezdődik. A reggeli hírlezáráskor a program ismert, az esemény szakmai eredményei még nem.
+
+---
+
+# 📊 A NOVEMBER 27-I NAP LEGFONTOSABB MI-TRENDJEI
+
+## 1. Az MI-boom finanszírozása rendszerszintű gazdasági kérdéssé válik
+
+A Bank of England jelentése azt mutatja, hogy az MI-infrastruktúrához kapcsolódó pénzügyi kötelezettségek már a globális tőkepiacok működését is befolyásolhatják.
+
+A következő időszak fontos kérdései:
+
+- Milyen gyorsan térülnek meg az adatközponti beruházások?
+- Fenntarthatók-e a magas vállalati értékeltségek?
+- Mennyire átláthatók az MI-iparág finanszírozási konstrukciói?
+- Milyen gazdasági hatása lenne az MI-szolgáltatások iránti kereslet visszaesésének?
+
+**Következtetés:** a technológiai növekedés mellett a pénzügyi fenntarthatóság is stratégiai tényezővé vált.
+
+---
+
+## 2. A számítási kapacitás feletti ellenőrzés meghatározza a nemzetközi modellversenyt
+
+A kínai modellfejlesztők lehetséges késedelmei és az NVIDIA délkelet-ázsiai szállítási korlátozásai egymással összefüggő folyamatok.
+
+A fejlett MI-rendszerek létrehozásához szükséges infrastruktúra egyre inkább stratégiai erőforrás.
+
+Európa számára ez különösen fontossá teheti a saját számítási kapacitások, kutatási infrastruktúrák és szuverén felhőszolgáltatások fejlesztését.
+
+---
+
+## 3. Az autonóm kibertámadások miatt felgyorsul az információbiztonsági verseny
+
+A svájci esetek és a Microsoft jelentése egyaránt azt mutatják, hogy a mesterséges intelligenciával támogatott kibertámadások már gyakorlati, nem pusztán elméleti problémát jelentenek.
+
+A szervezeteknek egyre gyorsabban kell reagálniuk a sérülékenységekre és biztonsági eseményekre.
+
+**Következtetés:** a fejlett MI-rendszerek alkalmazása mellett az MI-alapú támadásokkal szembeni védekezés is alapvető vállalati kompetenciává válik.
+
+---
+
+## 4. A nyílt súlyú modellek tovább növelik a technológiai választékot
+
+A GigaChat 4 megjelenése azt jelzi, hogy a nagyméretű modellek fejlesztése több országban és technológiai ökoszisztémában is folytatódik.
+
+A vállalatok számára a nyílt súlyú modellek új telepítési lehetőségeket kínálhatnak.
+
+A modellválasztásnál azonban nem elegendő a paraméterszám vagy egy benchmarkeredmény vizsgálata.
+
+Fontos a licenc, az adatbiztonság, a nyelvi teljesítmény, a működtetési költség és a szabályozási megfelelés értékelése is.
+
+---
+
+## 5. Magyarországon egyre több konkrét vállalati MI-eredmény jelenik meg
+
+A Poliext esettanulmánya és a hazai szoftverfejlesztők beszámolói azt mutatják, hogy az MI alkalmazása bizonyos területeken már túlmutat az általános kísérletezésen.
+
+A következő fejlődési szakaszban különösen fontos lehet:
+
+- A munkafolyamatok átalakítása.
+- A tényleges időmegtakarítás mérése.
+- A felhasználói kompetenciák fejlesztése.
+- A minőségellenőrzés.
+- A gazdasági megtérülés vizsgálata.
+
+---
+
+## 6. Az oktatásban az MI-használat minősége fontosabb, mint annak puszta engedélyezése
+
+A Los Angeles-i iskolai korlátozások és a mai veszprémi tudományos fórum két különböző oldalról közelítik meg az MI oktatási hatását.
+
+Az egyik az ellenőrizetlen használat kockázataira, a másik a technológia megismerésére és tudatos alkalmazására koncentrál.
+
+A magyar oktatási rendszer számára is kulcskérdés, hogyan alakítható ki olyan MI-jártasság, amely mellett megmarad az önálló gondolkodás, a kritikus információértékelés és a szakmai problémamegoldás képessége.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | November 27. kiemelt fejleménye |
+|---|---|
+| MI-finanszírozás | Bank of England: több mint 4000 milliárd USD potenciális pénzügyi kitettség |
+| Kínai modellverseny | A Z.ai és a Moonshot AI fejlesztéseinek lehetséges késedelme |
+| MI-hardver | NVIDIA: négy délkelet-ázsiai országot érintő szállítási korlátozás |
+| MI-kiberbiztonság | Svájc: öt megerősített MI-ügynökös támadási eset |
+| Nyílt súlyú modellek | Sber GigaChat 4, 708 milliárd paraméter |
+| MI és oktatás | Los Angeles: a Google MI-összefoglalóinak korlátozása |
+| Európai munkaerőpiac | SAP: legalább tízezer munkahelyet érintő leépítés mérlegelése |
+| Magyar vállalati hatékonyság | Poliext: 30–45 perc helyett 30–60 másodperces összefoglaló-készítés |
+| Magyar szoftverfejlesztés | Autonóm MI-ügynökök és fejlesztési folyamatok átalakítása |
+| Magyar MI-megfelelés | Shadow AI és vállalati adatvédelmi kockázatok |
+| Magyar közlekedési MI | Tesla vezetéstámogató rendszerének hazai vizsgálata |
+| Magyar MI-tudomány | Az AI Éjszakája, Pannon Egyetem, Veszprém |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG SZÁMÁRA
+
+## 1. Az MI-beruházásokat mérhető üzleti eredményekhez kell kapcsolni
+
+A nemzetközi pénzügyi kockázatok és a magyar vállalati esettanulmányok közös tanulsága, hogy az MI alkalmazásának értékét konkrét eredményekkel érdemes igazolni.
+
+Ilyen lehet a megtakarított munkaidő, a csökkenő hibaarány, a gyorsabb ügyfélkiszolgálás vagy a növekvő termelékenység.
+
+## 2. Az MI-jártasság egyre fontosabb vállalati és oktatási kompetencia
+
+Az egyszerű felhasználói ismeretek mellett szükség van az MI-rendszerek működésének, korlátainak, adatvédelmi követelményeinek és ellenőrzési módszereinek megértésére.
+
+## 3. Az európai technológiai önállóság felértékelődik
+
+A számítási kapacitásokhoz való hozzáférés geopolitikai bizonytalansága indokolttá teszi az európai és hazai kutatási infrastruktúrák fejlesztését.
+
+## 4. Az MI-biztonságnak a technológiai bevezetéssel párhuzamosan kell fejlődnie
+
+A vállalatok számára az autonóm ügynökök alkalmazása csak akkor jelenthet fenntartható előnyt, ha megfelelő jogosultságkezelési, naplózási és emberi ellenőrzési mechanizmusokkal működik együtt.
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A válogatás elsősorban november 26–27-i hírekre, hivatalos jelentésekre és szakmai beszámolókra épül.
+- A korábbi bejelentések esetében külön jelöltem az eredeti esemény és az új információ közzétételének dátumát.
+- A Bank of England pénzügyi adatai hivatalos jegybanki jelentésből származnak; a 4000 milliárd dollár nem kizárólag MI-adósság.
+- A kínai MI-modellek késedelme sajtóértesülés, a végleges megjelenési időpontok nem ismertek.
+- Az NVIDIA szállítási korlátozásairól szóló eredeti Financial Times-cikk teljes szövegét nem sikerült elérni, ezért más, ellenőrizhető sajtóbeszámolókat is megjelöltem.
+- A svájci kibertámadások pontosított esetszámai a kiberbiztonsági hivatal vezetőjének november 26-i interjújából származnak.
+- A GigaChat 4 benchmarkeredményei fejlesztői mérések, nem független teljesítményigazolások.
+- A SAP esetében sajtóértesülésről és mérlegelt intézkedésről van szó, nem végleges leépítési döntésről.
+- A magyar vállalati blokk három tétele ugyanazon november 26-i konferencia különböző szakmai előadásaira épül.
+- A magyar vállalati esettanulmányok eredményei nem általánosíthatók automatikusan minden szervezetre.
+- A veszprémi AI Éjszakája esetében a hivatalos programot ismertettem.
+- Egyes nemzetközi gazdasági források előfizetéshez kötöttek.
+
+---
+
+**Napi összegzés – 2026. november 27.: A mesterséges intelligencia fejlődésének gazdasági és társadalmi hatásai egyre szélesebb körben jelentkeznek. A számítási infrastruktúrához való hozzáférés, a pénzügyi fenntarthatóság, az autonóm rendszerek biztonsága és a munkavállalói kompetenciák egyaránt meghatározzák a következő MI-korszakot. Magyarország számára a legfontosabb lehetőség a fejlett technológiák mérhető gazdasági értéket teremtő, biztonságos és tudatos alkalmazása.**

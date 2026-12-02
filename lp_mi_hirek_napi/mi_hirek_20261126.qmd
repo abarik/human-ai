@@ -1,0 +1,694 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. november 26."
+author: "OpenAI - ChatGpt"
+date: "2026-11-26"
+temak: ["SpaceX: egymillió műholdból álló, világűrbe telepített MI-adatközponti hálózat kapott feltételes engedélyt", "ShellBench: a legjobb MI-ügynökök is a hétköznapi feladatok közel 40%-ában hibáznak", "PrismML: mindössze 5,9 GB méretű, 27 milliárd paraméteres MI-modell jelent meg"]
+---
+
+**Hírlezárás:** 2026. november 26., 09:17 (CET)  
+**Vizsgált időszak:** elsősorban 2026. november 24–26.  
+**Tartalom:** 7 nemzetközi hír és 4 magyar vonatkozás.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A mai MI-hírek középpontjában a számítási infrastruktúra radikális átalakulása, az autonóm MI-ügynökök megbízhatósága, a lokálisan futtatható modellek fejlődése és a kínai–amerikai modellverseny áll.
+
+**A nap legfontosabb fejleményei:**
+
+- Az amerikai FCC feltételes engedélyt adott a SpaceX akár egymillió műholdból álló, világűrbe telepített adatközponti hálózatára.
+- A ShellBench új kutatása szerint a legfejlettebb MI-ügynökök is a hétköznapi feladatok közel 40%-ában hibáznak.
+- A PrismML mindössze 5,9 GB méretű, 27 milliárd paraméteres, helyben futtatható modellt mutatott be.
+- Az Anthropic lehetővé teszi, hogy a Claude-ban létrehozott interaktív eszközök önálló asztali alkalmazásként működjenek.
+- A kínai nyílt súlyú modellek egyre komolyabb árversenyre kényszerítik az amerikai MI-fejlesztőket.
+- A Workday MI-termékeihez kapcsolódó új szerződéses érték megháromszorozódott.
+- Magyarországon ma rendezik meg a Portfolio AI & Digital Transformation 2026 konferenciáját, miközben a hazai fejlesztésű, szuverén MI-platformok is egyre nagyobb figyelmet kapnak.
+
+**A nap fő üzenete:** az MI-versenyben a modellintelligencia mellett egyre nagyobb jelentősége van a működtetési költségnek, az adatbiztonságnak, a megbízhatóságnak és a technológiai önállóságnak.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 26.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#spacex-egymillió-műholdból-álló-világűrbe-telepített-mi-adatközponti-hálózat-kapott-feltételes-engedélyt">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">MI-infrastruktúra</span></span>
+<span class="emi-ig-adat">1 millió</span>
+<span class="emi-ig-adat-cimke">adatfeldolgozó műholdra szóló feltételes FCC-engedély</span>
+<span class="emi-ig-tetel-cim">SpaceX: feltételes engedély a világűrbe telepített MI-adatközponti hálózatra</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#shellbench-a-legjobb-mi-ügynökök-is-a-hétköznapi-feladatok-közel-40-ában-hibáznak">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">MI-ügynökök</span></span>
+<span class="emi-ig-adat">62,5%</span>
+<span class="emi-ig-adat-cimke">a legjobb eredmény (GPT-6 Astra) a 100 feladaton</span>
+<span class="emi-ig-tetel-cim">ShellBench: a legjobb MI-ügynökök is a hétköznapi feladatok közel 40%-ában hibáznak</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#prismml-mindössze-59-gb-méretű-27-milliárd-paraméteres-mi-modell-jelent-meg">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Helyi MI</span></span>
+<span class="emi-ig-adat">5,9 GB</span>
+<span class="emi-ig-adat-cimke">a 27 milliárd paraméteres modell tárolási mérete</span>
+<span class="emi-ig-tetel-cim">PrismML: helyben futtatható Ternary Bonsai 2.5 27B modell</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#anthropic-a-claude-ban-létrehozott-eszközök-önálló-mac--és-windows-alkalmazásokká-alakíthatók">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Generatív MI</span></span>
+<span class="emi-ig-adat">Mac + Win</span>
+<span class="emi-ig-adat-cimke">asztali alkalmazásként telepíthető Artifactok (béta)</span>
+<span class="emi-ig-tetel-cim">Anthropic: a Claude-ban készült eszközök önálló asztali alkalmazássá alakíthatók</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#a-kínai-nyílt-súlyú-mi-modellek-egyre-nagyobb-nyomást-gyakorolnak-az-openai-ra-és-az-anthropicra">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Modellverseny</span></span>
+<span class="emi-ig-adat">GLM</span>
+<span class="emi-ig-adat-cimke">a Revolut egyes feladataihoz használt Z.ai modellcsalád</span>
+<span class="emi-ig-tetel-cim">Kínai nyílt súlyú modellek: növekvő nyomás az OpenAI-on és az Anthropicon</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#workday-megháromszorozódott-az-mi-termékekhez-kapcsolódó-új-szerződések-értéke">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Vállalati MI</span></span>
+<span class="emi-ig-adat">~150 M USD</span>
+<span class="emi-ig-adat-cimke">új évesített MI-szerződéses érték (ACV) a negyedévben</span>
+<span class="emi-ig-tetel-cim">Workday: megháromszorozódott az MI-termékek új szerződéses értéke</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#az-amerikai-mi-részvények-továbbra-is-rendkívül-volatilisek">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">MI-gazdaság</span></span>
+<span class="emi-ig-adat">−0,6%</span>
+<span class="emi-ig-adat-cimke">a Nasdaq Composite napi változása november 25-én</span>
+<span class="emi-ig-tetel-cim">Amerikai MI-részvények: továbbra is erős árfolyam-ingadozás</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI-versenyben a modellintelligencia mellett egyre nagyobb jelentősége van a működtetési költségnek, az adatbiztonságnak, a megbízhatóságnak és a technológiai önállóságnak.</p>
+</figure>
+```
+
+## 1. SpaceX: egymillió műholdból álló, világűrbe telepített MI-adatközponti hálózat kapott feltételes engedélyt
+
+**Dátum:** 2026. november 25–26.  
+**Kategória:** MI-infrastruktúra, űrtechnológia, energetika  
+**Jelentőség:** 🔴 KIEMELT
+
+Az amerikai Szövetségi Kommunikációs Bizottság (FCC) november 25-én feltételes engedélyt adott a SpaceX **Starmind** nevű projektjére, amelynek keretében akár egymillió, adatfeldolgozásra alkalmas műholdat telepíthetnek a világűrbe.
+
+A kezdeményezés célja, hogy az MI-modellek növekvő számítási igényének egy részét földi adatközpontok helyett orbitális infrastruktúra szolgálja ki.
+
+**Források:**
+
+[Reuters – US authorizes SpaceX to deploy 1 million satellites for data centers in space](https://tech.yahoo.com/science/articles/us-authorizes-spacex-deploy-1-165725964.html)
+
+[TechCrunch – FCC approves SpaceX plan to put AI data centers in space](https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/)
+
+### A projekt fontosabb jellemzői
+
+- Akár egymillió adatfeldolgozó műhold.
+- Napenergiára épülő energiaellátási koncepció.
+- Optikai kommunikációs összeköttetések.
+- Az első működő egységek telepítésének határideje 2033.
+- Fokozatos, több évig tartó infrastruktúra-fejlesztés.
+
+A projekt ugyanakkor jelentős mérnöki, gazdasági és környezetvédelmi kihívásokkal jár. Különösen nehéz kérdés a processzorok hűtése, a műholdak pályára állításának költsége és az űrszemét keletkezésének megelőzése.
+
+[Associated Press – FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical](https://apnews.com/article/b9897fe06f851ffaf92fd304ae69075c)
+
+### Miért lényeges?
+
+Az MI fejlődésének egyik legfontosabb fizikai korlátja az energiaellátás és az adatközpontok telepítéséhez szükséges infrastruktúra.
+
+Ha gazdaságosan megvalósíthatóvá válna az űrbeli számítási kapacitás, az hosszabb távon átalakíthatná a globális MI-infrastruktúra piacát.
+
+**Fontos:** a hatósági engedély nem jelenti azt, hogy a technológia már működik, vagy hogy mind az egymillió műholdat ténylegesen pályára állítják. A projekt további engedélyezési és megvalósíthatósági kérdései nyitottak.
+
+---
+
+## 2. ShellBench: a legjobb MI-ügynökök is a hétköznapi feladatok közel 40%-ában hibáznak
+
+**Kutatási bejelentés:** november 24.  
+**Friss nemzetközi értékelések:** november 25.  
+**Kategória:** autonóm MI-ügynökök, benchmarkok, megbízhatóság  
+**Jelentőség:** 🔴 KIEMELT
+
+Az OpenClaw Foundation, a Hugging Face, a Red Hat, a Parsewave és a Berkeley Egyetem kutatóinak együttműködésében új értékelési rendszer jelent meg **ShellBench** néven.
+
+A benchmark olyan hétköznapi feladatokat vizsgál, amelyeknél az MI-ügynököknek összetett digitális környezetben kell dolgozniuk: dokumentumokat, táblázatokat, e-maileket és más információforrásokat kell értelmezniük.
+
+A vizsgálat több mint tízmillió anonimizált MI-interakcióban megfigyelt feladatmintára épül.
+
+[OpenClaw – Introducing ShellBench, the benchmark for real-world tasks](https://openclaw.ai/blog/shellbench/)
+
+### A kutatás fontosabb eredményei
+
+| Mutató | Eredmény |
+|---|---:|
+| Vizsgált hétköznapi feladatok | 100 |
+| Értékelt futtatások | 53 100 |
+| GPT-6 Astra teljesítménye | 62,5% |
+| Claude Fable 5.2 teljesítménye | 61,9% |
+| GPT-6.1 Sol teljesítménye | 61,4% |
+| Legalább egy biztonsági követelményt megsértő futtatások | 15,7% |
+
+A kutatás szerint a legerősebb rendszerek teljesítménye ismételt futtatások során is jelentősen ingadozhat.
+
+Az egyébként helyes eredménnyel záruló futtatások közel tizedében szintén előfordult valamilyen biztonsági követelmény megsértése.
+
+[TechCrunch – Even the best AI agents struggle with everyday life](https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/)
+
+[Diary of a CTO – ShellBench: Best AI Agents Fail 4 in 10 Everyday Tasks](https://diaryofacto.org/shellbench-everyday-agent-failures)
+
+### Miért lényeges?
+
+Ez az egyik legfontosabb figyelmeztetés az autonóm MI-ügynökök vállalati alkalmazásával kapcsolatban.
+
+Egy modell kiemelkedő matematikai vagy programozási teljesítménye nem garantálja, hogy megbízhatóan kezel számlákat, határidőket, jogosultságokat vagy érzékeny dokumentumokat.
+
+**Gyakorlati következtetés:** a kritikus vállalati folyamatokban továbbra is szükség van emberi jóváhagyásra, automatikus ellenőrzésekre, naplózásra és megfelelő hozzáférési korlátokra.
+
+**Fontos:** a benchmark adott modelleket és futtatási keretrendszereket vizsgál. Az eredmények nem azonosak minden kereskedelmi MI-asszisztens tényleges felhasználói hibaarányával.
+
+---
+
+## 3. PrismML: mindössze 5,9 GB méretű, 27 milliárd paraméteres MI-modell jelent meg
+
+**Bejelentés:** november 24.  
+**Friss szakmai értékelések:** november 25.  
+**Kategória:** helyben futtatható MI, modelloptimalizáció, nyílt súlyú modellek  
+**Jelentőség:** 🔴 KIEMELT
+
+A PrismML bemutatta **Ternary Bonsai 2.5 27B** nevű új modelljét, amely a Qwen3.8 27B modellre épül.
+
+A fejlesztés különlegessége, hogy a modell súlyai nagymértékben tömörítettek: a rendszer mindössze körülbelül 5,9 GB tárhelyet igényel, miközben a gyártó szerint jelentős programozási és ügynökalapú képességeket őriz meg.
+
+A modell ternáris reprezentációt alkalmaz, amelyben a súlyok három lehetséges értéket vehetnek fel.
+
+[PrismML – Introducing Ternary Bonsai 2.5 27B](https://prismml.com/news/bonsai-2-5-27b)
+
+### Fontosabb teljesítményadatok
+
+| Benchmark | Bonsai 2 | Bonsai 2.5 | Teljes pontosságú alapmodell |
+|---|---:|---:|---:|
+| SWE-bench Verified | 60,8% | 75,6% | 80,6% |
+| DeepSWE v1.1 | 0 | 27 | 30,1 |
+| Terminal-Bench 2.1 | 52,8 | 60,1 | 70,8 |
+
+A fejlesztés többek között NVIDIA- és Intel GPU-kon, valamint kompatibilis Apple-eszközökön is futtatható.
+
+A modell súlyai Apache 2.0 licenc alatt érhetők el.
+
+[PrismML – Hivatalos termékbejelentés](https://prismml.com/news/prismml-launches-ternary-bonsai-2-5-27b)
+
+[NYU Shanghai – PrismML’s Bonsai 2.5 27B Closes Most of Its Agentic Coding Gap](https://rits.shanghai.nyu.edu/ai/prismmls-bonsai-2-5-27b-closes-most-of-its-agentic-coding-gap/)
+
+### Miért lényeges?
+
+A fejlesztés fontos irányt mutat az MI demokratizálódásában.
+
+A nagy nyelvi modellek egyre inkább futtathatók saját számítógépeken és helyi infrastruktúrán, ami különösen értékes lehet:
+
+- érzékeny vállalati adatok feldolgozásánál;
+- internetkapcsolat nélküli működésnél;
+- kutatási és oktatási feladatoknál;
+- programozási automatizációnál;
+- felhőszolgáltatási költségek csökkentésénél.
+
+**A fő tanulság:** a jövő MI-versenye nem kizárólag a legnagyobb modellekről szól, hanem arról is, hogy mennyi intelligencia érhető el adott számítási és memóriaigény mellett.
+
+**Fontos:** az 5,9 GB a modell tárolási mérete, nem a teljes futtatási környezet memóriaigénye. A benchmarkadatok elsősorban a fejlesztő mérésein alapulnak.
+
+---
+
+## 4. Anthropic: a Claude-ban létrehozott eszközök önálló Mac- és Windows-alkalmazásokká alakíthatók
+
+**Bejelentés:** november 24.  
+**Nemzetközi sajtóbeszámolók:** november 25.  
+**Kategória:** generatív MI, alkalmazásfejlesztés, no-code  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Anthropic elindította az **Install as app** funkció bétaüzemét.
+
+A fejlesztés lehetővé teszi, hogy a Claude-ban létrehozott interaktív Artifactok külön ikonnal és ablakkal rendelkező asztali alkalmazásként működjenek Mac és Windows operációs rendszereken.
+
+Az alkalmazások használhatják a Claude modelljeit és a felhasználó által engedélyezett adatforrásokat, illetve csatlakozókat.
+
+[Anthropic – Turn artifacts into Mac and Windows apps](https://claude.com/fr/resources/articles/install-as-app)
+
+### Lehetséges felhasználások
+
+- Egyedi projektmenedzsment-eszközök.
+- Vállalati adatvizualizációs alkalmazások.
+- Személyes dokumentumkezelők.
+- Oktatási segédprogramok.
+- Belső adminisztrációs felületek.
+- MI-alapú kutatástámogató alkalmazások.
+
+Az alkalmazások működéséhez külön hozzáférési jogosultságok állíthatók be, és az eredeti Artifact módosítása automatikusan frissítheti az alkalmazást.
+
+[The Indian Express – Anthropic now lets users download artifacts as standalone apps on Mac and Windows](https://indianexpress.com/article/technology/artificial-intelligence/anthropic-artifacts-install-as-app-desktop-10977812/lite/)
+
+### Miért lényeges?
+
+Ez fontos lépés az MI-alapú alkalmazásfejlesztés és a hagyományos szoftverhasználat összekapcsolásában.
+
+A felhasználóknak egyre kevésbé kell minden egyedi üzleti problémához kész szoftvert keresniük: bizonyos esetekben maguk is létrehozhatják a szükséges alkalmazást.
+
+**A fő tanulság:** a generatív MI fokozatosan alkalmazásfejlesztési platformmá válik.
+
+**Fontos:** a funkció bétaállapotban van. Az alkalmazások Claude-fiókhoz és a szolgáltatás működéséhez kapcsolódnak; nem feltétlenül önálló, internetkapcsolat nélkül használható natív programok.
+
+---
+
+## 5. A kínai nyílt súlyú MI-modellek egyre nagyobb nyomást gyakorolnak az OpenAI-ra és az Anthropicra
+
+**Dátum:** november 25.  
+**Kategória:** nemzetközi modellverseny, vállalati MI, gazdaságosság  
+**Jelentőség:** 🔴 KIEMELT
+
+A Le Monde friss gazdasági elemzése szerint egyre több nemzetközi vállalat kezd kínai fejlesztésű nyílt súlyú MI-modelleket alkalmazni, elsősorban kedvezőbb működtetési költségük és nagyobb telepítési rugalmasságuk miatt.
+
+A beszámoló szerint a Revolut jelentősen csökkentette programozási MI-költségeit azáltal, hogy bizonyos feladatokhoz a Z.ai GLM modelljeit használja.
+
+A nagy teljesítményű amerikai modellek ugyanakkor továbbra is fontosak maradtak az összetettebb feladatoknál.
+
+[Le Monde – Le succès des IA chinoises auprès des entreprises met les leaders Anthropic et OpenAI sous pression](https://www.lemonde.fr/economie/article/2026/11/25/le-succes-des-ia-chinoises-aupres-des-entreprises-met-les-leaders-anthropic-et-openai-sous-pression_6815050_3234.html)
+
+### Miért választanak nyílt súlyú modelleket a vállalatok?
+
+- Alacsonyabb működtetési költség.
+- Saját szervereken történő telepítés lehetősége.
+- Nagyobb kontroll az adatkezelés felett.
+- Rugalmasabb modellfinomhangolás.
+- Kisebb függőség egyetlen szolgáltatótól.
+
+A nyílt modellek térnyerése ugyanakkor az amerikai MI-vállalatokat is árengedményekre és új, magasabb hozzáadott értékű szolgáltatások fejlesztésére ösztönözheti.
+
+### Miért lényeges?
+
+A vállalati MI-ben egyre fontosabb, hogy egy adott feladatot ne feltétlenül a legerősebb, hanem a megfelelő teljesítményt legkedvezőbb költséggel biztosító modell végezzen el.
+
+Az európai és magyar vállalatok számára ez új lehetőségeket teremthet a többmodellű rendszerek kialakítására.
+
+**Fontos:** a saját infrastruktúrán futtatható kínai modell használata önmagában még nem garantál technológiai szuverenitást. A licencfeltételeket, a modell eredetét és biztonsági tulajdonságait külön ellenőrizni kell.
+
+---
+
+## 6. Workday: megháromszorozódott az MI-termékekhez kapcsolódó új szerződések értéke
+
+**Pénzügyi bejelentés:** november 24.  
+**Piaci reakció:** november 25.  
+**Kategória:** vállalati MI, HR, pénzügyi automatizáció  
+**Jelentőség:** 🔴 KIEMELT
+
+A Workday közzétette a 2027-es pénzügyi év harmadik negyedévének eredményeit.
+
+A vállalat szerint MI-termékeihez közel 150 millió dollárnyi új évesített szerződéses érték (ACV) kapcsolódott a negyedévben, ami több mint háromszorosa az egy évvel korábbi értéknek.
+
+### Fontosabb pénzügyi és üzleti adatok
+
+| Mutató | Eredmény |
+|---|---:|
+| Negyedéves árbevétel | 2,705 milliárd USD |
+| Éves árbevétel-növekedés | 11,2% |
+| MI-termékekhez kapcsolódó új ACV | közel 150 millió USD |
+| Legalább egy MI-terméket vásárló meglévő ügyfelek | több mint 2200 |
+| Előfizetési árbevétel | 2,532 milliárd USD |
+
+A vállalat **Sana** nevű MI-rendszere és automatizált ügynökei többek között HR-, pénzügyi és informatikai feladatokat támogathatnak.
+
+[Workday – Hivatalos negyedéves pénzügyi beszámoló](https://newsroom.workday.com/2026-11-24-Workday-Announces-Fiscal-2027-Third-Quarter-Financial-Results)
+
+[SEC – Workday hivatalos pénzügyi közleménye](https://www.sec.gov/Archives/edgar/data/1327811/000132781126000057/wday-10312026x991.htm)
+
+A kedvező MI-adatok ellenére a vállalat részvényeire nyomás nehezedett, mivel a jövőbeli előfizetési bevételekre vonatkozó szerződésállomány elmaradt egyes elemzői várakozásoktól.
+
+[Barron's – Workday's AI Pivot and Earnings Beat Aren't Enough to Lift the Stock](https://www.barrons.com/articles/workday-earnings-stock-price-23ed29a7)
+
+### Miért lényeges?
+
+A Workday eredményei konkrét gazdasági jelzést adnak arról, hogy a vállalatok már hajlandók fizetni bizonyos MI-alapú munkafolyamatokért.
+
+A következő fejlődési lépcsőt az jelentheti, hogy a kísérleti projektekből széles körben használt, üzemi környezetben működő MI-ügynökök lesznek.
+
+**Fontos:** az ACV szerződéses értéket jelöl, nem azonos az adott negyedévben már elszámolt árbevétellel.
+
+---
+
+## 7. Az amerikai MI-részvények továbbra is rendkívül volatilisek
+
+**Dátum:** november 25.  
+**Kategória:** MI-gazdaság, tőkepiac, beruházások  
+**Jelentőség:** 🟠 FONTOS
+
+A szerdai amerikai kereskedés során az MI- és technológiai részvények ismét jelentős eladási nyomás alá kerültek, majd a nap második részében a veszteségek egy részét ledolgozták.
+
+### A november 25-i kereskedési nap eredményei
+
+| Index | Napi változás |
+|---|---:|
+| S&P 500 | -0,3% |
+| Nasdaq Composite | -0,6% |
+| Dow Jones | +0,3% |
+
+Az S&P 500 napközben ennél lényegesen nagyobb veszteséget is mutatott, mielőtt a technológiai részvények részben stabilizálódtak.
+
+A befektetői bizonytalanság egyik fontos tényezője továbbra is az MI-infrastruktúrába fektetett jelentős összegek megtérülése.
+
+[Associated Press – Wall Street recovers most early losses as pullback in AI stocks eases](https://apnews.com/article/10044b4fb55d3ff20fde9ba9e9acaab1)
+
+### Miért lényeges?
+
+A technológiai fejlődés és a pénzügyi megtérülés nem feltétlenül azonos ütemben halad.
+
+Miközben új MI-modellek, ügynökök és alkalmazások jelennek meg, a befektetők egyre szigorúbban vizsgálják, hogy ezekből milyen tartós bevétel és nyereség származik.
+
+**A fő tanulság:** az MI-beruházások következő szakaszában a tényleges üzleti eredmény és nem önmagában a technológiai ígéret válhat meghatározóvá.
+
+**Fontos:** a részvénypiaci mozgásokat az MI-szektor mellett inflációs, kamatpolitikai és más gazdasági tényezők is befolyásolják.
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 26.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#ma-rendezik-meg-budapesten-az-ai-digital-transformation-2026-konferenciát">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Vállalati MI</span></span>
+<span class="emi-ig-adat">nov. 26.</span>
+<span class="emi-ig-adat-cimke">a Portfolio konferenciájának napja, Budapest</span>
+<span class="emi-ig-tetel-cim">Portfolio: AI &amp; Digital Transformation 2026 konferencia Budapesten</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-fejlesztés-több-mint-20-európai-országot-céloz-az-e-group-szuverén-mi-platformja">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Magyar fejlesztés</span></span>
+<span class="emi-ig-adat">20+</span>
+<span class="emi-ig-adat-cimke">európai ország, ahol a platform elérhető lehet</span>
+<span class="emi-ig-tetel-cim">E-Group: COIOS szuverén MI-platform európai piacokra</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#neumann-társaság-a-megbízható-mi-az-oktatás-és-a-gyógyszerkutatás-került-a-hazai-informatikai-konferencia-középpontjába">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">MI-kutatás</span></span>
+<span class="emi-ig-adat">nov. 24.</span>
+<span class="emi-ig-adat-cimke">a Neumann Konferencia napja a HUN-REN SZTAKI-ban</span>
+<span class="emi-ig-tetel-cim">Neumann Társaság: megbízható MI, oktatás és gyógyszerkutatás a konferencián</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#pázmány-péter-katolikus-egyetem-ma-folytatódik-az-algoritmusok-auditóriuma-2026-konferencia">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Felsőoktatás</span></span>
+<span class="emi-ig-adat">nov. 25–26.</span>
+<span class="emi-ig-adat-cimke">kétnapos konferencia a PPKE JÁK-on és ITK-n</span>
+<span class="emi-ig-tetel-cim">PPKE: Algoritmusok Auditóriuma 2026 – MI és a felsőoktatás</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Magyarországon több területen is megjelent az igény a fejlett, biztonságos és ellenőrizhető MI-rendszerekre, a saját fejlesztésű platformoktól a kutatásig és a felsőoktatásig.</p>
+</figure>
+```
+
+A hazai blokk két aktuális szakmai konferenciát, egy friss rendezvénybeszámolót és egy, a közelmúltban bemutatott magyar MI-platformot tartalmaz.
+
+---
+
+## 1. Ma rendezik meg Budapesten az AI & Digital Transformation 2026 konferenciát
+
+**Dátum:** 2026. november 26.  
+**Helyszín:** Budapest Marriott Hotel  
+**Kategória:** magyar vállalati MI, digitális transzformáció  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Portfolio ma rendezi meg az **AI & Digital Transformation 2026** konferenciáját, amely a vállalati digitalizáció és a mesterséges intelligencia gyakorlati alkalmazását helyezi középpontba.
+
+A meghirdetett program egyik legfontosabb témája az agentic AI, vagyis az olyan MI-rendszerek alkalmazása, amelyek összetett feladatokat és munkafolyamatokat is képesek támogatni.
+
+[Portfolio – AI & Digital Transformation 2026, hivatalos konferenciaoldal](https://www.portfolio.hu/rendezvenyek/conference-it/ai-digital-transformation-2026/2032/attekintes)
+
+### Kiemelt szakmai kérdések
+
+- MI-ügynökök integrálása a vállalati működésbe.
+- Ügyfélkiszolgálás automatizálása.
+- Adminisztratív folyamatok fejlesztése.
+- Vállalati adatkezelés és megfelelés.
+- Digitális beruházások megtérülése.
+- Az MI-alapú szervezeti átalakulás lehetőségei.
+
+### Miért lényeges?
+
+A magyar vállalatok számára az MI következő fejlődési szakasza már nem pusztán chatbotok használatát jelenti.
+
+A technológia akkor teremthet jelentős üzleti értéket, ha a meglévő informatikai rendszerekkel és vállalati munkafolyamatokkal is összekapcsolható.
+
+**Fontos:** a konferencia ma zajlik. A reggeli hírlezáráskor a meghirdetett program ismert, a rendezvény tényleges bejelentései és eredményei még nem.
+
+---
+
+## 2. Magyar fejlesztés: több mint 20 európai országot céloz az E-Group szuverén MI-platformja
+
+**Eredeti bemutató:** november 20.  
+**Szakmai beszámolók:** november 20–24.  
+**Kategória:** magyar MI-fejlesztés, adatszuverenitás, vállalati infrastruktúra  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A magyar E-Group bemutatta **COIOS** nevű vállalati MI-platformját.
+
+A rendszer lehetővé teszi, hogy az intézmények saját infrastruktúrájukon vagy általuk ellenőrzött informatikai környezetben működtessenek generatív MI-modelleket és autonóm ügynököket.
+
+A fejlesztés az európai IPCEI-CIS együttműködéshez kapcsolódik.
+
+A vállalat célja, hogy a platform több mint húsz európai országban váljon elérhetővé.
+
+[E-Group – COIOS: Sovereign Agentic AI Core, hivatalos termékoldal](https://www.egroup.hu/solutions/coios)
+
+[Business Online – Magyar AI-fejlesztés hódíthatja meg Európát](https://bonline.hu/cikk/166878/)
+
+### A platform fontosabb képességei
+
+- Saját infrastruktúrán működő MI-modellek.
+- Vállalati dokumentumok feldolgozása.
+- Több MI-ügynök együttműködése.
+- Hozzáférések és jogosultságok kezelése.
+- Ellenőrizhető műveleti naplózás.
+- Igény esetén internettől elkülönített működés.
+
+A megoldást elsősorban olyan szervezetek számára fejlesztették, amelyeknek érzékeny vagy szabályozott adatokkal kell dolgozniuk.
+
+[GyártásTrend – Magyar AI-platform lehet az európai adatszuverenitás záloga?](https://gyartastrend.hu/cikk/magyaror-ai-platform)
+
+### Miért lényeges?
+
+Ez az egyik fontos közelmúltbeli magyar MI-fejlesztési bejelentés, amely nem egyszerűen egy külföldi technológia hazai alkalmazásáról, hanem saját fejlesztésű, nemzetközi piacokra szánt platformról szól.
+
+A szuverén MI-rendszerek iránt különösen jelentős kereslet alakulhat ki:
+
+- a pénzügyi szektorban;
+- az egészségügyben;
+- a közigazgatásban;
+- az energetikában;
+- a kritikus infrastruktúrák üzemeltetésében.
+
+**Fontos:** a nemzetközi terjeszkedési cél nem jelenti azt, hogy a platform már minden megjelölt országban rendelkezik működő ügyfélprojekttel. A termék biztonsági és megfelelési állításait konkrét alkalmazási környezetben is ellenőrizni kell.
+
+---
+
+## 3. Neumann Társaság: a megbízható MI, az oktatás és a gyógyszerkutatás került a hazai informatikai konferencia középpontjába
+
+**Rendezvény:** november 24.  
+**Friss szakmai beszámoló:** november 25.  
+**Helyszín:** HUN-REN SZTAKI  
+**Kategória:** magyar MI-kutatás, informatika, tehetséggondozás  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Neumann János Számítógéptudományi Társaság a HUN-REN SZTAKI-ban rendezte meg **„A jövő informatikája”** című éves konferenciáját és díjátadó ünnepségét.
+
+A szakmai előadások az informatika és a mesterséges intelligencia különböző kutatási, oktatási és társadalmi alkalmazásait vizsgálták.
+
+[Neumann Társaság – Hivatalos beszámoló a 2026. évi Neumann Konferenciáról](https://njszt.hu/hu/news/2026-11-24/jovo-informatikaja-beszamolo-2026-evi-neumann-konferenciarol-es-dijatado)
+
+### A rendezvény fontosabb témái
+
+- Megbízható mesterséges intelligencia.
+- MI alkalmazása az oktatásban.
+- Informatikai módszerek a gyógyszerkutatásban.
+- Emberközpontú technológiai fejlesztések.
+- Akadálymentes digitális megoldások.
+- Informatikai tehetséggondozás.
+
+A konferencia keretében a magyar informatikai közösség kiemelkedő szakmai teljesítményeit is elismerték.
+
+[Business Online – A jövő informatikája és a jelen kiválóságai](https://bonline.hu/cikk/166920/)
+
+### Miért lényeges?
+
+A hazai MI-versenyképesség nem kizárólag az elérhető nemzetközi modellektől függ.
+
+A magyar kutatói utánpótlás, az informatikai képzések színvonala és az egyetemi-kutatóintézeti együttműködések meghatározó szerepet játszhatnak abban, hogy az ország saját technológiai megoldásokat is képes legyen létrehozni.
+
+A megbízható MI és a tudományos alkalmazások kiemelése jól illeszkedik a nemzetközi kutatási trendekhez.
+
+---
+
+## 4. Pázmány Péter Katolikus Egyetem: ma folytatódik az Algoritmusok Auditóriuma 2026 konferencia
+
+**Dátum:** november 25–26.  
+**Helyszín:** PPKE JÁK és PPKE ITK, Budapest  
+**Kategória:** magyar felsőoktatás, MI-etika, tudományos integritás  
+**Jelentőség:** 🟠 FONTOS MAGYAR VONATKOZÁS
+
+Ma tartják az **„Algoritmusok Auditóriuma 2026 – Mesterséges intelligencia és a felsőoktatás”** című kétnapos konferencia második napját.
+
+A rendezvény a mesterséges intelligencia egyetemi alkalmazásának szakmai, társadalmi és etikai kérdéseit vizsgálja.
+
+[PPKE – Algoritmusok Auditóriuma 2026, hivatalos konferenciaprogram](https://ppke.hu/algoritmusok-auditoriuma-2026-mesterseges-intelligencia-es-a-felsooktatas)
+
+A konferencia megközelítése szerint a technológiai fejlődést az emberi életminőség javításával és a felelős alkalmazás követelményeivel szükséges összekapcsolni.
+
+### Miért lényeges?
+
+A felsőoktatási intézményeknek egyre összetettebb kérdésekre kell választ találniuk az MI használatával kapcsolatban.
+
+Különösen fontos területek:
+
+- Az MI beépítése a tananyagba.
+- A hallgatói teljesítmény értékelése.
+- Az önálló gondolkodás fejlesztése.
+- A kutatási eredmények ellenőrizhetősége.
+- A tudományos és oktatási etika.
+- Az egyetemi adatbiztonság.
+
+A magyar felsőoktatás számára jelentős lehetőséget teremthet, ha az MI nem pusztán különálló informatikai tantárgyként, hanem több tudományterületen alkalmazható szakmai kompetenciaként jelenik meg.
+
+**Fontos:** a konferencia második napjának eredményei a reggeli hírlezáráskor még nem állnak rendelkezésre.
+
+---
+
+# 📊 A NOVEMBER 26-I NAP LEGFONTOSABB MI-TRENDJEI
+
+## 1. Az MI-infrastruktúra fizikai korlátai új technológiai megoldásokat ösztönöznek
+
+A SpaceX orbitális adatközponti terve arra utal, hogy a nagy technológiai vállalatok már a hagyományos földi infrastruktúrán túl is keresik a számítási kapacitás bővítésének lehetőségeit.
+
+Eközben a PrismML teljesen más irányból próbálja megoldani ugyanezt a problémát: a modellek tömörítésével csökkenti a szükséges hardverigényt.
+
+A két megközelítés jól mutatja az MI-infrastruktúra fejlődésének két lehetséges irányát:
+
+- Rendkívül nagy, központosított számítási kapacitások.
+- Kisméretű, helyben működtethető, hatékony modellek.
+
+Mindkettő fontos szerepet kaphat a következő években.
+
+---
+
+## 2. A modellintelligencia nem azonos a működési megbízhatósággal
+
+A ShellBench eredményei rámutatnak arra, hogy az autonóm MI-ügynökök gyakorlati teljesítménye még nem minden esetben megfelelő.
+
+A vállalatok számára ezért a hagyományos benchmarkok mellett érdemes saját feladatokra épülő tesztrendszereket kialakítani.
+
+A fontosabb mérőszámok:
+
+- Feladatok sikeres végrehajtási aránya.
+- Eredmények következetessége.
+- Biztonsági hibák gyakorisága.
+- Emberi beavatkozások szükségessége.
+- Feladatonkénti teljes költség.
+
+**Következtetés:** a jövő vállalati MI-rendszereit nemcsak intelligenciájuk, hanem üzembiztonságuk alapján is értékelni kell.
+
+---
+
+## 3. A generatív MI alkalmazásfejlesztési platformmá válik
+
+Az Anthropic új funkciója azt mutatja, hogy az MI-vel készített eszközök egyre közvetlenebbül kapcsolódhatnak a mindennapi munkavégzéshez.
+
+Ez hosszabb távon csökkentheti az egyszerűbb, egyedi vállalati alkalmazások fejlesztési idejét.
+
+Ugyanakkor felértékelődik a programok tesztelése, karbantartása, biztonsági ellenőrzése és a hozzáférések kezelése.
+
+---
+
+## 4. A nyílt súlyú modellek egyre nagyobb árversenyt teremtenek
+
+A kínai modellfejlesztők előretörése és a kompakt modellek fejlődése arra utal, hogy a vállalatok egyre több alternatívából választhatnak.
+
+A legdrágább frontier-modellek mellett gazdaságosabb, helyi vagy specializált megoldások is használhatók.
+
+A következő időszakban ezért felértékelődhetnek azok a többmodellű architektúrák, amelyek minden feladathoz a megfelelő modellt választják ki.
+
+---
+
+## 5. Magyarország számára az adatszuverenitás és a saját MI-fejlesztés stratégiai lehetőség
+
+A COIOS platform, a Neumann Társaság konferenciája és a mai vállalati digitalizációs rendezvény egyaránt arra mutat, hogy Magyarországon több területen is megjelent az igény a fejlett, biztonságos és ellenőrizhető MI-rendszerekre.
+
+A hazai versenyképesség szempontjából különösen fontos lehet:
+
+- Saját fejlesztésű MI-technológiák létrehozása.
+- Egyetemi és vállalati együttműködések.
+- Helyi és szuverén infrastruktúrák.
+- Gyakorlati MI-kompetenciák fejlesztése.
+- Kutatási eredmények piaci hasznosítása.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | November 26. kiemelt fejleménye |
+|---|---|
+| MI-infrastruktúra | SpaceX: feltételes engedély egymillió adatközponti műholdra |
+| MI-ügynökök megbízhatósága | ShellBench: a legerősebb rendszer 62,5%-os teljesítménye |
+| Helyi MI-modellek | PrismML Ternary Bonsai 2.5 27B, 5,9 GB-os modellméret |
+| Alkalmazásfejlesztés | Claude Artifactok telepíthető asztali alkalmazásként |
+| Nemzetközi modellverseny | A kínai nyílt modellek fokozódó térnyerése |
+| Vállalati MI-gazdaság | Workday: közel 150 millió dolláros új MI-szerződéses érték |
+| MI-tőkepiac | Továbbra is jelentős technológiai árfolyam-ingadozások |
+| Magyar vállalati MI | AI & Digital Transformation 2026 konferencia |
+| Magyar MI-fejlesztés | E-Group COIOS szuverén MI-platform |
+| Magyar tudományos MI | Neumann Konferencia és HUN-REN SZTAKI |
+| Magyar felsőoktatás | Algoritmusok Auditóriuma 2026 |
+
+---
+
+# 🧭 ÖSSZKÉP
+
+2026. november 26-án négy meghatározó irány látható a mesterséges intelligencia fejlődésében.
+
+### 1. A számítási infrastruktúra újragondolása
+
+Az MI számítási igényei egyszerre ösztönzik a rendkívül nagy infrastruktúrák létrehozását és a modellek hatékonyabbá tételét.
+
+### 2. Az autonóm rendszerek ellenőrizhetősége
+
+A hétköznapi feladatokon végzett tesztek azt mutatják, hogy a jelenlegi MI-ügynökök még jelentős fejlesztést igényelnek a következetes, biztonságos működéshez.
+
+### 3. Gazdaságos és személyre szabható MI-alkalmazások
+
+A nyílt súlyú modellek, a helyi futtatás és az MI-vel létrehozott egyedi alkalmazások új lehetőségeket kínálnak a vállalatok és kisebb szervezetek számára.
+
+### 4. Európai és magyar technológiai önállóság
+
+A saját infrastruktúrán működtethető MI-platformok, a hazai kutatások és a megfelelő szakemberképzés hosszabb távon mérsékelhetik a külső technológiai szolgáltatóktól való függőséget.
+
+**Magyarország számára a legfontosabb lehetőség a fejlett nemzetközi MI-technológiák, a saját kutatás-fejlesztés és a gyakorlati vállalati alkalmazások összekapcsolása.**
+
+---
+
+## 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A válogatás elsősorban november 24–26-i bejelentésekre és szakmai beszámolókra épül.
+- A SpaceX feltételes hatósági engedélye nem jelent már működő orbitális adatközponti infrastruktúrát.
+- A ShellBench eredményei meghatározott tesztfeladatokra és futtatási környezetekre vonatkoznak.
+- A PrismML benchmarkeredményei elsősorban vállalati mérésekből származnak; további független vizsgálatok indokoltak.
+- Az Anthropic asztali alkalmazásfunkciója bétaállapotban van.
+- A Workday új szerződéses értéke nem azonos az elszámolt negyedéves árbevétellel.
+- A kínai modellek gazdaságosságáról szóló beszámolók konkrét vállalati példákat tartalmaznak, nem minden alkalmazásra érvényes általános megtakarítási arányokat.
+- A november 26-i hazai rendezvények esetében a hivatalos programot ismertettem, nem még nem publikált eredményeket.
+- A COIOS november 20-i bemutatóját stratégiai jelentősége miatt vettem fel a mai kiadásba, nem új november 26-i bejelentésként.
+- A PPKE és a Portfolio konferenciája az előző napi összefoglalóban is szerepelt; ma aktuális, folyamatban lévő rendezvényként jelennek meg.
+- Egyes nemzetközi gazdasági sajtóforrások előfizetéshez kötöttek lehetnek.
+
+---
+
+**Napi összegzés – 2026. november 26.: Az MI-verseny egyre kevésbé kizárólag a modellek méretéről és intelligenciájáról szól. A következő fejlődési szakasz meghatározó tényezője a számítási hatékonyság, az autonóm rendszerek megbízhatósága, az adatkezelés feletti kontroll és a tényleges gazdasági értékteremtés lesz. Magyarország számára a saját fejlesztésű MI-platformok, a tudományos kutatás és a gyakorlati szakmai kompetenciák fejlesztése jelentheti az egyik legfontosabb kitörési lehetőséget.**

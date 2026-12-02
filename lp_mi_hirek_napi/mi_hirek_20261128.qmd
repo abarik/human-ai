@@ -1,0 +1,689 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. november 28."
+author: "OpenAI - ChatGpt"
+date: "2026-11-28"
+temak: ["OpenAI: viszontkeresetet nyújtottak be az Apple ellen – élesedik a személyes MI-eszközökért folytatott verseny", "Tajvan: közel fél évszázada nem látott gazdasági növekedést hozhat az MI-chipek iránti kereslet", "Anthropic: közel 11%-os emelkedéssel ismét a kibocsátási ár fölé kerültek a részvények"]
+---
+
+**Hírlezárás:** 2026. november 28., 09:38 (CET)  
+**Vizsgált időszak:** elsősorban 2026. november 26–28., kiegészítve néhány fontos november 25-i fejleménnyel.  
+**Tartalom:** 7 nemzetközi hír és 4 magyar vonatkozás.  
+**Kiemelt témák:** MI-hardver, technológiai verseny, szuverén számítási kapacitás, autonóm szoftverfejlesztés, gyógyszerkutatás és fogyasztóvédelem.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A hétvégi MI-hírek középpontjában a technológiai vállalatok hardverpiaci versenye, az MI-infrastruktúra gazdasági jelentősége és az autonóm rendszerek gyakorlati alkalmazása áll.
+
+**A nap legfontosabb fejleményei:**
+
+- Az OpenAI viszontkeresetet nyújtott be az Apple ellen üzleti titkok állítólagos megszerzése és a hardverpiaci verseny akadályozása miatt.
+- Tajvan 13,28%-ra emelte idei gazdasági növekedési előrejelzését az MI-chipek iránti kereslet következtében.
+- Az Anthropic részvényei pénteken közel 11%-kal emelkedtek, ismét meghaladva a kibocsátási árat.
+- Kanada egymilliárd kanadai dollárra bővítette a hazai vállalatok MI-számítási kapacitását támogató programját.
+- Az Anthropic Claude-ügynökökkel írta át egyik legfontosabb informatikai rendszerét, jelentős erőforrás-megtakarítást elérve.
+- A Hugging Face az Amazon Trainium3 gyorsítóin mutatott be hatékony, hanggal kiegészített videógenerálást.
+- A brit pénzügyi felügyelet szerint a Meta elutasította személyes MI-ügynökének közös előzetes tesztelését.
+- Magyarországon a Telekom adatközponti beruházása és a Turbine gyógyszerkutatási technológiája érdemel kiemelt figyelmet.
+
+**A nap fő üzenete:** az MI-verseny egyre inkább a modellek gyakorlati alkalmazhatóságáról, a számítási infrastruktúra ellenőrzéséről, a gazdaságos működtetésről és a megbízható eredmények előállításáról szól.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 28.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#openai-viszontkeresetet-nyújtottak-be-az-apple-ellen-élesedik-a-személyes-mi-eszközökért-folytatott-verseny">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Jogvita</span></span>
+<span class="emi-ig-adat">Viszontkereset</span>
+<span class="emi-ig-adat-cimke">az OpenAI beadványa az Apple ellen, nov. 27.</span>
+<span class="emi-ig-tetel-cim">OpenAI: viszontkereset az Apple ellen üzleti titkok miatt</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#tajvan-közel-fél-évszázada-nem-látott-gazdasági-növekedést-hozhat-az-mi-chipek-iránti-kereslet">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">MI-gazdaság</span></span>
+<span class="emi-ig-adat">13,28%</span>
+<span class="emi-ig-adat-cimke">Tajvan 2026-os GDP-növekedési előrejelzése</span>
+<span class="emi-ig-tetel-cim">Tajvan: közel fél évszázada nem látott növekedést hozhat az MI-chip-kereslet</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#anthropic-közel-11-os-emelkedéssel-ismét-a-kibocsátási-ár-fölé-kerültek-a-részvények">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Tőkepiac</span></span>
+<span class="emi-ig-adat">+10,98%</span>
+<span class="emi-ig-adat-cimke">napi emelkedés, 91,88 USD-os záróár</span>
+<span class="emi-ig-tetel-cim">Anthropic: a részvények ismét a 83 dolláros kibocsátási ár fölött</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#kanada-egymilliárd-kanadai-dolláros-program-támogatja-a-hazai-mi-számítási-kapacitások-használatát">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Szuverén MI</span></span>
+<span class="emi-ig-adat">1 Mrd CAD</span>
+<span class="emi-ig-adat-cimke">az AI Compute Access Fund teljes kerete</span>
+<span class="emi-ig-tetel-cim">Kanada: egymilliárd dolláros program a hazai MI-számítási kapacitásért</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#anthropic-claude-ügynökökkel-írták-át-az-egyik-legfontosabb-informatikai-rendszerüket-70-kal-csökkent-a-processzorigény">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Autonóm programozás</span></span>
+<span class="emi-ig-adat">−70%</span>
+<span class="emi-ig-adat-cimke">processzorigény kérésenként a Rust-migráció után</span>
+<span class="emi-ig-tetel-cim">Anthropic: Claude-ügynökökkel írták át a Messages API-t Rustra</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#hugging-face-az-amazon-trainium3-gyorsítóin-2223-másodperc-alatt-készítettek-tízmásodperces-hanggal-ellátott-videót">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Generatív videó</span></span>
+<span class="emi-ig-adat">22–23 mp</span>
+<span class="emi-ig-adat-cimke">egy 10 másodperces, hangos videó elkészítése</span>
+<span class="emi-ig-tetel-cim">Hugging Face: hangos videógenerálás az AWS Trainium3 gyorsítóin</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#brit-pénzügyi-felügyelet-a-meta-elutasította-a-muse-mi-ügynök-közös-előzetes-tesztelését">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">Fogyasztóvédelem</span></span>
+<span class="emi-ig-adat">Muse</span>
+<span class="emi-ig-adat-cimke">a Meta személyes MI-ügynöke</span>
+<span class="emi-ig-tetel-cim">Brit FCA: a Meta elutasította a Muse MI-ügynök közös tesztelését</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI-verseny egyre inkább a gyakorlati alkalmazhatóságról, a számítási infrastruktúra ellenőrzéséről, a gazdaságos működtetésről és a megbízható eredményekről szól.</p>
+</figure>
+```
+
+## 1. OpenAI: viszontkeresetet nyújtottak be az Apple ellen – élesedik a személyes MI-eszközökért folytatott verseny
+
+**Dátum:** 2026. november 27.  
+**Kategória:** MI-hardver, szellemi tulajdon, technológiai verseny  
+**Jelentőség:** 🔴 KIEMELT
+
+Az OpenAI pénteken viszontkeresetet nyújtott be az Apple ellen, amelyben üzleti titkok jogosulatlan megszerzésével és a hardverpiaci verseny akadályozásával vádolja az iPhone gyártóját.
+
+A bírósági beadvány szerint az Apple egy korábbi munkatársának visszafoglalkoztatásával olyan bizalmas információkhoz juthatott hozzá, amelyek az OpenAI készülő elektronikai eszközére és hosszabb távú hardverfejlesztési terveire vonatkoznak.
+
+Az Apple tagadja a vádakat.
+
+A konfliktus előzménye, hogy az Apple júliusban indított pert az OpenAI és korábbi Apple-munkatársak ellen, saját üzleti titkainak állítólagos eltulajdonítása miatt. Az OpenAI ezeket a vádakat szintén tagadja.
+
+**Forrás:**
+
+[Reuters / The Guardian – OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets)
+
+### Miért lényeges?
+
+A generatív MI fejlesztői egyre kevésbé akarnak kizárólag szoftverszolgáltatók maradni.
+
+A következő technológiai verseny egyik meghatározó területe olyan személyes elektronikai eszközök létrehozása lehet, amelyekben a mesterséges intelligencia nem kiegészítő funkció, hanem a teljes felhasználói élmény alapja.
+
+Ez hosszabb távon az okostelefonok, viselhető eszközök és személyes digitális asszisztensek piacát is átalakíthatja.
+
+**Fontos:** mindkét vállalat állításai folyamatban lévő jogvitához kapcsolódnak. A bíróság még nem állapította meg a vádak megalapozottságát.
+
+---
+
+## 2. Tajvan: közel fél évszázada nem látott gazdasági növekedést hozhat az MI-chipek iránti kereslet
+
+**Dátum:** 2026. november 27.  
+**Kategória:** félvezetőipar, MI-gazdaság, makrogazdaság  
+**Jelentőség:** 🔴 KIEMELT
+
+A tajvani statisztikai hivatal jelentősen megemelte az ország idei gazdasági növekedésére vonatkozó előrejelzését.
+
+Az új becslés szerint Tajvan gazdasága 2026-ban 13,28%-kal növekedhet, elsősorban az MI-gyorsítók, félvezetők és kapcsolódó technológiai termékek iránti nemzetközi keresletnek köszönhetően.
+
+### A legfontosabb gazdasági adatok
+
+| Mutató | Korábbi előrejelzés | Új előrejelzés |
+|---|---:|---:|
+| 2026-os GDP-növekedés | 11,05% | 13,28% |
+| 2027-es GDP-növekedés | 6,04% | 6,51% |
+| 2026. harmadik negyedévi éves növekedés | 14,36% | 14,39% |
+
+Amennyiben a 2026-os előrejelzés teljesül, Tajvan 1978 óta a leggyorsabb éves gazdasági növekedését érheti el.
+
+Az ország meghatározó szerepet játszik a globális MI-hardverellátásban, különösen a TSMC félvezetőgyártási kapacitásain keresztül.
+
+**Források:**
+
+[Reuters – Taiwan raises 2026 GDP growth projection to 13.28% on strong AI demand](https://theedgemalaysia.com/node/827650)
+
+[Reuters – Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand](https://au.investing.com/news/economy-news/taiwans-economy-expected-to-grow-at-its-fastest-rate-in-nearly-50-years-due-to-ai-demand-4799007)
+
+### Miért lényeges?
+
+Ez az egyik leglátványosabb példa arra, hogy a mesterséges intelligencia iránti kereslet már teljes nemzetgazdaságok növekedési pályáját is jelentősen befolyásolhatja.
+
+A fejlett félvezetők gyártásának földrajzi koncentrációja ugyanakkor jelentős ellátási és geopolitikai kockázatot jelent.
+
+**Európai vonatkozás:** az európai félvezetőgyártás, kutatási infrastruktúra és technológiai önállóság fejlesztése továbbra is stratégiai jelentőségű.
+
+**Fontos:** a 13,28%-os növekedés hivatalos éves előrejelzés, nem már lezárt éves GDP-adat.
+
+---
+
+## 3. Anthropic: közel 11%-os emelkedéssel ismét a kibocsátási ár fölé kerültek a részvények
+
+**Dátum:** 2026. november 27.  
+**Kategória:** MI-finanszírozás, tőkepiac, frontier-modellek  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Anthropic részvényárfolyama a pénteki, ünnepnap miatt rövidített amerikai kereskedési napon jelentősen emelkedett.
+
+A Claude fejlesztőjének részvényei 91,88 dolláron zártak, ezzel ismét meghaladva a 83 dolláros tőzsdei kibocsátási árat.
+
+### A pénteki kereskedés főbb adatai
+
+| Mutató | Érték |
+|---|---:|
+| Anthropic kibocsátási ár | 83 USD |
+| November 27-i záróár | 91,88 USD |
+| Napi árfolyamváltozás | +10,98% |
+| Nasdaq Composite napi változása | +2,31% |
+| S&P 500 napi változása | +1,60% |
+
+A részvénypiaci emelkedés az elmúlt napok jelentős korrekciója után következett be.
+
+**Forrás:**
+
+[The Motley Fool – Anthropic Jumps 11%, Reclaiming Its $83 IPO Price as Wall Street Rallies](https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/)
+
+### Miért lényeges?
+
+Az Anthropic árfolyamának gyors változásai jól szemléltetik a frontier-MI vállalatokkal kapcsolatos befektetői bizonytalanságot.
+
+A piac egyszerre értékeli a technológia jelentős növekedési lehetőségeit és a fejlesztések rendkívül magas költségeit.
+
+A következő időszakban különösen fontos lesz:
+
+- A vállalati MI-bevételek növekedése.
+- A modellfuttatási költségek csökkentése.
+- Az előfizetők és vállalati ügyfelek megtartása.
+- A számítási infrastruktúra megtérülése.
+- A fenntartható nyereségesség elérése.
+
+**Fontos:** az egynapos árfolyam-emelkedés nem bizonyítja, hogy az MI-finanszírozással kapcsolatos hosszabb távú kockázatok megszűntek.
+
+---
+
+## 4. Kanada: egymilliárd kanadai dolláros program támogatja a hazai MI-számítási kapacitások használatát
+
+**Bejelentés:** november 26.  
+**Friss szakmai értékelések:** november 27–28.  
+**Kategória:** szuverén MI, állami támogatás, kutatás-fejlesztés  
+**Jelentőség:** 🔴 KIEMELT
+
+A kanadai kormány további 700 millió kanadai dollárral bővítette az AI Compute Access Fund nevű programját.
+
+Az alap teljes keretösszege ezzel elérte az egymilliárd kanadai dollárt.
+
+A kezdeményezés célja, hogy a kanadai kis- és középvállalkozások megfizethetőbb hozzáférést kapjanak a fejlett mesterségesintelligencia-rendszerek fejlesztéséhez, teszteléséhez és működtetéséhez szükséges számítási kapacitásokhoz.
+
+### A program fontosabb adatai
+
+| Mutató | Érték |
+|---|---:|
+| Eredeti programkeret | 300 millió CAD |
+| Új kiegészítő finanszírozás | 700 millió CAD |
+| Teljes keret | 1 milliárd CAD |
+| Eddig támogatott vállalatok | 89 |
+| Eddigi támogatási kötelezettségvállalások | Több mint 118 millió CAD |
+| Újonnan bejelentett kedvezményezettek | 45 vállalat |
+
+Az új támogatási szakasz első célterülete az egészségügy és az élettudományi kutatás.
+
+A program a kanadai tulajdonban és ellenőrzés alatt álló számítási infrastruktúra használatát is ösztönzi.
+
+**Források:**
+
+[Kanada kormánya – Government of Canada boosts AI innovation with $700 million expansion of the AI Compute Access Fund](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html)
+
+[Kanada kormánya – A 45 új támogatott vállalat hivatalos listája](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-announces-support-for-45-canadian-companies-through-the-ai-compute-access-fund.html)
+
+### Miért lényeges?
+
+A program azt mutatja, hogy a szuverén mesterséges intelligencia nem kizárólag saját nagy nyelvi modellek fejlesztését jelenti.
+
+Legalább ilyen fontos, hogy a kisebb vállalatok és kutatóintézmények megfizethető, ellenőrizhető számítási kapacitásokhoz jussanak.
+
+**Magyar stratégiai vonatkozás:** hasonló támogatási konstrukciók elősegíthetnék, hogy a hazai startupok, egyetemek és kutatóintézetek ne kizárólag saját költségvetésükből finanszírozzák a nagy számításigényű MI-projekteket.
+
+---
+
+## 5. Anthropic: Claude-ügynökökkel írták át az egyik legfontosabb informatikai rendszerüket – 70%-kal csökkent a processzorigény
+
+**Mérnöki beszámoló:** november 25.  
+**Friss szakmai értékelések:** november 26–27.  
+**Kategória:** autonóm programozás, MI-ügynökök, szoftverfejlesztés  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Anthropic részletes mérnöki beszámolót publikált arról, hogyan migrálták a Claude használatának egyik központi elemét, a Messages API-t Python programozási nyelvről Rustra.
+
+A vállalat szerint a rendszer forgalma 2024 eleje és 2026 ősze között körülbelül 1800-szorosára nőtt, ami jelentős infrastruktúra-optimalizációt tett szükségessé.
+
+A fejlesztés során Claude-ügynökök készítették el a rendszer új változatának jelentős részét, majd az eredeti és az új szolgáltatás működésének összehasonlításával keresték és javították az eltéréseket.
+
+### A bejelentett eredmények
+
+| Mutató | Változás |
+|---|---:|
+| Processzorigény kérésenként | Körülbelül -70% |
+| Memóriaigény | Több mint -80% |
+| Az első válaszelem megjelenéséig eltelt medián idő | Körülbelül -20% |
+| A központi kód első változatának elkészítése | Körülbelül 1 hét |
+
+A tényleges rendszerátállás szeptemberben történt, míg a részletes technikai beszámolót november 25-én tették közzé.
+
+**Forrás:**
+
+[Anthropic – Migrating our Messages API to Rust, hivatalos mérnöki beszámoló](https://www.anthropic.com/research/migrating-api-to-rust)
+
+### Miért lényeges?
+
+Ez az autonóm MI-alapú szoftverfejlesztés egyik különösen érdekes, tényleges üzemi környezetben megvalósított példája.
+
+Az eset ugyanakkor arra is rámutat, hogy az MI-vel történő programkód-előállítás sebessége önmagában nem elegendő.
+
+A rendszer első változata gyorsan elkészült, de annak bizonyítása, hogy az új megoldás megbízhatóan helyettesítheti a korábbit, lényegesen hosszabb munkát igényelt.
+
+**A fő tanulság:** az MI-alapú szoftverfejlesztésben a kódírás helyett egyre inkább az ellenőrzés, a tesztelés és a rendszertervezés válhat a legfontosabb mérnöki feladattá.
+
+**Fontos:** a teljesítményjavulás nem kizárólag az MI használatának eredménye, hanem a Rustra történő átállásnak és az infrastruktúra-optimalizációnak is köszönhető.
+
+---
+
+## 6. Hugging Face: az Amazon Trainium3 gyorsítóin 22–23 másodperc alatt készítettek tízmásodperces, hanggal ellátott videót
+
+**Dátum:** november 27.  
+**Kategória:** generatív videó, MI-hardver, multimodális modellek  
+**Jelentőség:** 🔴 KIEMELT
+
+A Hugging Face mérnökei bemutatták, hogyan futtatták a Lightricks LTX-2.5 videógeneráló modelljét az Amazon Web Services saját fejlesztésű Trainium3 gyorsítóin.
+
+A rendszer egyszerre képes mozgóképet és hangot generálni.
+
+Az optimalizált kísérleti környezetben egy tízmásodperces videó elkészítése 22–23 másodpercet vett igénybe, miután a szükséges modelleket betöltötték.
+
+### A teszt fontosabb jellemzői
+
+| Mutató | Eredmény |
+|---|---|
+| Alkalmazott modell | LTX-2.5 |
+| Hardver | AWS Trainium3 |
+| Generált videó hossza | 10 másodperc |
+| Generálási idő | 22–23 másodperc |
+| Képfelbontás | 2048 × 1024 pixel |
+| Hanggenerálás | Támogatott |
+
+A fejlesztők a technológiát robotikai felvételek mesterséges folytatásával is kipróbálták.
+
+**Forrás:**
+
+[Hugging Face – Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
+
+### Miért lényeges?
+
+A fejlemény két fontos technológiai tendenciát mutat.
+
+Egyrészt az NVIDIA GPU-i mellett más MI-gyorsítóplatformok is egyre alkalmasabbá válhatnak összetett generatív feladatok végrehajtására.
+
+Másrészt a videógeneráló rendszerek felhasználása túlmutathat a kreatíviparon: a robotika, az autonóm közlekedés és a virtuális szimulációs környezetek fejlesztésében is szerepet kaphatnak.
+
+**Fontos:** a mért idő meghatározott hardverkonfigurációra és előre betöltött modellekre vonatkozik. A beszámoló nem tartalmaz teljes körű, azonos feltételek mellett végzett NVIDIA–Trainium költség- és teljesítmény-összehasonlítást.
+
+---
+
+## 7. Brit pénzügyi felügyelet: a Meta elutasította a Muse MI-ügynök közös előzetes tesztelését
+
+**Közzététel:** november 26.  
+**Friss nemzetközi visszhang:** november 27–28.  
+**Kategória:** autonóm MI-ügynökök, fogyasztóvédelem, pénzügyi szabályozás  
+**Jelentőség:** 🔴 KIEMELT
+
+A WIRED beszámolója szerint a brit Financial Conduct Authority (FCA) felajánlotta a Metának, hogy közös, ellenőrzött tesztkörnyezetben vizsgálják meg a Muse személyes MI-ügynök működését a brit bevezetés előtt.
+
+A felügyelet innovációs vezetője szerint a Meta nem fogadta el a közös tesztelésre vonatkozó javaslatot.
+
+A brit hatóságokat különösen az foglalkoztatja, hogy az autonóm MI-ügynökök miként hozhatnak vásárlási döntéseket, kezdeményezhetnek fizetéseket és kezelhetnek személyes információkat a felhasználó nevében.
+
+A Meta közlése szerint konstruktív egyeztetéseket folytatott az érintett hatóságokkal.
+
+**Forrás:**
+
+[WIRED – Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains](https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/)
+
+### Miért lényeges?
+
+Az autonóm MI-ügynökök terjedésével a fogyasztóvédelmi kérdések jelentősen összetettebbé válnak.
+
+Egy hagyományos chatbot hibás információt adhat, míg egy autonóm ügynök téves döntés alapján tényleges pénzügyi vagy más műveletet is végrehajthat.
+
+Ezért egyre fontosabb lesz:
+
+- A felhasználó felhatalmazásának ellenőrzése.
+- A pénzügyi műveletek értékhatárainak beállítása.
+- Az ügynök döntéseinek naplózása.
+- A hozzáférések visszavonhatósága.
+- A hibás tranzakciókért viselt felelősség tisztázása.
+
+**Fontos:** az előzetes közös tesztelés elutasítása nem azonos egy jogsértést megállapító hatósági határozattal.
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 28.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#magyar-turbine-virtuális-laboratóriumban-gyorsítják-fel-a-gyógyszerkutatást">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Biotechnológia</span></span>
+<span class="emi-ig-adat">90 ezer</span>
+<span class="emi-ig-adat-cimke">virtuális kísérlet óránként a vállalat szerint</span>
+<span class="emi-ig-tetel-cim">Turbine: MI-alapú virtuális laboratórium gyorsítja a gyógyszerkutatást</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-telekom-több-milliárd-forintos-beruházással-bővítik-a-hazai-mi-adatközponti-kapacitást">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">MI-infrastruktúra</span></span>
+<span class="emi-ig-adat">1,15 MW</span>
+<span class="emi-ig-adat-cimke">további IT-villamos kapacitás az első ütemben</span>
+<span class="emi-ig-tetel-cim">Magyar Telekom: milliárdos MI-adatközponti bővítés Budapesten</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#hun-ren-sztaki-magyar-fejlesztésű-sejtszimulációs-és-gépi-tanulási-megoldásokat-mutattak-be-a-neumann-konferencián">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">MI-kutatás</span></span>
+<span class="emi-ig-adat">Cytocast</span>
+<span class="emi-ig-adat-cimke">sejtszimulációs és gépi tanulási platform</span>
+<span class="emi-ig-tetel-cim">HUN-REN SZTAKI: magyar sejtszimulációs MI a Neumann Konferencián</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#bme-a-felelős-mi-rendszerek-fejlesztéséről-rendeznek-magyarerdélyi-tudományos-fórumot-hétfőn">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Felsőoktatás</span></span>
+<span class="emi-ig-adat">nov. 30.</span>
+<span class="emi-ig-adat-cimke">15:00–18:00, BME, magyar–erdélyi fórum</span>
+<span class="emi-ig-tetel-cim">BME: tudományos fórum a felelős MI-rendszerek fejlesztéséről</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> A tudományos MI-fejlesztések, a hazai adatközponti kapacitás bővítése és a felelős MI-használat oktatása Magyarország fontos versenyképességi lehetőségei.</p>
+</figure>
+```
+
+A szombati hazai válogatás egy friss gyógyszerkutatási interjút, egy jelentős adatközponti beruházást, egy új tudományos beszámolót és egy közelgő szakmai rendezvényt tartalmaz.
+
+---
+
+## 1. Magyar Turbine: virtuális laboratóriumban gyorsítják fel a gyógyszerkutatást
+
+**Közzététel:** november 27.  
+**Kategória:** magyar biotechnológia, tudományos MI, gyógyszerfejlesztés  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A HVG360 friss interjújában Szalay Kristóf, a magyar Turbine biotechnológiai vállalat társalapítója és fejlesztési igazgatója ismertette az MI-alapú sejtszimulációs technológia működését.
+
+A vállalat virtuális laboratóriuma lehetővé teszi, hogy a gyógyszerkutatók számítógépes környezetben vizsgálják különböző sejtvonalak és gyógyszermolekulák kölcsönhatásait.
+
+Szalay beszámolója szerint megfelelő paraméterezéssel körülbelül 90 ezer virtuális kísérlet hajtható végre egyetlen óra alatt. Hasonló mennyiségű hagyományos laboratóriumi kísérlet elvégzése akár egy évig is tarthatna.
+
+A vállalat valódi kísérleti eredményekből álló adatbázisokat használ a különböző sejtvonalak és gyógyszerkombinációk viselkedésének modellezéséhez.
+
+**Forrás:**
+
+[HVG360 – Fél év helyett fél nap: magyar nagyágyú az új gyógyszerek AI-alapú fejlesztésében](https://hvg.hu/360/20261127_ai8-turbine-gyogyszerfejlesztes-szalay-kristof-interju)
+
+### Miért lényeges?
+
+Ez a magyar MI-innováció egyik fontos példája, mert egy nagy hozzáadott értékű, nemzetközi piacon alkalmazható saját fejlesztésű technológiáról van szó.
+
+A virtuális kísérletek segíthetnek:
+
+- A kevésbé ígéretes gyógyszerjelöltek korai kiszűrésében.
+- A laboratóriumi kutatás hatékonyabb tervezésében.
+- A fejlesztési költségek mérséklésében.
+- Új tudományos hipotézisek vizsgálatában.
+- A gyógyszerkutatási ciklusok gyorsításában.
+
+**Fontos:** a virtuális és a fizikai kísérletek nem egyenértékűek. A szimulációk eredményeit továbbra is laboratóriumi és klinikai vizsgálatokkal kell ellenőrizni. Az idő- és költségmegtakarítási becslések a vállalat vezetőjének beszámolójából származnak.
+
+---
+
+## 2. Magyar Telekom: több milliárd forintos beruházással bővítik a hazai MI-adatközponti kapacitást
+
+**Eredeti bejelentés:** november 25.  
+**Aktuális szakmai jelentőség:** november 27–28.  
+**Kategória:** magyar MI-infrastruktúra, adatközpontok, adatszuverenitás  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Magyar Telekom több milliárd forintos beruházással fejleszti a budapesti Asztalos Sándor utcai adatközpontját.
+
+A beruházás egyik fontos célja, hogy a telephely alkalmas legyen a mesterséges intelligenciához kapcsolódó, növekvő számítási és energiaigényű feladatok kiszolgálására.
+
+### A fejlesztés főbb adatai
+
+| Mutató | Érték |
+|---|---:|
+| Jelenlegi teljes alapterület | 25 500 m² |
+| Jelenlegi géptermi terület | 10 700 m² |
+| Új géptermi terület | Közel 2000 m² |
+| Első ütemben létrejövő további IT-villamos kapacitás | 1,15 MW |
+| Tervezett befejezés | 2028 első félévének vége |
+| Beruházás értéke | Több milliárd forint |
+
+A beruházás korszerű energiaellátási és hűtési rendszereket is magában foglal.
+
+**Források:**
+
+[Magyar Telekom – Komplex infrastruktúra-bővítést jelentett be a Telekom, hivatalos sajtóközlemény](https://www.telekom.hu/rolunk/sajtoszoba/sajtokozlemenyek/2026/november_25)
+
+[Business Online – Milliárdos beruházással készül a Magyar Telekom az AI-korszak kihívásaira](https://bonline.hu/cikk/166917/)
+
+### Miért lényeges?
+
+A hazai számítási infrastruktúra bővítése fontos feltétele lehet a magyar MI-ökoszisztéma fejlődésének.
+
+A Magyarországon működtetett adatközpontok különösen értékesek lehetnek olyan szervezetek számára, amelyek érzékeny információkkal dolgoznak, vagy speciális adatkezelési és információbiztonsági követelményeknek kell megfelelniük.
+
+A fejlesztés hosszabb távon a hazai vállalatok, kutatóhelyek és technológiai startupok infrastruktúra-lehetőségeit is bővítheti.
+
+**Fontos:** az 1,15 MW villamos kapacitás nem azonos a tényleges GPU-számítási teljesítménnyel. A beruházás nem jelenti azt sem, hogy az új kapacitás már teljes egészében rendelkezésre áll.
+
+---
+
+## 3. HUN-REN SZTAKI: magyar fejlesztésű sejtszimulációs és gépi tanulási megoldásokat mutattak be a Neumann Konferencián
+
+**Rendezvény:** november 24.  
+**Új hivatalos szakmai beszámoló:** november 26.  
+**Kategória:** magyar MI-kutatás, gyógyszerkutatás, megbízható informatika  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A HUN-REN SZTAKI részletes beszámolót tett közzé a Neumann János Számítógéptudományi Társaság éves konferenciájáról.
+
+A rendezvényen Reguly István Zoltán ismertette a Cytocast prediktív platformot, amely molekuláris modellezést, sejtszintű biofizikai szimulációkat és gépi tanulási módszereket kapcsol össze.
+
+A technológia egyik célja a gyógyszerek lehetséges mellékhatásainak korai előrejelzése.
+
+A konferencián emellett a megbízható mesterséges intelligencia, a kreatív programozás, a digitális oktatás és az emberközpontú informatikai innováció is szerepet kapott.
+
+Az esemény keretében Tóth Roland, a HUN-REN SZTAKI tudományos főmunkatársa Kalmár-díjat kapott.
+
+**Forrás:**
+
+[HUN-REN SZTAKI – Hivatalos szakmai beszámoló a Neumann Konferenciáról és a Kalmár-díj átadásáról](https://sztaki.hun-ren.hu/aktualitasok/hirek/2026/neumann-konferencian-kalmar-dijat-kapott-toth-roland-hun-ren-sztaki)
+
+### Miért lényeges?
+
+A Turbine és a Cytocast példája egyaránt azt mutatja, hogy a magyar kutatási és technológiai közösség a mesterséges intelligencia tudományos alkalmazásainak fejlesztésében is rendelkezik értékes kompetenciákkal.
+
+A biológiai szimuláció, a nagy mennyiségű kutatási adat feldolgozása és a gépi tanulás összekapcsolása fontos lehetőséget kínálhat a hazai gyógyszeripari és biotechnológiai együttműködések számára.
+
+**Fontos:** a Cytocast bemutatása kutatási és technológiai fejlesztési beszámoló, nem új klinikai eredmény vagy gyógyszerengedély.
+
+---
+
+## 4. BME: a felelős MI-rendszerek fejlesztéséről rendeznek magyar–erdélyi tudományos fórumot hétfőn
+
+**Időpont:** 2026. november 30., 15:00–18:00  
+**Helyszín:** Budapesti Műszaki és Gazdaságtudományi Egyetem  
+**Kategória:** magyar MI-kutatás, felsőoktatás, nemzetközi együttműködés  
+**Jelentőség:** 🟠 FONTOS MAGYAR VONATKOZÁS
+
+A BME, a Babeș–Bolyai Tudományegyetem és a Kolozsvári Műszaki Egyetem közös tudományos rendezvényt szervez a mesterséges intelligencia felelős alkalmazásáról.
+
+A program a Magyar Tudomány Ünnepéhez kapcsolódik.
+
+A rendezvény meghirdetett témái között szerepel:
+
+- A magyarázható mesterséges intelligencia.
+- A modellek pontossága és értelmezhetősége közötti kompromisszum.
+- A humanoid robotika.
+- A gépi tanulási rendszerek adatszivárgási problémái.
+- Az emberi felügyelet lehetőségei és korlátai.
+- Az MI-rendszerek biztonságos és felelős alkalmazása.
+
+**Forrás:**
+
+[BME – Responsible Artificial Intelligence: Challenges and Solutions, hivatalos rendezvényprogram](https://www.tmit.bme.hu/MTAMI26?language=en)
+
+### Miért lényeges?
+
+A fejlett MI-modellek képességeinek növekedésével párhuzamosan egyre fontosabb kutatási kérdéssé válik, hogyan lehet ezeknek a rendszereknek a működését értelmezni és ellenőrizni.
+
+A magyar és határon túli magyar felsőoktatási intézmények együttműködése elősegítheti a közös kutatási projektek, oktatási programok és mérnöki kompetenciák fejlődését.
+
+**Fontos:** ez egy november 30-ra meghirdetett szakmai esemény előzetese. A rendezvény eredményei még nem ismertek.
+
+---
+
+# 📊 A NOVEMBER 28-I NAP LEGFONTOSABB MI-TRENDJEI
+
+## 1. A szuverén számítási kapacitás stratégiai erőforrássá válik
+
+A kanadai állami támogatási program, a tajvani gazdaság erőteljes növekedése és a Magyar Telekom beruházása ugyanannak a globális folyamatnak különböző megnyilvánulásai.
+
+A mesterséges intelligencia fejlesztéséhez szükséges infrastruktúra már nem egyszerűen informatikai beszerzési kérdés, hanem gazdasági és technológiai versenyképességi tényező.
+
+Az egyes országok MI-lehetőségeit egyre inkább meghatározhatja:
+
+- A fejlett félvezetőkhöz való hozzáférés.
+- A hazai adatközponti kapacitás.
+- Az energiaellátás költsége.
+- A kutatók és vállalatok finanszírozási lehetőségei.
+- Az érzékeny adatok feletti ellenőrzés.
+
+---
+
+## 2. Az MI-alapú szoftverfejlesztésben az ellenőrzés válhat a fő szűk keresztmetszetté
+
+Az Anthropic Rust-migrációja jól mutatja, hogy a fejlett MI-rendszerek gyorsan képesek nagy mennyiségű programkód előállítására.
+
+A tényleges üzemi alkalmazás során azonban továbbra is szükség van a megfelelő működés igazolására.
+
+A szoftverfejlesztők szerepében ezért felértékelődhet:
+
+- Az architektúratervezés.
+- A pontos követelmények meghatározása.
+- Az automatizált tesztelés.
+- A biztonsági felülvizsgálat.
+- Az MI-ügynökök koordinálása.
+- A működési eredmények független ellenőrzése.
+
+**Következtetés:** az MI korában a mérnöki szakértelem jelentősége nem feltétlenül csökken, hanem más feladatok felé tolódhat el.
+
+---
+
+## 3. A tudományos MI Magyarország egyik fontos kitörési lehetősége
+
+A Turbine és a Cytocast fejlesztései azt mutatják, hogy a hazai MI-innováció számára különösen ígéretes terület lehet a mesterséges intelligencia összekapcsolása a meglévő tudományos és iparági szakértelemmel.
+
+Magyarország számára ilyen kiemelt alkalmazási terület lehet:
+
+- A gyógyszerkutatás.
+- A biotechnológia.
+- Az egészségügyi informatika.
+- A matematikai modellezés.
+- A mérnöki szimuláció.
+- A robotika.
+
+Ezekben az ágazatokban a saját kutatási adatok és a magas szintű szaktudás tartós versenyelőnyt teremthetnek.
+
+---
+
+## 4. Az MI-ügynökök szabályozása a tényleges műveletek ellenőrzése felé halad
+
+A Meta és a brit pénzügyi felügyelet közötti vita rámutat arra, hogy az autonóm rendszereket már nem elegendő pusztán válaszaik pontossága alapján értékelni.
+
+Egyre fontosabb lesz annak ellenőrzése, hogy mit tehetnek meg az ügynökök a felhasználó nevében.
+
+A hozzáférések, tranzakciók, jóváhagyások és felelősségi viszonyok kezelése a jövő MI-rendszereinek központi követelménye lehet.
+
+---
+
+## 5. Az MI-hardververseny a végfelhasználói eszközök és az alternatív gyorsítók felé bővül
+
+Az OpenAI és az Apple jogvitája, valamint a Hugging Face Trainium3-kísérlete két eltérő oldalról mutatja a hardververseny fejlődését.
+
+Az egyik a személyes MI-eszközök piacáért folytatott verseny, a másik a nagy számításigényű modellek futtatására alkalmas infrastruktúrák fejlődése.
+
+A jövő MI-ökoszisztémájában ezért egyszerre válhat fontossá:
+
+- A felhőalapú számítási kapacitás.
+- A saját fejlesztésű MI-gyorsítók.
+- A helyben futtatható modellek.
+- A személyes, MI-központú elektronikai eszközök.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | November 28. kiemelt fejleménye |
+|---|---|
+| MI-hardverpiac | OpenAI–Apple jogvita és viszontkereset |
+| MI-makrogazdaság | Tajvan: 13,28%-os 2026-os GDP-növekedési előrejelzés |
+| MI-finanszírozás | Anthropic: közel 11%-os pénteki árfolyam-emelkedés |
+| Szuverén MI | Kanada: egymilliárd CAD számításikapacitás-támogatás |
+| Autonóm programozás | Anthropic Rust-migráció: 70%-kal alacsonyabb CPU-igény |
+| Generatív videó | Hugging Face: LTX-2.5 futtatása Trainium3 gyorsítókon |
+| Fogyasztóvédelem | Brit FCA: vita a Meta Muse előzetes teszteléséről |
+| Magyar biotechnológia | Turbine: MI-alapú virtuális laboratórium |
+| Magyar MI-infrastruktúra | Telekom: milliárdos adatközponti beruházás |
+| Magyar tudományos MI | Cytocast: sejtszimuláció és gépi tanulás |
+| Magyar felsőoktatás | BME: felelős és magyarázható MI szakmai fórum |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG SZÁMÁRA
+
+## 1. A hazai MI-infrastruktúrát és a kutatói hozzáférést együtt érdemes fejleszteni
+
+Az adatközpontok építése mellett olyan hozzáférési és finanszírozási modellekre is szükség lehet, amelyek lehetővé teszik, hogy a kisebb vállalatok és egyetemi kutatócsoportok megfizethető módon használják a fejlett számítási kapacitásokat.
+
+## 2. Az MI-képzésben felértékelődik a rendszerszintű gondolkodás
+
+A promptolási ismereteken túl egyre nagyobb jelentősége lehet az automatizált munkafolyamatok tervezésének, az MI-ügynökök koordinálásának, az eredmények ellenőrzésének és a biztonsági követelmények megértésének.
+
+## 3. A specializált tudományos MI-ben jelentős hazai lehetőségek vannak
+
+A magyar gyógyszeripari, biológiai, matematikai és mérnöki tudás összekapcsolása a fejlett MI-modellekkel nemzetközi szinten is értékes termékeket és kutatási eredményeket hozhat létre.
+
+## 4. Az autonóm MI-rendszerek bevezetését ellenőrzési mechanizmusokkal kell összekapcsolni
+
+A vállalati MI-rendszereknél már a tervezés során indokolt meghatározni a hozzáférési jogosultságokat, az emberi jóváhagyási pontokat, a feladatok sikerességének mérését és az esetleges hibák kezelését.
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A válogatás a november 28-i reggeli hírlezárásig elérhető nemzetközi és magyar forrásokra épül.
+- A hétvégi alacsonyabb hazai hírforgalom miatt a magyar blokk november 25–27-i fejleményeket és egy november 30-i rendezvényelőzetest is tartalmaz.
+- Az előző napi összefoglalóban már részletesen tárgyalt híreket lehetőség szerint nem ismételtem meg.
+- Az OpenAI és az Apple egymással szembeni állításai még nem jogerős bírósági megállapítások.
+- Tajvan éves gazdasági növekedési adata előrejelzés.
+- Az Anthropic árfolyamadatai a november 27-i lezárt kereskedési napra vonatkoznak.
+- A kanadai támogatási program egymilliárdos kerete kanadai dollárban értendő.
+- Az Anthropic és a Hugging Face technológiai teljesítményadatai saját mérnöki beszámolóikból származnak.
+- A Turbine idő- és költségmegtakarítási állításait nem kezeltem függetlenül igazolt klinikai eredményként.
+- A Telekom beruházása folyamatban van, az új kapacitás még nem teljes egészében működik.
+- A BME november 30-i rendezvényét előzetesként vettem fel.
+- Egyes sajtóforrások, különösen a HVG360 cikkei, előfizetéshez kötöttek lehetnek.
+
+---
+
+**Napi összegzés – 2026. november 28.: A mesterséges intelligencia fejlődése egyre szorosabban összekapcsolódik a nemzetgazdaságok teljesítményével, a számítási infrastruktúra feletti ellenőrzéssel és az autonóm rendszerek megbízhatóságával. Magyarország számára a saját tudományos és mérnöki kompetenciákra épülő MI-fejlesztések, a hazai adatközponti kapacitások bővítése, valamint a gyakorlati és felelős MI-használat oktatása jelenthetik a legfontosabb hosszú távú versenyképességi lehetőségeket.**

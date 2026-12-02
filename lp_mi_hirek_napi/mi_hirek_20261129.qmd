@@ -1,0 +1,719 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. november 29."
+author: "OpenAI - ChatGpt"
+date: "2026-11-29"
+temak: ["A brit parlament teljes jelentést követel az Anthropicnál zajló MI-kutatás felgyorsulásáról", "Matematikusok figyelmeztetnek: az MI fejlődése alapvető kriptográfiai kérdéseket érinthet", "Elon Musk szerint a Google további MI-számítási kapacitást bérelne a SpaceX-től"]
+---
+
+**Hírlezárás:** 2026. november 29., 09:20 (CET)  
+**Vizsgált időszak:** elsősorban 2026. november 27–29., kiegészítve néhány fontos korábbi fejlemény friss szakmai értékelésével.  
+**Tartalom:** 6 nemzetközi hír és 4 magyar vonatkozás.  
+**Kiemelt témák:** MI-kutatás felgyorsulása, kriptográfia, számítási infrastruktúra, egészségügyi modellek, autonóm ügynökök és magyar felsőoktatás.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A hétvége legfontosabb mesterségesintelligencia-hírei a fejlett modellek tudományos képességei, az MI-kutatás gyorsulása és a technológia gyakorlati alkalmazása köré csoportosulnak.
+
+**A nap legfontosabb fejleményei:**
+
+- Magyarország első önálló mesterségesintelligencia-alapszakja indulhat el a Debreceni Egyetemen: a szaklétesítési kérelem megkapta a minisztériumi támogatást.
+- A brit parlament teljes, kitakarás nélküli jelentést kér az Anthropicnál zajló MI-kutatás felgyorsulásáról.
+- Matematikusok szerint a fejlett MI-modellek új kriptográfiai eredményeket érhettek el, de konkrét áttörést még nem igazoltak nyilvánosan.
+- Elon Musk szerint a Google további MI-számítási kapacitást bérelne a SpaceX-től.
+- Az indiai Sarvam AI ezermilliárd paraméteres modelljének fejlesztése 150–200 millió dollárba kerülhet.
+- A kínai Ant Group új, nyílt súlyú, egészségügyi feladatokra specializált modelljei komoly lehetőségeket teremthetnek.
+- Brit éttermek számoltak be az autonóm MI-ügynökök által kezdeményezett foglalások problémáiról.
+- Az Óbudai Egyetem, a Huawei, valamint a debreceni és nyíregyházi felsőoktatási intézmények fejlesztései tovább erősítik a hazai MI-oktatási ökoszisztémát.
+
+**A nap fő üzenete:** a mesterséges intelligencia fejlődésével párhuzamosan egyre fontosabbá válik a tudományos eredmények ellenőrizhetősége, az autonóm rendszerek felügyelete és az új technológiai korszakhoz szükséges szakemberek képzése.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 29.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">6 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#a-brit-parlament-teljes-jelentést-követel-az-anthropicnál-zajló-mi-kutatás-felgyorsulásáról">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Frontier-MI</span></span>
+<span class="emi-ig-adat">1,9×</span>
+<span class="emi-ig-adat-cimke">a modellképességek fejlődésének becsült gyorsulása</span>
+<span class="emi-ig-tetel-cim">Brit parlament: teljes METR-jelentést kér az Anthropic MI-kutatásáról</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#matematikusok-figyelmeztetnek-az-mi-fejlődése-alapvető-kriptográfiai-kérdéseket-érinthet">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Kriptográfia</span></span>
+<span class="emi-ig-adat">Nem igazolt</span>
+<span class="emi-ig-adat-cimke">a lehetséges kriptográfiai áttörés státusza nov. 29-én</span>
+<span class="emi-ig-tetel-cim">Matematikusok: az MI alapvető kriptográfiai kérdéseket érinthet</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#elon-musk-szerint-a-google-további-mi-számítási-kapacitást-bérelne-a-spacex-től">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">MI-infrastruktúra</span></span>
+<span class="emi-ig-adat">920 M USD</span>
+<span class="emi-ig-adat-cimke">a meglévő Google–SpaceX szerződés havi díja</span>
+<span class="emi-ig-tetel-cim">Elon Musk: a Google további számítási kapacitást bérelne a SpaceX-től</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#india-150200-millió-dollárba-kerülhet-a-sarvam-ai-ezermilliárd-paraméteres-modelljének-fejlesztése">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Szuverén modell</span></span>
+<span class="emi-ig-adat">150–200 M USD</span>
+<span class="emi-ig-adat-cimke">az ezermilliárd paraméteres modell becsült költsége</span>
+<span class="emi-ig-tetel-cim">Sarvam AI: India saját ezermilliárd paraméteres modellt fejleszt</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#ant-group-560-milliárd-paraméteres-nyílt-súlyú-egészségügyi-mi-modell-jelent-meg">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Egészségügyi MI</span></span>
+<span class="emi-ig-adat">560 Mrd</span>
+<span class="emi-ig-adat-cimke">paraméter, nyílt súlyok MIT-licenccel</span>
+<span class="emi-ig-tetel-cim">Ant Group: nyílt súlyú LingSante egészségügyi modellcsalád</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#egyes-brit-éttermek-visszatérnek-a-telefonos-foglaláshoz-az-autonóm-mi-ügynökök-miatt">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">MI-ügynökök</span></span>
+<span class="emi-ig-adat">Telefon</span>
+<span class="emi-ig-adat-cimke">egyes éttermek visszatérnek a telefonos foglaláshoz</span>
+<span class="emi-ig-tetel-cim">Brit éttermek: gondot okoznak az MI-ügynökök foglalásai</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI fejlődésével párhuzamosan egyre fontosabb a tudományos eredmények ellenőrizhetősége és az autonóm rendszerek felügyelete.</p>
+</figure>
+```
+
+## 1. A brit parlament teljes jelentést követel az Anthropicnál zajló MI-kutatás felgyorsulásáról
+
+**Dátum:** 2026. november 27–28.  
+**Kategória:** frontier-MI, önmagát gyorsító kutatás, biztonság  
+**Jelentőség:** 🔴 KIEMELT
+
+A brit alsóház üzleti, innovációs, tudományos és technológiai bizottságának elnöke, Liam Byrne november 27-én hivatalos levélben fordult az Anthrophoz.
+
+A bizottság a Model Evaluation & Threat Research (METR) november 5-én publikált kutatási jelentésének teljes, kitakarás nélküli változatát kéri.
+
+A METR vizsgálata azt elemezte, milyen mértékben gyorsítják fel az Anthropic saját mesterségesintelligencia-rendszerei a következő modellgenerációk kutatását és fejlesztését.
+
+### A METR által közölt fontosabb eredmények
+
+| Mutató | Becsült eredmény |
+|---|---:|
+| A modellképességek fejlődési ütemének gyorsulása | 1,9-szeres |
+| A becslés 95%-os konfidenciaintervalluma | 1,5–2,8-szeres |
+| A vizsgálat időszaka | 2026. augusztus 12. – október 29. |
+| A parlament által kért válasz határideje | 2026. december 4. |
+
+A METR szerint a megfigyelt gyorsulás nem magyarázható egyszerűen a modellek betanításához használt számítási kapacitás növelési ütemével.
+
+A kutatók arról is beszámoltak, hogy az Anthropic a következtetéseik szempontjából leginformatívabb bizonyítékok jelentős részét eltávolította a nyilvános változatból.
+
+Az Anthropic indoklása szerint ezek olyan bizalmas információkat tartalmaztak, amelyek más MI-fejlesztők kutatását is felgyorsíthatták volna.
+
+### Miért lényeges?
+
+Az MI fejlődésének egyik legfontosabb stratégiai kérdése, hogy a modellek milyen mértékben képesek hozzájárulni saját utódaik fejlesztéséhez.
+
+Ha az MI egyre hatékonyabban támogatja az algoritmusok kutatását, a programozást, a kísérletezést és a modelloptimalizációt, akkor a technológiai fejlődés üteme a korábbi előrejelzéseknél is gyorsabbá válhat.
+
+A parlamenti vizsgálat emellett az üzleti titkok és a közérdekű biztonsági átláthatóság közötti konfliktusra is rámutat.
+
+**Fontos:** a METR eredménye nem bizonyítja, hogy az Anthropic modelljei már teljesen önállóan fejlesztenék saját utódaikat. A jelenlegi gyorsulás jelentős része emberi kutatók MI-vel támogatott munkájából származhat.
+
+**Források:**
+
+[UK Parliament – AI adoption, safety and governance: november 27-i hivatalos parlamenti levél](https://committees.parliament.uk/work/10013/ai-adoption-safety-and-governance/publications)
+
+[METR – Independent Assessment of AI R&D Acceleration at Anthropic in October 2026](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)
+
+---
+
+## 2. Matematikusok figyelmeztetnek: az MI fejlődése alapvető kriptográfiai kérdéseket érinthet
+
+**Dátum:** november 28.  
+**Kategória:** tudományos MI, matematika, kriptográfia, kiberbiztonság  
+**Jelentőség:** 🔴 KIEMELT
+
+A The Guardian november 28-i beszámolója szerint vezető matematikusok és informatikai kutatók egyre komolyabban foglalkoznak annak lehetőségével, hogy a legfejlettebb MI-modellek jelentős új eredményeket érhetnek el a modern titkosítás matematikai alapjainak vizsgálatában.
+
+Scott Aaronson elméleti informatikus szerint megbízhatónak tartott, de nyilvánosan még nem igazolt értesülések utalnak lehetséges új kriptográfiai felfedezésekre.
+
+Az ilyen matematikai eredmények következményei többfélék lehetnek: feltárhatnak korábban nem ismert gyengeségeket, de akár bizonyos titkosítási módszerek biztonságába vetett bizalmat is erősíthetik.
+
+### Miért lényeges?
+
+A modern digitális gazdaság működése nagymértékben függ a kriptográfiai rendszerek biztonságától.
+
+Ezek védik többek között:
+
+- A banki tranzakciókat.
+- Az elektronikus aláírásokat.
+- Az állami kommunikációt.
+- Az egészségügyi adatokat.
+- A vállalati dokumentumokat.
+- Az internetes adatforgalmat.
+
+Az MI matematikai képességeinek gyors fejlődése indokolttá teszi, hogy a kritikus infrastruktúrák üzemeltetői felkészüljenek a titkosítási technológiák szükség szerinti gyors cseréjére.
+
+**Fontos:** november 29-ig nem áll rendelkezésre olyan nyilvánosan ellenőrizhető bizonyíték, amely igazolná, hogy valamelyik MI-modell feltörte volna a széles körben használt modern titkosítási rendszereket.
+
+A hírt ezért kutatói figyelmeztetésként, nem pedig igazolt matematikai áttörésként kell értelmezni.
+
+**Forrás:**
+
+[The Guardian – AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos)
+
+---
+
+## 3. Elon Musk szerint a Google további MI-számítási kapacitást bérelne a SpaceX-től
+
+**Dátum:** november 28.  
+**Kategória:** MI-infrastruktúra, adatközpontok, felhőszolgáltatások  
+**Jelentőség:** 🔴 KIEMELT
+
+Elon Musk szombaton arról számolt be, hogy a Google érdeklődik a SpaceX-től bérelhető további számítási kapacitások iránt.
+
+A Reuters szerint a két vállalat között már létezik egy többéves, rendkívül nagy értékű számításikapacitás-szolgáltatási megállapodás.
+
+### A meglévő megállapodás fontosabb adatai
+
+| Mutató | Érték |
+|---|---:|
+| Havi szerződéses díj | 920 millió USD |
+| Érintett NVIDIA GPU-k | Körülbelül 110 000 |
+| Szerződésben szereplő időszak | 2026. október – 2029. június |
+| A Google és az Anthropic szerződéseinek együttes értéke a SpaceX közlése szerint | Több mint 70 milliárd USD |
+
+A SpaceX emellett jelentős további amerikai adatközponti beruházásokat tervez.
+
+### Miért lényeges?
+
+A fejlett MI-modellek működtetéséhez szükséges számítási kapacitás önálló, rendkívül nagy értékű üzletággá válik.
+
+A fejlemény arra is rámutat, hogy a nagy MI-vállalatok egyszerre lehetnek egymás versenytársai és infrastrukturális partnerei.
+
+A következő években a modellfejlesztés mellett a rendelkezésre álló GPU-kapacitás, az energiaellátás és az adatközpontok üzemeltetése is meghatározó versenyelőnyt jelenthet.
+
+**Fontos:** a kapacitásbővítés egyelőre Elon Musk közlésén alapul. A Google nem erősített meg új szerződést, és a lehetséges további megállapodás pénzügyi feltételei sem ismertek.
+
+**Források:**
+
+[Reuters – Musk says Google is interested in renting more computing capacity from SpaceX](https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241)
+
+[Financial Times – SpaceX signs $30bn deal to lease computing capacity to Google](https://www.ft.com/content/77982a06-7d75-45a4-a64f-f8dc89a6a626)
+
+---
+
+## 4. India: 150–200 millió dollárba kerülhet a Sarvam AI ezermilliárd paraméteres modelljének fejlesztése
+
+**Bejelentés:** november 28.  
+**Friss sajtóbeszámoló:** november 29.  
+**Kategória:** indiai MI, szuverén modellek, technológiai verseny  
+**Jelentőség:** 🔴 KIEMELT
+
+Pratyush Kumar, az indiai Sarvam AI társalapítója egy bengalurui szakmai rendezvényen ismertette a vállalat következő generációs nagy nyelvi modelljének fejlesztési terveit.
+
+A vállalat Indiában, saját fejlesztésként kívánja létrehozni az ezermilliárd paraméteres modellt.
+
+### A fejlesztés fontosabb adatai
+
+| Mutató | Tervezett érték |
+|---|---:|
+| Teljes paraméterszám | 1000 milliárd |
+| Becsült fejlesztési költség | 150–200 millió USD |
+| Jelenlegi zászlóshajómodell mérete | 105 milliárd paraméter |
+| Tervezett betanítási idő | 3–4 hónap |
+| Korábban jelzett megjelenési cél | 2027. február |
+
+A költségbecslés az adatok, a számítási kapacitás és a kutatás-fejlesztés együttes ráfordítását tartalmazza.
+
+A Sarvam emellett saját infrastruktúrán működő modellhasználati szolgáltatásokat kínál, és decemberben számításikapacitás-bérlési szolgáltatást is indítana vállalati ügyfelek számára.
+
+### Miért lényeges?
+
+A fejlemény azt mutatja, hogy a fejlett MI-modellekért folytatott nemzetközi verseny egyre több országra terjed ki.
+
+India számára a saját modellek fejlesztése különösen fontos lehet:
+
+- A helyi nyelvek támogatásában.
+- A technológiai önállóság növelésében.
+- A vállalati adatok hazai kezelésében.
+- A helyi kutatói és mérnöki ökoszisztéma fejlesztésében.
+
+Magyarország és Európa számára is érdekes stratégiai példa, hogy a modellfejlesztést helyi infrastruktúrával és üzleti szolgáltatásokkal kapcsolják össze.
+
+**Fontos:** a modell még fejlesztés alatt áll. A megadott költség és megjelenési időpont vállalati becslés, nem igazolt végleges eredmény. A paraméterszám önmagában nem garantálja a modell teljesítményét.
+
+**Forrás:**
+
+[The Financial Express – Sarvam’s trillion-parameter model to cost $150–200 million](https://www.financialexpress.com/business/news/sarvams-trillion-parameter-model-to-cost-150-200-million/4396254/)
+
+---
+
+## 5. Ant Group: 560 milliárd paraméteres, nyílt súlyú egészségügyi MI-modell jelent meg
+
+**Eredeti bejelentés:** november 23.  
+**Friss technikai elemzés:** november 28.  
+**Kategória:** egészségügyi MI, nyílt súlyú modellek, tudományos alkalmazások  
+**Jelentőség:** 🔴 KIEMELT
+
+A kínai Ant Group nyilvánosságra hozta LingSante nevű, egészségügyi és orvosi feladatokra specializált modellcsaládjának első két modelljét.
+
+A fejlesztés az Ant Group Afu egészségügyi MI-szolgáltatásához kapcsolódik.
+
+### A két modell főbb jellemzői
+
+| Tulajdonság | LingSante-3.1-flash | LingSante-3.1-air-VL |
+|---|---:|---:|
+| Teljes paraméterszám | 560 milliárd | 124 milliárd |
+| Tokenenként aktív paraméterek | Kb. 25 milliárd | Kb. 5,5 milliárd |
+| Kontextusablak | 1 millió token | 256 ezer token |
+| Fő alkalmazási terület | Összetett orvosi következtetés | Multimodális egészségügyi feladatok |
+| Licenc | MIT | MIT |
+
+A fejlesztők célja, hogy az új modellek támogassák az orvosi szakirodalom feldolgozását, az egészségügyi dokumentumok értelmezését, az összetett esetek elemzését és a szakmai MI-ügynökök működését.
+
+Az Ant Group közlése szerint az Afu szolgáltatásnak már mintegy 150 millió felhasználója van.
+
+### Miért lényeges?
+
+Az egészségügyben a specializált MI-modellek jelentős lehetőségeket kínálhatnak az általános célú chatbotokhoz képest.
+
+A nyílt súlyok hozzáférhetősége lehetőséget teremt a kutatóintézetek és fejlesztők számára, hogy saját környezetükben vizsgálják és teszteljék a modelleket.
+
+Ez hosszabb távon elősegítheti:
+
+- Az egészségügyi kutatást.
+- Az orvosi dokumentumfeldolgozást.
+- A klinikai döntéstámogatási módszerek fejlesztését.
+- A helyi adatkezelési követelményekhez igazodó MI-rendszerek kialakítását.
+
+**Fontos:** a modellek benchmarkeredményei és népszerűsége nem jelent klinikai validációt vagy orvostechnikai engedélyt. A rendszerek nem tekinthetők önálló orvosi döntéshozóknak.
+
+**Források:**
+
+[Ant Group – Hivatalos bejelentés a LingSante egészségügyi modellcsaládról](https://www.antgroup.com/en/news-media/press-releases/1795402800000)
+
+[Hugging Face – LingSante-3.1-flash, hivatalos modellkártya](https://huggingface.co/inclusionAI/LingSante-3.1-flash)
+
+[Hugging Face – LingSante-3.1-air-VL](https://huggingface.co/inclusionAI/LingSante-3.1-air-VL)
+
+[MarkTechPost – November 28-i technikai elemzés](https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/)
+
+---
+
+## 6. Egyes brit éttermek visszatérnek a telefonos foglaláshoz az autonóm MI-ügynökök miatt
+
+**Dátum:** november 28.  
+**Kategória:** autonóm MI-ügynökök, szolgáltatóipar, fogyasztóvédelem  
+**Jelentőség:** 🟠 FONTOS
+
+A The Guardian beszámolója szerint egyes brit éttermek működését megnehezítik a felhasználók helyett eljáró automatikus foglalási rendszerek.
+
+Az esetek a személyes MI-asszisztensek brit terjedésével párhuzamosan kerültek előtérbe.
+
+A vállalkozások attól tartanak, hogy az automatizált foglalások megnehezíthetik a valódi ügyfelek azonosítását és növelhetik a kihasználatlanul maradó foglalások kockázatát.
+
+### Miért lényeges?
+
+Ez az autonóm MI-ügynökök gazdasági hatásának érdekes, hétköznapi példája.
+
+Míg egy MI-asszisztens jelentős időt takaríthat meg a felhasználónak, az automatizált műveletek többletterhelést okozhatnak azoknak a szolgáltatóknak, amelyekkel kapcsolatba lép.
+
+A jövőben ezért különösen fontossá válhat:
+
+- Az MI-ügynökök egyértelmű azonosítása.
+- Az automatizált foglalások szabályozása.
+- A felhasználói felhatalmazás ellenőrzése.
+- A hibás vagy többszörös foglalások megelőzése.
+- Az automatizált tranzakciók felelősségi szabályainak kialakítása.
+
+**Magyar vonatkozás:** a hazai szállodák, éttermek, webáruházak és ügyfélszolgálatok számára is releváns kérdés lehet, hogyan kezeljék az ügyfelek nevében eljáró MI-rendszereket.
+
+**Fontos:** a beszámoló konkrét vállalkozások tapasztalatait ismerteti. Nem bizonyítja, hogy valamennyi brit vendéglátóhelyet érintené a probléma, vagy hogy minden említett foglalást ugyanaz az MI-szolgáltatás kezdeményezett volna.
+
+**Forrás:**
+
+[The Guardian – ‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings](https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse)
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 29.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#történelmi-lépés-magyarország-első-önálló-mesterségesintelligencia-alapszakja-indulhat-el-debrecenben">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">MI-szakemberképzés</span></span>
+<span class="emi-ig-adat">Első</span>
+<span class="emi-ig-adat-cimke">önálló MI-alapszak az országban (még nem végleges)</span>
+<span class="emi-ig-tetel-cim">Debreceni Egyetem: indulhat az ország első önálló MI-alapszakja</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#óbudai-egyetem-huawei-technológiára-épülő-mi-oktatási-bemutatóközpont-nyílt">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Oktatási infrastruktúra</span></span>
+<span class="emi-ig-adat">2030</span>
+<span class="emi-ig-adat-cimke">célév az MI teljes egyetemi integrációjára</span>
+<span class="emi-ig-tetel-cim">Óbudai Egyetem: Huawei-technológiára épülő MI-oktatási bemutatóközpont</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#debreceni-református-hittudományi-egyetem-az-mi-oktatási-és-kutatási-alkalmazásait-vizsgálták">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">MI és oktatás</span></span>
+<span class="emi-ig-adat">5 előadás</span>
+<span class="emi-ig-adat-cimke">a DRHE Magyar Tudomány Ünnepe konferenciáján</span>
+<span class="emi-ig-tetel-cim">DRHE: az MI a felsőoktatásban és a kutatásban</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#nyíregyházi-egyetem-öt-határon-túli-felsőoktatási-intézménnyel-vizsgálták-az-mi-oktatási-hatásait">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Nemzetközi együttműködés</span></span>
+<span class="emi-ig-adat">5 intézmény</span>
+<span class="emi-ig-adat-cimke">határon túli felsőoktatási partner</span>
+<span class="emi-ig-tetel-cim">Nyíregyházi Egyetem: határokon átívelő fórum az MI oktatási hatásairól</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> A magyar felsőoktatásban az MI egyszerre válik önálló képzési területté és a teljes felsőoktatást átalakító horizontális kompetenciává.</p>
+</figure>
+```
+
+A mai hazai válogatás középpontjában a felsőoktatás áll. A Debreceni Egyetem önálló MI-alapszakjának előkészítése mellett új oktatástechnológiai infrastruktúra és több tudományos együttműködés is figyelmet érdemel.
+
+---
+
+## 1. Történelmi lépés: Magyarország első önálló mesterségesintelligencia-alapszakja indulhat el Debrecenben
+
+**Bejelentés:** 2026. november 28.  
+**Kategória:** magyar felsőoktatás, MI-szakemberképzés, technológiai versenyképesség  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+Tanács Zoltán tudományos és technológiai miniszter szombaton bejelentette, hogy aláírta a Debreceni Egyetem mesterségesintelligencia-alapszakának létesítéséhez szükséges minisztériumi támogató nyilatkozatot.
+
+Magyarországon jelenleg több felsőoktatási intézményben is elérhetők mesterséges intelligenciához kapcsolódó mesterképzések, de önálló MI-alapszak eddig nem működött.
+
+A kezdeményezés célja, hogy a hallgatók már közvetlenül az érettségi után megkezdhessék a mesterséges intelligenciára specializált egyetemi tanulmányaikat.
+
+A képzési koncepció szakmai előkészítésében a minisztérium is részt vett.
+
+A szaklétesítés végleges jóváhagyása más magyar egyetemek előtt is megnyithatja az utat hasonló képzések indításához.
+
+### Miért lényeges?
+
+Ez a magyar MI-szakemberképzés egyik legfontosabb közelmúltbeli fejleménye.
+
+Az önálló alapképzés lehetőséget teremthet arra, hogy a hallgatók már tanulmányaik kezdetétől integráltan foglalkozzanak a mesterséges intelligencia alapjaival és alkalmazásaival.
+
+Egy korszerű MI-alapképzésben különösen fontos szerepet kaphatnak:
+
+- A matematika és statisztika.
+- A programozás és algoritmusok.
+- A gépi tanulás.
+- A neurális hálózatok.
+- A generatív mesterséges intelligencia.
+- A nagy nyelvi modellek.
+- Az autonóm MI-ügynökök.
+- Az MI-biztonság és etika.
+- Az ipari és tudományos alkalmazások.
+
+A hazai egyetemek számára ez egy új képzési terület kialakulását, a vállalatok számára pedig hosszabb távon a szakember-utánpótlás bővülését jelentheti.
+
+**Fontos:** a minisztériumi támogató nyilatkozat még nem jelent végleges szakengedélyt vagy már meghirdetett felvételi képzést. A további szaklétesítési és nyilvántartási eljárások még szükségesek.
+
+**Forrás:**
+
+[Telex – Magyarország első mesterségesintelligencia-alapszakja indulhat el Debrecenben](https://telex.hu/belfold/2026/11/28/mesterseges-intelligencia-alapszak-debrecen-tanacs-zoltan-bejelentes)
+
+---
+
+## 2. Óbudai Egyetem: Huawei-technológiára épülő MI-oktatási bemutatóközpont nyílt
+
+**Eredeti bejelentés:** november 24.  
+**Friss hazai sajtóbeszámolók:** november 27–28.  
+**Kategória:** magyar MI-infrastruktúra, felsőoktatás, ipari együttműködés  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+Az Óbudai Egyetem és a Huawei Technologies Magyarország közös MI-oktatástechnológiai bemutatóközpontot hozott létre a Neumann János Informatikai Karon.
+
+Az új infrastruktúra az egyetem hosszabb távú mesterségesintelligencia-stratégiájához kapcsolódik.
+
+### A fejlesztés fontosabb elemei
+
+| Oktatási környezet | Felhasználási terület |
+|---|---|
+| AI Talent Cultivation Lab | MI-modellek fejlesztése és tesztelése |
+| Datacom Talent Cultivation Lab | Adatközponti és hálózati infrastruktúrák |
+| Smart Classroom | Intelligens és hibrid oktatási környezet |
+| AI Campus program | Az MI intézményi integrációja |
+
+Az egyetem célja, hogy 2030-ra a mesterséges intelligencia az oktatás, a kutatás és az intézményi működés szerves részévé váljon.
+
+A stratégia része a személyre szabott tanulási utak, a moduláris oktatás és az adatalapú egyetemvezetés fejlesztése is.
+
+### Miért lényeges?
+
+A magyar felsőoktatásban az MI-szakemberképzéshez nem elegendő elméleti tananyagokat biztosítani.
+
+A hallgatóknak szükségük van olyan gyakorlati infrastruktúrára is, amelyen saját modelleket fejleszthetnek, tesztelhetnek és integrálhatnak.
+
+Az Óbudai Egyetem új központja ezért fontos lépés lehet az ipari igényekhez igazodó mérnökképzésben.
+
+**Fontos:** a központ megnyitása megtörtént, de a 2030-ra meghatározott intézményi átalakulás hosszabb távú stratégiai cél. A külső technológiai partnerekkel való együttműködés mellett az adatbiztonsági és beszállítói függőségi kérdések is figyelmet igényelnek.
+
+**Források:**
+
+[Óbudai Egyetem – Az Óbudai Egyetem és a Huawei új szintre emeli az AI-alapú oktatást](https://uni-obuda.hu/2026/11/24/az-obudai-egyetem-es-a-huawei-uj-szintre-emeli-az-ai-alapu-oktatast/)
+
+[Index – A Huawei-jel nyitott MI-bemutatóközpontot az Óbudai Egyetem](https://index.hu/techtud/2026/11/27/huawei-obudai-egyetem-mesterseges-intelligencia-egyuttmukodes-fejlesztes)
+
+---
+
+## 3. Debreceni Református Hittudományi Egyetem: az MI oktatási és kutatási alkalmazásait vizsgálták
+
+**Rendezvény:** november 26.  
+**Hivatalos szakmai beszámoló:** november 27.  
+**Kategória:** magyar MI-oktatás, tudományos kutatás, etika  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Debreceni Református Hittudományi Egyetem a Magyar Tudomány Ünnepéhez kapcsolódóan konferenciát rendezett **„A mesterséges intelligencia a felsőoktatásban és a kutatásban”** címmel.
+
+A programban öt szakmai előadás hangzott el, amelyek az MI különböző oktatási, tudományos és társadalmi alkalmazásait vizsgálták.
+
+A rendezvényen egyetemi és középiskolai oktatók, valamint egyházi szakemberek is részt vettek.
+
+A konferencia központi kérdései közé tartozott a mesterséges intelligencia felelős alkalmazása, az oktatásban betöltött szerepe és az emberi gondolkodás, illetve szakértelem megőrzése.
+
+### Miért lényeges?
+
+Az MI oktatási hatásai nem korlátozódnak az informatikai és mérnöki tudományokra.
+
+A humántudományokban, a pedagógiában, a pszichológiában és a teológiában is egyre fontosabb kérdés, hogy milyen feladatokat lehet mesterséges intelligenciával támogatni, és melyeknél nélkülözhetetlen az önálló emberi gondolkodás.
+
+Az oktatási intézmények számára felértékelődik:
+
+- Az MI-használati szabályok kialakítása.
+- A forráskritikai készségek fejlesztése.
+- A tudományos integritás megőrzése.
+- A hallgatói teljesítmény megfelelő értékelése.
+- Az oktatói MI-kompetenciák fejlesztése.
+
+**A fő tanulság:** az MI-jártasság nem kizárólag technikai, hanem pedagógiai, etikai és társadalmi kompetencia is.
+
+**Források:**
+
+[DRHE – A mesterséges intelligencia került a középpontba a Magyar Tudomány ünnepén](https://drhe.hu/2026/11/27/a-mesterseges-intelligencia-kerult-a-kozeppontba-a-magyar-tudomany-unnepen/)
+
+[Dehir – A mesterséges intelligencia szerepéről tanácskoztak a Debreceni Református Hittudományi Egyetemen](https://dehir.hu/debrecen/a-mesterseges-intelligencia-szereperol-tanacskoztak-es-doktorokat-avattak-a-debreceni-reformatus-hittudomanyi-egyetemen-videoval/2026/11/26/)
+
+---
+
+## 4. Nyíregyházi Egyetem: öt határon túli felsőoktatási intézménnyel vizsgálták az MI oktatási hatásait
+
+**Rendezvény:** november 24.  
+**Hivatalos beszámoló:** november 27.  
+**Friss hazai sajtóbeszámoló:** november 28.  
+**Kategória:** magyar felsőoktatás, nemzetközi kutatási együttműködés, pedagógia  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Nyíregyházi Egyetem nemzetközi tudományos konferenciát és kutatói workshopot rendezett **„Tradíció és innováció”** címmel.
+
+A Magyar Tudomány Ünnepéhez kapcsolódó rendezvényen öt határon túli felsőoktatási intézmény kutatói mutatták be eredményeiket.
+
+### A részt vevő intézmények
+
+- II. Rákóczi Ferenc Kárpátaljai Magyar Egyetem.
+- Babeș–Bolyai Tudományegyetem.
+- Sapientia Erdélyi Magyar Tudományegyetem.
+- Selye János Egyetem.
+- Bogdan Vodă Egyetem.
+
+A konferencia egyik fontos témája a mesterséges intelligencia oktatásra, pedagógusképzésre és munkaerőpiaci alkalmazkodásra gyakorolt hatása volt.
+
+A résztvevők az egész életen át tartó tanulás, az önálló problémamegoldás és az új technológiák felelős használatának fontosságát is hangsúlyozták.
+
+### Miért lényeges?
+
+A magyar nyelvű felsőoktatási intézmények együttműködése fontos alapja lehet a közös MI-oktatási módszertanok és kutatási projektek kialakításának.
+
+Különösen értékes lehet a tapasztalatok megosztása:
+
+- A pedagógusképzésben.
+- A digitális tananyagok fejlesztésében.
+- Az MI-alapú tanulástámogatásban.
+- A magyar nyelvű MI-kompetenciák vizsgálatában.
+- A felsőoktatási értékelési módszerek átalakításában.
+
+**Fontos:** a rendezvény tudományos együttműködést és tapasztalatmegosztást igazol. Nem jelent már elfogadott közös MI-képzési programot vagy új nemzetközi kutatási finanszírozást.
+
+**Források:**
+
+[Nyíregyházi Egyetem – Tradíció és innováció: határokon átívelő tudományos együttműködés](https://nye.hu/node/6298)
+
+[SZON – Mit hoz a mesterséges intelligencia az oktatásban? Nemzetközi kutatók tanácskoztak Nyíregyházán](https://www.szon.hu/helyi-kozelet/2026/11/nyiregyhazi-egyetem-hatarokon-ativelo-egyuttmukodes)
+
+---
+
+# 📊 A NOVEMBER 29-I NAP LEGFONTOSABB MI-TRENDJEI
+
+## 1. Az MI által támogatott MI-kutatás felgyorsíthatja a technológiai fejlődést
+
+A METR jelentése és a brit parlament fellépése azt mutatja, hogy egyre fontosabb kérdéssé válik a mesterséges intelligencia saját fejlesztésére gyakorolt hatása.
+
+A kutatók számára a fejlett modellek már nem kizárólag vizsgálati objektumok, hanem kutatási eszközök is.
+
+Az MI támogathatja:
+
+- Az algoritmusok fejlesztését.
+- A tudományos hipotézisek értékelését.
+- A programkód előállítását.
+- A kísérletek automatizálását.
+- A modellek teljesítményének optimalizálását.
+
+**Következtetés:** az MI fejlődésének sebességét egyre inkább maga az MI is befolyásolhatja. Ennek pontos mértéke és hosszú távú következménye azonban továbbra is bizonytalan.
+
+---
+
+## 2. A tudományos MI fejlődése új információbiztonsági kérdéseket vet fel
+
+A kriptográfiai kutatók figyelmeztetései arra mutatnak rá, hogy az MI tudományos képességeinek növekedése nemcsak gazdasági előnyökkel járhat.
+
+Egy matematikai felfedezés közvetlen hatást gyakorolhat a digitális infrastruktúrák biztonságára.
+
+A kritikus rendszereket üzemeltető szervezetek számára ezért indokolt lehet:
+
+- A kriptográfiai rendszerek nyilvántartása.
+- A titkosítási technológiák gyors cseréjére való felkészülés.
+- A posztkvantum-kriptográfiai átállás tervezése.
+- A hosszú távon érzékeny adatok védelmének felülvizsgálata.
+
+**Következtetés:** a matematikai és informatikai kutatás fejlődését a vállalati és állami információbiztonsági stratégiákban is követni kell.
+
+---
+
+## 3. A számítási infrastruktúra önálló globális gazdasági ágazattá válik
+
+A Google és a SpaceX kapcsolata, valamint az indiai Sarvam AI fejlesztései jól mutatják, hogy a mesterséges intelligencia infrastruktúrája egyre nagyobb stratégiai jelentőséggel rendelkezik.
+
+A versenyképességet nemcsak a modellek intelligenciája, hanem a fejlett számítási kapacitásokhoz való hozzáférés is meghatározza.
+
+Az adatközpontok, az energiaellátás, a chipgyártás és a helyi felhőszolgáltatások ezért egyre szorosabban összekapcsolódnak az MI-fejlesztéssel.
+
+---
+
+## 4. A specializált modellek jelentősége növekszik
+
+Az Ant Group egészségügyi modellcsaládja arra utal, hogy az általános célú frontier-modellek mellett továbbra is jelentős szerepe lehet a konkrét tudományos vagy iparági feladatokra optimalizált rendszereknek.
+
+Ilyen terület lehet:
+
+- Az egészségügy.
+- A gyógyszerkutatás.
+- A pénzügyi elemzés.
+- Az ipari automatizáció.
+- A jogi dokumentumfeldolgozás.
+- Az oktatás.
+
+A magyar vállalatok és kutatóintézetek számára különösen értékes lehet a saját szakmai adatok és a specializált MI-modellek összekapcsolása.
+
+---
+
+## 5. Az autonóm MI-ügynökök új gazdasági és társadalmi szabályokat igényelnek
+
+A brit éttermek tapasztalatai azt mutatják, hogy egy MI-ügynök használatának következményei nem kizárólag a felhasználót érintik.
+
+Az automatizált műveletek a szolgáltatók informatikai rendszereire, munkavégzésére és üzleti folyamataira is hatással lehetnek.
+
+Az MI-ügynökök széles körű alkalmazása ezért új technikai szabványokat, tranzakciós szabályokat és felelősségi kereteket tehet szükségessé.
+
+---
+
+## 6. Magyarországon az MI-szakemberképzés új szakaszba léphet
+
+A Debreceni Egyetem önálló MI-alapszakjának előkészítése, az Óbudai Egyetem új oktatástechnológiai központja és a regionális tudományos konferenciák együttesen fontos fejlődési irányt jeleznek.
+
+A hazai felsőoktatásban egyszerre jelenik meg:
+
+- Az önálló MI-szakemberképzés igénye.
+- A meglévő szakok MI-integrációja.
+- A korszerű technológiai infrastruktúra fejlesztése.
+- Az oktatói kompetenciák bővítése.
+- A tudományos és etikai követelmények újragondolása.
+
+**Következtetés:** a mesterséges intelligencia nemcsak új képzési területté, hanem a felsőoktatás egészét átalakító horizontális kompetenciává is válik.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | November 29. kiemelt fejleménye |
+|---|---|
+| Frontier-MI kutatás | Brit parlamenti vizsgálat az Anthropic MI-kutatásának felgyorsulásáról |
+| Tudományos MI | Kutatói figyelmeztetések a lehetséges kriptográfiai áttörésekről |
+| MI-infrastruktúra | A Google további SpaceX-számítási kapacitás iránt érdeklődhet |
+| Indiai modellverseny | Sarvam AI: ezermilliárd paraméteres modell, 150–200 millió USD becsült fejlesztési költség |
+| Egészségügyi MI | Ant Group LingSante: 560 milliárd paraméteres nyílt súlyú modell |
+| Autonóm MI-ügynökök | Automatizált éttermi foglalásokkal kapcsolatos brit problémák |
+| Magyar MI-felsőoktatás | Önálló MI-alapszak indulhat a Debreceni Egyetemen |
+| Magyar MI-infrastruktúra | Óbudai Egyetem–Huawei oktatástechnológiai központ |
+| Magyar MI-etika | DRHE: mesterséges intelligencia a felsőoktatásban és kutatásban |
+| Magyar nemzetközi együttműködés | Nyíregyházi Egyetem és öt határon túli felsőoktatási intézmény közös tudományos fóruma |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG SZÁMÁRA
+
+## 1. Az önálló MI-alapképzés mellett minden felsőoktatási területen szükség van MI-kompetenciákra
+
+Az MI-szakemberképzés bővítése mellett fontos, hogy az orvosok, jogászok, közgazdászok, pedagógusok és más szakemberek is megismerjék a technológia saját területükön releváns alkalmazásait.
+
+Érdemes különválasztani:
+
+- Az MI-rendszereket fejlesztő szakemberek képzését.
+- Az MI-t szakmai munkájukban alkalmazó felhasználók képzését.
+- Az MI-rendszerek irányításával, ellenőrzésével és szabályozásával foglalkozó szakemberek képzését.
+
+---
+
+## 2. Az egyetemi MI-képzéshez megfelelő kutatási és számítási infrastruktúra szükséges
+
+A nemzetközi példák alapján a korszerű MI-fejlesztés egyik legfontosabb feltétele a megfizethető számítási kapacitás.
+
+A magyar felsőoktatási intézmények számára ezért stratégiai jelentőségű lehet a közös GPU-infrastruktúra, a vállalati együttműködések és a nyílt súlyú modellek használatának támogatása.
+
+---
+
+## 3. A tudományos MI alkalmazásában Magyarország jelentős lehetőségekkel rendelkezik
+
+A magyar matematikai, informatikai, gyógyszeripari és mérnöki hagyományokra építve a specializált mesterségesintelligencia-rendszerek fejlesztése fontos nemzetközi versenyelőnyt teremthet.
+
+A kutatási eredmények gyakorlati alkalmazásához azonban szükség van megfelelő validációs, biztonsági és minőségbiztosítási folyamatokra is.
+
+---
+
+## 4. Az MI-biztonságot már az oktatás során be kell építeni a szakmai kompetenciákba
+
+Az autonóm rendszerek, a matematikai képességek és a tudományos MI fejlődése egyaránt azt jelzi, hogy a következő szakembergenerationak nemcsak használni és fejleszteni kell tudnia ezeket a technológiákat, hanem azok kockázatait is értenie kell.
+
+Az MI-biztonság, az adatvédelem, a megbízhatóság és az emberi felügyelet ezért nem kiegészítő témák, hanem a korszerű MI-képzés alapvető elemei.
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A válogatás a november 29-i reggeli hírlezárásig elérhető információkra épül.
+- A hétvégi alacsonyabb hírforgalom miatt néhány november 23–26-i fejleményt is szerepeltettem, amelyekhez friss szakmai elemzés vagy új sajtóbeszámoló kapcsolódik.
+- Az előző napi kiadásban részletesen tárgyalt híreket lehetőség szerint nem ismételtem meg.
+- A brit parlament Anthrophoz intézett kérését hivatalos parlamenti forrás igazolja.
+- A METR kutatási eredményei bizonytalansági tartománnyal rendelkező becslések, nem az MI teljesen önálló modellfejlesztésének bizonyítékai.
+- A kriptográfiai áttörésekről szóló értesülések jelenleg nem nyilvánosan igazolt matematikai eredmények.
+- A Google és a SpaceX közötti esetleges új kapacitásbővítési szerződést a Google még nem erősítette meg.
+- A Sarvam modelljének költsége és megjelenési időpontja előzetes vállalati becslés.
+- Az Ant Group egészségügyi modelljei nem tekinthetők klinikailag validált, önálló orvosi döntéshozó rendszereknek.
+- A brit éttermi foglalásokkal kapcsolatos problémákról esettanulmány jellegű beszámolók állnak rendelkezésre.
+- A Debreceni Egyetem MI-alapszakja minisztériumi támogatást kapott, de a végleges engedélyezés és a képzés meghirdetése még további lépéseket igényel.
+- A hazai blokk több korábbi rendezvény frissen publikált beszámolóját is tartalmazza.
+- Egyes gazdasági sajtóforrások előfizetéshez kötöttek lehetnek.
+
+---
+
+**Napi összegzés – 2026. november 29.: A mesterséges intelligencia egyre nagyobb mértékben válik a tudományos kutatás, a gazdasági infrastruktúra és az oktatás meghatározó tényezőjévé. A mai magyar hírek közül kiemelkedik a Debreceni Egyetem önálló mesterségesintelligencia-alapszakjának előkészítése, amely fontos mérföldkő lehet a hazai szakember-utánpótlásban. Magyarország hosszú távú versenyképessége szempontjából a saját technológiai kompetenciák fejlesztése, a korszerű felsőoktatási infrastruktúra és a biztonságos, tudományosan megalapozott MI-használat egyaránt kulcsfontosságú.**
