@@ -1,0 +1,75 @@
+---
+title: "A mesterséges intelligencia a gyakorlatban"
+subtitle: "Online műhely a Copilottal"
+author: "Kutatócsoport"
+date: "2026-11-25"
+idopont: "2026. november 25., 12:00–13:00"
+description: "Hujber-Mitru Szilvia online műhelye arról, hogyan segítheti a Microsoft Copilot az egyetemi oktatók és kutatók mindennapi munkáját, a szakirodalom-kereséstől a saját vizsgakérdés-szerkesztő ágensig"
+image: "images/copilot_20261125.jpg"
+image-alt: "A műhely diasorának nyitó diája: Miért éppen Copilot? – Copilot az egyetemi mindennapokban, Hujber-Mitru Szilvia, Debreceni Egyetem."
+helyszin: "Online (Webex)"
+szervezo: "Debreceni Egyetem, Pszichológiai Intézet"
+datum: "2026-11-25"
+resources:
+  - ../lp_rovid_ismertetok/online_workshop_20261125_Copilot.html
+---
+
+# A rendezvény adatai
+
+::: emi-event-card
+
+Rendezvény
+
+: A mesterséges intelligencia a gyakorlatban – online műhely a Copilottal
+
+Előadó
+
+: Hujber-Mitru Szilvia (Ember–MI Kapcsolatok Kutatócsoport)
+
+Szervező
+
+: Debreceni Egyetem, Pszichológiai Intézet
+
+Időpont
+
+: 2026\. november 25., 12:00–13:00 (50 perc műhely, 10 perc kérdések és megbeszélés)
+
+Helyszín
+
+: Online (Webex)
+
+Diasor
+
+: [Copilot az egyetemi mindennapokban – a műhely diasora](../lp_rovid_ismertetok/online_workshop_20261125_Copilot.html)
+:::
+
+# A műhely diasora
+
+A diasor itt az oldalon is lapozható (az alsó menüvel vagy a Tovább gombbal), és külön lapon, teljes képernyőn is megnyitható. A promptok a diákról közvetlenül kimásolhatók.
+
+::: {.emi-deck}
+<iframe src="../lp_rovid_ismertetok/online_workshop_20261125_Copilot.html" title="Copilot az egyetemi mindennapokban – a műhely diasora" loading="lazy" allowfullscreen style="width:100%; aspect-ratio:16/9; border:1px solid rgba(127,127,127,.35); border-radius:8px;"></iframe>
+:::
+
+[Diasor megnyitása új lapon](../lp_rovid_ismertetok/online_workshop_20261125_Copilot.html){.btn .btn-outline-primary target="_blank" rel="noopener"}
+
+# Rövid beszámoló
+
+A kutatócsoportból Hujber-Mitru Szilvia tartott online műhelyt a Debreceni Egyetem oktatóinak és kutatóinak arról, hogyan használható az egyetemi fiókkal elérhető Microsoft Copilot Chat a mindennapi oktatói és kutatói munkában. A gyakorlatias foglalkozás kezdő felhasználóknak is szólt: a résztvevők a bemutatott promptokat a saját Copilot-beszélgetésükben azonnal ki is próbálhatták.
+
+A műhely öt nagyobb témát járt körül, mindegyiket pszichológiai példákon keresztül:
+
+1. **Hozzáférés és adatvédelem** – Mit jelent, hogy a Copilot Chat az intézményi fiókkal, vállalati adatvédelemmel működik, és mit érdemes ennek ismeretében feltölteni a beszélgetésbe.
+2. **Jó promptok írása** – A kérés tartalmi felépítése (helyzet, részletes kérés, várt eredmény), a hét elemből álló CRAFTED-keret (kontextus, szerep, célközönség, forma, hangnem, kifejtés, átadandó eredmény), a prompt tagolásának eszközei, valamint a példa nélküli és példákkal támogatott kérések és más prompttechnikák.
+3. **Szakirodalom** – Hogyan lesz egy rövid, általános kérdésből a CRAFTED-keret szerint pontosított kérés, és hogyan kérhetünk tematikus, forrásokhoz kötött szakirodalmi szintézist.
+4. **Saját Copilot-ágens** – Egy visszatérő feladat, a vizsgakérdéssorok összeállításának lépései: az ágens állandó utasításai, a kérdéstípusok és pontozási szabályok, kérdésjavaslatok egy módszertani tananyagból, majd a kiválasztott tételek exportja a Moodle-be importálható XML-formátumba.
+5. **Ábrák és eredmények** – Egy genderkutatási alapmodell angol ábrájából magyar nyelvű, kattintható segédanyag készítése, valamint egy mediációs elemzés eredménytáblájából publikációba illeszthető, magyar feliratú ábra előállítása, a számok forrással való összevetésével.
+
+A műhely összegzése szerint ugyanazt az eszközt a céltól függően másként kell irányítani: a cél, a közönség és a várt eredmény megadása jobb válaszhoz vezet; az állításokat és számokat mindig a forrással kell ellenőrizni; a visszatérő szabályokat érdemes egy ágensbe írni; a Copilot pedig a tananyagok tanulhatóbbá tételében is segíthet. A foglalkozást kérdések és közös megbeszélés zárta.
+
+# Kapcsolódó anyagok
+
+- [Copilot az egyetemi mindennapokban – a műhely diasora](../lp_rovid_ismertetok/online_workshop_20261125_Copilot.html)
+- [Hujber-Mitru Szilvia bemutatkozó oldala](../kutatocsoportrol/hujber-mitru-szilvia.qmd)
+- [A mesterséges intelligencia ma – Abari Kálmán októberi online workshopja](honlap_20261028.qmd)
+- [MI eszközök – áttekintés és választó](../mi_eszkozok.qmd)
