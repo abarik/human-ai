@@ -54,14 +54,15 @@ jobs:
           path: _site/
           retention-days: 7
 
-      - name: Check HTTPS connectivity to psycho.unideb.hu
-        run: |
-          curl -vI --connect-timeout 10 --max-time 15 \
-            'https://psycho.unideb.hu/'
+      # A szerverre telepítés más módon történik, ezért a kapcsolat-ellenőrzés és a webhook ki van kapcsolva.
+      # - name: Check HTTPS connectivity to psycho.unideb.hu
+      #   run: |
+      #     curl -vI --connect-timeout 10 --max-time 15 \
+      #       'https://psycho.unideb.hu/'
 
-      - name: Trigger deploy on psycho.unideb.hu
-        run: |
-          curl -sS -X POST "https://psycho.unideb.hu/deploy-human-ai/deploy.php" \
-            -H "Content-Type: application/json" \
-            -H "X-Deploy-Token: ${{ secrets.PSYCHO_DEPLOY_WEBHOOK_SECRET }}" \
-            -d '{"run_id": "${{ github.run_id }}"}'
+      # - name: Trigger deploy on psycho.unideb.hu
+      #   run: |
+      #     curl -sS -X POST "https://psycho.unideb.hu/deploy-human-ai/deploy.php" \
+      #       -H "Content-Type: application/json" \
+      #       -H "X-Deploy-Token: ${{ secrets.PSYCHO_DEPLOY_WEBHOOK_SECRET }}" \
+      #       -d '{"run_id": "${{ github.run_id }}"}'
