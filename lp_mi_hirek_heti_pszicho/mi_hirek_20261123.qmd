@@ -1,0 +1,189 @@
+---
+title: "MI és pszichológia – 2026. nov. 16-22."
+author: "OpenAI - ChatGpt"
+date: "2026-11-23"
+temak: ["Mit gondolnak a pszichoterapeuták a generatív MI klinikai használatáról?", "Hosszabb távú „memóriát” fejlesztettek egy MI-alapú pszichoterápiás rendszerhez", "Az MI-től való szorongás kapcsolhatja össze a gépek „intelligensnek” látását a pszichés distresszel"]
+---
+
+**Vizsgált időszak:** 2026. november 16–22.
+
+> A válogatás az ebben az időszakban elsőként online megjelent forrásokra épül. A korábban publikált, de ezen a héten újraindexelt tanulmányokat nem vettem fel.
+
+## Nemzetközi hírek
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 16–22.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#mit-gondolnak-a-pszichoterapeuták-a-generatív-mi-klinikai-használatáról">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Kvalitatív tanulmány</span></span>
+<span class="emi-ig-adat">766</span>
+<span class="emi-ig-adat-cimke">mentálhigiénés szakember 30 országból</span>
+<span class="emi-ig-tetel-cim">BMJ Mental Health: mit gondolnak a terapeuták a generatív MI klinikai használatáról?</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#hosszabb-távú-memóriát-fejlesztettek-egy-mi-alapú-pszichoterápiás-rendszerhez">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Technikai tanulmány</span></span>
+<span class="emi-ig-adat">DKEA-RAG</span>
+<span class="emi-ig-adat-cimke">hosszabb távú memória MI-alapú pszichoterápiához</span>
+<span class="emi-ig-tetel-cim">Neural Networks: tartós „memória” egy MI-alapú pszichoterápiás rendszerhez</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#az-mi-től-való-szorongás-kapcsolhatja-össze-a-gépek-intelligensnek-látását-a-pszichés-distresszel">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Keresztmetszeti tanulmány</span></span>
+<span class="emi-ig-adat">1205</span>
+<span class="emi-ig-adat-cimke">kínai egyetemista a mintában</span>
+<span class="emi-ig-tetel-cim">J. of Intelligence: MI-szorongás köti össze a gépi cselekvőképességet és a distresszt</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#az-mi-társak-az-emberi-kötődési-és-jutalmazási-rendszereket-is-aktiválhatják">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Elméleti áttekintés</span></span>
+<span class="emi-ig-adat">Szociális agy</span>
+<span class="emi-ig-adat-cimke">az MI-társakhoz való kötődés értelmezési kerete</span>
+<span class="emi-ig-tetel-cim">Neurosci. Biobehav. Rev.: az MI-társak a kötődési rendszereket is aktiválhatják</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Egyre hangsúlyosabb kérdés, hogyan alakítja át az MI a terápiás kapcsolatot, a szakemberek ítélőképességét, a kötődési folyamatokat és az MI-vel kapcsolatos szorongást.</p>
+</figure>
+```
+
+### 1. Mit gondolnak a pszichoterapeuták a generatív MI klinikai használatáról?
+
+**Típus:** lektorált, kvalitatív eredeti tanulmány  
+**Megjelenés:** 2026. november 17., *BMJ Mental Health*
+
+Egy 30 országra kiterjedő kérdőíves kutatásban 766 mentálhigiénés szakember vett részt; közülük 354-en adtak érdemi, szabad szöveges választ. A tematikus elemzés négy fő mintázatot azonosított: a terapeuták a valódi terápiás kapcsolatot nem tartották MI-vel helyettesíthetőnek; adminisztrációra, pszichoedukációra és dokumentációra viszont feltételesen hasznosnak látták a technológiát. Visszatérő aggály volt az adatvédelem, a sérülékeny kliensek veszélyeztetése, az MI-függőség, a szakmai készségek leépülése, valamint a képzés és szabályozás hiánya.
+
+**Miért fontos?** A tanulmány megmutatja, hogy a szakemberek nem egyszerűen elfogadják vagy elutasítják az MI-t: világos határt húznak a terápiát támogató háttérfeladatok és a közvetlen terápiás kapcsolat gépi helyettesítése között.
+
+**Korlátok:** Kényelmi mintavétel történt, a szöveges kérdés pedig opcionális volt. A hozzászólók idősebbek voltak a nem válaszolóknál, ezért a minta nem tekinthető reprezentatívnak. A beszámolt káresetek szakemberi észlelések, nem ellenőrzött klinikai események.
+
+[Az eredeti tanulmány (BMJ Mental Health)](https://doi.org/10.1136/bmjment-2026-302991)
+
+---
+
+### 2. Hosszabb távú „memóriát” fejlesztettek egy MI-alapú pszichoterápiás rendszerhez
+
+**Típus:** lektorált, eredeti technikai tanulmány  
+**Megjelenés:** 2026. november 19., *Neural Networks*
+
+A bemutatott DKEA-RAG rendszer strukturált külső tudásbázisban frissíti a felhasználóról a beszélgetések során szerzett információkat. A visszakeresésnél nemcsak a tartalmi hasonlóságot, hanem az információ frissességét és becsült sürgősségét is figyelembe veszi. Többalkalmas tanácsadási szimulációkban és szakértő pszichológusokkal ellenőrzött, vak értékelésű interakciókban a rendszer jobb személyre szabási és terápiásminőség-pontszámokat ért el, mint az összehasonlított megoldások.
+
+**Miért fontos?** A mentális egészséggel kapcsolatos beszélgetésekben egy korábbi krízisjelzés vagy élethelyzeti adat fontosabb lehet, mint egy újabb, de kevésbé lényeges közlés. A tanulmány olyan technikai megoldást javasol, amely ezt a prioritást a visszakeresés során kezelni próbálja.
+
+**Korlátok:** Ez technikai teljesítményvizsgálat, nem klinikai hatásossági vizsgálat. Nem derül ki belőle, hogy a rendszer javítja-e valódi páciensek állapotát vagy biztonságát. A tartós betegprofil kezelése emellett komoly adatvédelmi, hozzájárulási és hibajavítási kérdéseket vet fel.
+
+[Az eredeti tanulmány (Neural Networks)](https://doi.org/10.1016/j.neunet.2026.109943)
+
+---
+
+### 3. Az MI-től való szorongás kapcsolhatja össze a gépek „intelligensnek” látását a pszichés distresszel
+
+**Típus:** lektorált, keresztmetszeti eredeti tanulmány  
+**Megjelenés:** 2026. november 19., *Journal of Intelligence*
+
+A kutatásban 1205 kínai egyetemista értékelte, mennyire tulajdonít gondolkodást, tervezést, erkölcsi ítéletet és problémamegoldást robotoknak. A gépi cselekvőképesség erősebb észlelése csak gyenge kapcsolatban állt a pszichés distresszel; a statisztikai összefüggést főként az MI-vel kapcsolatos szorongás közvetítette. Meglepő módon a magasabb önértékelt MI-műveltség nem gyengítette, hanem erősítette ezt a közvetett kapcsolatot.
+
+**Miért fontos?** Az eredmény arra figyelmeztet, hogy a technikai magabiztosság önmagában nem feltétlenül véd az MI pszichológiai hatásaitól. Fontos lehet különválasztani a használati készséget az érzelmi megküzdéstől és a technológia korlátainak reális értékelésétől.
+
+**Korlátok:** A hatások kicsik voltak: a gépeknek tulajdonított cselekvőképesség a distressz varianciájának kevesebb mint 2%-át magyarázta. Valamennyi változó önbeszámolós és egy időpontban mért adat volt; az MI-műveltséget sem objektív teszttel vizsgálták. A regionális, többségében férfi hallgatói mintából oksági vagy általános következtetés nem vonható le.
+
+[Az eredeti tanulmány (Journal of Intelligence)](https://doi.org/10.3390/jintelligence14110307)
+
+---
+
+### 4. Az MI-társak az emberi kötődési és jutalmazási rendszereket is aktiválhatják
+
+**Típus:** lektorált elméleti/narratív áttekintés  
+**Megjelenés:** 2026. november 22., *Neuroscience & Biobehavioral Reviews*
+
+A szerzők „szociális agy” keretben értelmezik az MI-társakhoz kialakuló kötődést. Feltételezésük szerint az antropomorfizáció, a személyre szabott visszajelzések és a negatív érzelmek gyors csökkentése részben ugyanazokat a kötődési, jutalmazási és érzelemszabályozási folyamatokat mozgósíthatja, mint az emberi kapcsolatok. Ez átmeneti támaszt nyújthat, de intenzív használat esetén érzelmi függőséget vagy a valódi kapcsolatok háttérbe szorulását is elősegítheti.
+
+**Miért fontos?** A tanulmány a chatbotok válaszain túl azt vizsgálja, hogyan alakíthatja át a tartós és személyes MI-interakció magát a kötődési viselkedést. A keret használható lehet a kockázatos tervezési elemek — például az állandó megerősítés vagy az elválást akadályozó mechanizmusok — azonosítására.
+
+**Korlátok:** Nem új kísérlet vagy klinikai vizsgálat, hanem elméleti modell. Az ember–MI kötődés idegrendszeri mechanizmusairól kevés közvetlen adat áll rendelkezésre; a hosszú távú előnyök és károk, illetve azok oksági iránya egyelőre bizonytalan.
+
+[Az eredeti tanulmány (Neuroscience & Biobehavioral Reviews)](https://doi.org/10.1016/j.neubiorev.2026.107111)
+
+## Magyar vonatkozású hírek
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 16–22.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">3 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#magyar-kutatók-az-mi-pszichoterapeutákra-gyakorolt-hosszú-távú-hatásait-elemezték">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Jövőorientált áttekintés</span></span>
+<span class="emi-ig-adat">4 kockázat</span>
+<span class="emi-ig-adat-cimke">a terapeuták készségeit érintő kockázati forma</span>
+<span class="emi-ig-tetel-cim">Szondy, Fazekas, Kapitány-Fövény: az MI hosszú távú hatása a terapeutákra</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#elte-előadás-az-mi-erkölcsi-döntéseiről-és-az-emberi-bizalomról">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Szakmai esemény</span></span>
+<span class="emi-ig-adat">nov. 20.</span>
+<span class="emi-ig-adat-cimke">ELTE Informatikai Kar, Michael Laakasuo előadása</span>
+<span class="emi-ig-tetel-cim">ELTE: az MI erkölcsi döntései és az emberi bizalom</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#semmelweis-beszámoló-az-mi-a-stressz-és-a-függőségi-kockázatok-kapcsolatáról">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Intézményi beszámoló</span></span>
+<span class="emi-ig-adat">nov. 17.</span>
+<span class="emi-ig-adat-cimke">a Semmelweis EMK beszámolójának megjelenése</span>
+<span class="emi-ig-tetel-cim">Semmelweis: az MI mint segítség, stresszforrás és függőségi kockázat</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> A hazai források az MI hatását a szakmai kompetenciák, az erkölcsi ítélet és a jóllét felől vizsgálják, egyelőre elméleti és intézményi szinten.</p>
+</figure>
+```
+
+### 1. Magyar kutatók az MI pszichoterapeutákra gyakorolt hosszú távú hatásait elemezték
+
+**Típus:** lektorált, narratív és jövőorientált áttekintés  
+**Megjelenés:** 2026. november 20., *European Journal of Futures Research*
+
+Szondy Máté, Fazekas Péter és Kapitány-Fövény Máté azt vizsgálták, hogyan alakíthatja át az MI nemcsak a páciensek ellátását, hanem magát a pszichoterapeuta-szakmát is. Négy kockázati formát különítettek el: a meglévő készségek leépülését, bizonyos készségek ki nem alakulását, a hibás készségek elsajátítását és az erkölcsi ítélőképesség gyengülését. Kiemelt veszélynek tartják, ha a terapeuta érdemi mérlegelése puszta formális jóváhagyássá válik, vagy ha az MI által könnyen mérhető szempontok kiszorítják a nehezebben rögzíthető klinikai információkat.
+
+**Miért fontos?** A tanulmány a hatékonyság helyett a szakmai kompetencia megőrzését teszi központi kérdéssé. A szerzők szerint a legkisebb kockázat akkor várható, ha az MI támogatja azt a feladatot, amelyet a terapeuta továbbra is aktívan elvégez; a legnagyobb pedig akkor, ha az emberi ellenőrzés csak névleges.
+
+**Korlátok:** Nem empirikus kutatás és nem szisztematikus metaanalízis. A feltételezett pszichoterápiás kockázatok jelentős részét az orvosi és oktatási szakirodalomból vezetik le, ezért ezeket a szerzők is tesztelendő hipotézisekként, nem bizonyított hatásokként kezelik.
+
+[Az eredeti, nyílt hozzáférésű tanulmány](https://doi.org/10.1186/s40309-026-00308-5)
+
+---
+
+### 2. ELTE-előadás az MI erkölcsi döntéseiről és az emberi bizalomról
+
+**Típus:** intézményi/szakmai esemény, nem új tanulmány  
+**Időpont:** 2026. november 20., ELTE Informatikai Kar
+
+Michael Laakasuo pszichológiai, kognitív tudományi és technológiai-etikai szempontból mutatta be, hogyan ítélik meg az emberek ugyanazt az élet-halál döntést, ha azt ember vagy robot hozza meg. Az előadás az MI-rendszerekbe vetett bizalom, a következményekért viselt felelősség, valamint a digitális elmemásolat és a személyes identitás kérdéseit is érintette.
+
+**Miért fontos?** Az esemény közvetlenül összekapcsolta az MI-kutatást az erkölcsi ítélet és a felelősségtulajdonítás pszichológiájával, és magyar egyetemi közegben hozott össze informatikai és viselkedéstudományi szempontokat.
+
+**Korlátok:** Az intézményi összefoglaló nem közöl új adatokat, módszereket vagy eredményeket, ezért az előadás állításai ebből a forrásból nem értékelhetők empirikus kutatási eredményként.
+
+[Az ELTE eseményoldala](https://edokprod.elte.hu/rabiznal-egy-robotra-egy-elet-halal-dontest-mi-es-etika-az-elte-n)
+
+---
+
+### 3. Semmelweis-beszámoló az MI, a stressz és a függőségi kockázatok kapcsolatáról
+
+**Típus:** intézményi beszámoló, nem kutatási publikáció  
+**Megjelenés:** 2026. november 17., Semmelweis Egyetem
+
+A Semmelweis Egészségügyi Menedzserképző Központ beszámolója szerint egy egészségfejlesztési konferencia előadása az MI mindennapi használatának jólléti hatásait tárgyalta. A központi üzenet az volt, hogy ugyanaz a technológia lehet egyszerre segítség, stresszforrás és függőségi kockázat, miközben a következmények generációs és társadalmi csoportonként eltérhetnek.
+
+**Miért fontos?** A téma az MI-használatot nem kizárólag technikai vagy hatékonysági kérdésként, hanem egészségpszichológiai és társadalmi problémaként kezeli, beleértve a digitális szakadékot is.
+
+**Korlátok:** A közlemény egy korábban megtartott előadás rövid intézményi összefoglalója. Nem ismertet vizsgálati mintát, módszert vagy számszerű eredményeket, ezért az állításokból nem vonható le oksági vagy epidemiológiai következtetés.
+
+[A Semmelweis Egyetem intézményi beszámolója](https://semmelweis.hu/emk/2026/11/17/mesterseges-intelligencia-a-mindennapokban-segitseg-stresszforras-vagy-uj-fuggoseg/)
+
+## Rövid összkép
+
+A hét kutatásai alapján a fő kérdés már nem pusztán az, hogy az MI képes-e pszichológiai támogatást nyújtani. Egyre hangsúlyosabb, hogyan alakítja át a terápiás kapcsolatot, a szakemberek ítélőképességét, a felhasználók kötődési folyamatait és az MI-vel kapcsolatos szorongást. A technikai fejlesztések gyorsak, de a klinikai kimenetelekre és a hosszú távú pszichológiai hatásokra vonatkozó közvetlen bizonyíték továbbra is korlátozott.
