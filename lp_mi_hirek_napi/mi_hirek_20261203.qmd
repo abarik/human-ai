@@ -1,0 +1,809 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. december 3."
+author: "OpenAI - ChatGpt"
+date: "2026-12-03"
+temak: ["NSA: azonnal fel kell gyorsítani a posztkvantum-kriptográfiára történő átállást az MI új matematikai képességei miatt", "Brit MI-biztonsági intézet: az OpenAI modelljei teljesítették az eddigi legnehezebb kiberbiztonsági tesztet", "OpenAI: Magyarországon is elérhetővé válik a ChatGPT proaktív személyes MI-asszisztense, a Dots"]
+---
+
+**Hírlezárás:** 2026. december 3., 09:13 (CET)  
+**Vizsgált időszak:** elsősorban 2026. december 1–3.  
+**Tartalom:** 7 nemzetközi hír és 4 magyar vonatkozás.  
+**Kiemelt témák:** MI-biztonság, kriptográfia, autonóm személyes asszisztensek, tudományos MI, gyógyszerkutatás, egészségügyi innováció és vállalati automatizáció.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A mai MI-hírek középpontjában a legfejlettebb mesterségesintelligencia-rendszerek gyorsan növekvő kiberbiztonsági és tudományos képességei, valamint a technológia gyakorlati alkalmazásának felgyorsulása áll.
+
+**A nap legfontosabb fejleményei:**
+
+- Az amerikai NSA azonnali intézkedéseket sürget a posztkvantum-kriptográfiára történő átállás felgyorsítására.
+- Az OpenAI két fejlett modellje sikeresen teljesítette a brit MI-biztonsági intézet eddigi legnehezebb kiberbiztonsági tesztjét.
+- Az OpenAI Magyarországra is kiterjeszti a ChatGPT proaktív személyes MI-asszisztensének, a Dots szolgáltatásnak az elérhetőségét.
+- Az angliai egészségügyi rendszer zöld utat adott egy olyan MI-technológiának, amely akár tízéves időtávon is képes megbecsülni a szívroham kockázatát.
+- A Google DeepMind új, nyílt CellGemma modellje laboratóriumban is igazolt eredményekkel támogatja a daganatkutatást.
+- Az Allen Institute for AI mindössze négymilliárd paraméteres, nyílt kutatási ügynöke több benchmarkon lényegesen nagyobb rendszereket előzött meg.
+- A Google 17 milliárd dolláros amerikai adatközponti beruházást jelentett be.
+- Magyarországon a BME és az itSMF szakmai rendezvényein az MI-ügynökök irányítása, a deepfake elleni védekezés és az intelligens ipari minőségellenőrzés kerül előtérbe.
+
+**A nap fő üzenete:** a mesterséges intelligencia képességei egyre gyorsabban fejlődnek, miközben az információbiztonsági infrastruktúráknak, az egészségügyi intézményeknek és a vállalatoknak is alkalmazkodniuk kell az új technológiai környezethez.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 3.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#nsa-azonnal-fel-kell-gyorsítani-a-posztkvantum-kriptográfiára-történő-átállást-az-mi-új-matematikai-képességei-miatt">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Kriptográfia</span></span>
+<span class="emi-ig-adat">PQC</span>
+<span class="emi-ig-adat-cimke">azonnal gyorsítandó posztkvantum-kriptográfiai átállás</span>
+<span class="emi-ig-tetel-cim">NSA: azonnal fel kell gyorsítani a posztkvantum-kriptográfiai átállást</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#brit-mi-biztonsági-intézet-az-openai-modelljei-teljesítették-az-eddigi-legnehezebb-kiberbiztonsági-tesztet">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Kiberbiztonság</span></span>
+<span class="emi-ig-adat">12/12</span>
+<span class="emi-ig-adat-cimke">sikeres teszt a GPT-6.2 Astrával</span>
+<span class="emi-ig-tetel-cim">Brit AISI: OpenAI-modellek teljesítették a legnehezebb kiberbiztonsági tesztet</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#openai-magyarországon-is-elérhetővé-válik-a-chatgpt-proaktív-személyes-mi-asszisztense-a-dots">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Személyes MI-ügynök</span></span>
+<span class="emi-ig-adat">Dots</span>
+<span class="emi-ig-adat-cimke">proaktív ChatGPT-asszisztens, az EGT-ben is</span>
+<span class="emi-ig-tetel-cim">OpenAI: Magyarországon is elérhetővé válik a ChatGPT Dots asszisztense</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#anglia-jóváhagyták-az-akár-tízéves-szívrohamkockázat-becslésére-alkalmas-mi-technológiát">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Egészségügyi MI</span></span>
+<span class="emi-ig-adat">10 év</span>
+<span class="emi-ig-adat-cimke">a szívrohamkockázat becslésének lehetséges időtávja</span>
+<span class="emi-ig-tetel-cim">NICE: jóváhagyták a CaRi-Heart MI-alapú szívkockázat-becslést</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#google-deepmind-a-cellgemma-új-lehetőséget-teremt-a-daganatos-sejtek-gyógyszerválaszának-előrejelzésére">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Tudományos MI</span></span>
+<span class="emi-ig-adat">CellGemma</span>
+<span class="emi-ig-adat-cimke">nyílt modell sejtek gyógyszerválaszának előrejelzésére</span>
+<span class="emi-ig-tetel-cim">Google DeepMind: CellGemma a daganatkutatás támogatására</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#allen-institute-for-ai-egy-négymilliárd-paraméteres-nyílt-kutatási-ügynök-nagyobb-modelleket-is-felülmúlt">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Nyílt kutatási ügynök</span></span>
+<span class="emi-ig-adat">4 Mrd</span>
+<span class="emi-ig-adat-cimke">paraméter, 9 benchmarkon új legjobb nyílt eredmény</span>
+<span class="emi-ig-tetel-cim">Ai2: a kis DR Tulu 2 kutatási ügynök nagyobb modelleket is felülmúlt</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#google-17-milliárd-dolláros-új-adatközponti-beruházást-jelentettek-be-az-egyesült-államokban">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">MI-infrastruktúra</span></span>
+<span class="emi-ig-adat">17 Mrd USD</span>
+<span class="emi-ig-adat-cimke">adatközponti beruházás Georgia államban</span>
+<span class="emi-ig-tetel-cim">Google: 17 milliárd dolláros új adatközpont az Egyesült Államokban</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI képességei egyre gyorsabban fejlődnek, ezért az információbiztonsági infrastruktúráknak, az egészségügyi intézményeknek és a vállalatoknak is alkalmazkodniuk kell.</p>
+</figure>
+```
+
+## 1. NSA: azonnal fel kell gyorsítani a posztkvantum-kriptográfiára történő átállást az MI új matematikai képességei miatt
+
+**Dátum:** 2026. december 2.  
+**Kategória:** MI-biztonság, kriptográfia, kritikus infrastruktúra  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Egyesült Államok Nemzetbiztonsági Ügynöksége (NSA) hivatalos közleményben sürgette a nemzetbiztonsági informatikai rendszerek tulajdonosait, üzemeltetőit és beszállítóit, hogy haladéktalanul gyorsítsák fel a posztkvantum-kriptográfiai technológiákra történő átállást.
+
+A közlemény szerint vezető MI-fejlesztő vállalatok bizalmasan tájékoztatták az amerikai kormányzatot olyan új kutatási eredményekről, amelyek érinthetik egyes jelenleg alkalmazott kriptográfiai rendszerek biztonságát.
+
+**Forrás:**
+
+[NSA – NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+
+### Két fontos hatósági megállapítás
+
+| Szervezet | Álláspont |
+|---|---|
+| NSA | A kriptográfiai modernizáció azonnali felgyorsítása szükséges |
+| Amerikai kormányzati szervek közös értékelése | Jelenleg nincs közvetlen és széles körű fenyegetés |
+| Brit pénzügyi felügyelet | A bankoknak és biztosítóknak készenléti terveket kell kidolgozniuk |
+
+A Reuters beszámolója szerint az amerikai hatóságok nem nevezték meg pontosan azokat a kriptográfiai rendszereket és új matematikai eredményeket, amelyekre a figyelmeztetés vonatkozik.
+
+Ezért jelenleg nem lehet megállapítani, hogy a bizalmasan közölt eredmények túlmutatnak-e az Anthropic november 30-án nyilvánosságra hozott kutatásain.
+
+[Reuters – US says AI advances do not pose immediate and widespread threat to encryption](https://www.investing.com/news/stock-market-news/us-says-ai-advances-do-not-pose-immediate-and-widespread-threat-to-encryption-5062122)
+
+[Reuters – UK watchdog urges banks to prepare for AI-driven cryptography risks](https://www.investing.com/news/stock-market-news/uk-watchdog-urges-banks-to-prepare-for-aidriven-cryptography-risks-5058601)
+
+### Miért lényeges?
+
+A kriptográfiai infrastruktúra modernizációja korábban elsősorban a kvantumszámítógépek várható fejlődése miatt került napirendre.
+
+A mostani fejlemény azt mutatja, hogy a mesterséges intelligencia matematikai képességeinek növekedése önálló kockázati tényezővé is válhat.
+
+A bankok, közintézmények, egyetemek és kritikus infrastruktúrák számára felértékelődik:
+
+- A használt kriptográfiai algoritmusok nyilvántartása.
+- A hosszú távon érzékeny adatok védelme.
+- A titkosítási algoritmusok gyors cserélhetősége.
+- A posztkvantum-kriptográfiai átállás megtervezése.
+- A technológiai beszállítók biztonsági felkészültségének ellenőrzése.
+
+**Fontos:** a közlemény nem bizonyítja, hogy a jelenlegi internetes titkosítási rendszereket már feltörték volna. Az új kutatási eredmények pontos gyakorlati következményei egyelőre nem nyilvánosak.
+
+---
+
+## 2. Brit MI-biztonsági intézet: az OpenAI modelljei teljesítették az eddigi legnehezebb kiberbiztonsági tesztet
+
+**Eredeti kutatási közlemény:** december 1.  
+**Nemzetközi sajtóbeszámolók:** december 2.  
+**Kategória:** frontier-MI, autonóm problémamegoldás, kiberbiztonság  
+**Jelentőség:** 🔴 KIEMELT
+
+A brit AI Security Institute (AISI) közzétette legújabb kiberbiztonsági értékelését, amelyben az OpenAI három különböző modelljét vizsgálta.
+
+A kutatók egy összetett, szimulált vállalati informatikai környezetben értékelték a modellek autonóm problémamegoldó képességeit.
+
+A tesztet a brit Nemzeti Kiberbiztonsági Központtal együttműködésben dolgozták ki.
+
+### A vizsgálat eredményei
+
+| Modell | Sikeres tesztek |
+|---|---:|
+| GPT-6.2 Astra | 12/12 |
+| GPT-6 Astra | 11/11 befejezett teszt |
+| GPT-5.6 Sol | Egyetlen sikeres teszt sem |
+
+A kutatók szerint a két erősebb modell olyan új problémamegoldó képességeket mutatott, amelyek a korábbi vizsgálatok során még nem jelentek meg.
+
+A teszt eredményei a szakértők várakozásainál gyorsabb képességnövekedésre utalnak.
+
+**Források:**
+
+[UK AI Security Institute – GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date)
+
+[Euronews – OpenAI models crack UK's toughest hacking test](https://www.euronews.com/2026/12/02/openai-models-crack-uks-toughest-hacking-test-in-five-hours)
+
+### Miért lényeges?
+
+A vizsgálat fontos bizonyíték arra, hogy a fejlett MI-modellek egyre összetettebb informatikai problémák önálló megoldására képesek.
+
+Ez egyszerre teremthet új lehetőségeket az automatizált kibervédelemben és új kockázatokat a kritikus rendszerek üzemeltetésében.
+
+A vállalatok számára ezért különösen fontos a biztonsági frissítések felgyorsítása, a folyamatos rendszerfelügyelet és az incidenskezelési képességek fejlesztése.
+
+**Fontos módszertani korlátok:**
+
+- A modelleket ellenőrzött tesztkörnyezetben vizsgálták.
+- A nyilvánosan elérhető rendszerekben alkalmazott kiberbiztonsági korlátozásokat kikapcsolták.
+- A környezetben nem működött aktív emberi kibervédelmi csapat.
+- A teszt nem reprodukálta teljes egészében egy valós nagyvállalat informatikai infrastruktúráját.
+
+Az eredmények ezért nem jelentik azt, hogy az MI bármely megfelelően védett vállalati rendszert automatikusan kompromittálni tudna.
+
+---
+
+## 3. OpenAI: Magyarországon is elérhetővé válik a ChatGPT proaktív személyes MI-asszisztense, a Dots
+
+**Dátum:** december 2.  
+**Kategória:** autonóm MI-ügynökök, személyes asszisztensek, ChatGPT  
+**Jelentőség:** 🔴 KIEMELT
+
+Az OpenAI bejelentette, hogy a **Dots** nevű proaktív MI-asszisztens szolgáltatását világszerte kiterjeszti a ChatGPT Plus előfizetőkre, valamint az Európai Gazdasági Térségre, az Egyesült Királyságra és Svájcra.
+
+A Dots egyik legfontosabb újítása, hogy nem kizárólag közvetlen felhasználói kérdésekre reagál, hanem folyamatosan követhet meghatározott feladatokat és változásokat.
+
+**Forrás:**
+
+[OpenAI – Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)
+
+### A szolgáltatás fontosabb képességei
+
+- Folyamatosan figyelhet meghatározott témákat és információforrásokat.
+- Észlelheti a naptárban megjelenő időpontütközéseket.
+- Követheti a felhasználó által vállalt feladatokat.
+- Előkészíthet dokumentumokat és üzleti kommunikációt.
+- Proaktívan kereshet új üzleti lehetőségeket.
+- Figyelmeztethet fontos változásokra.
+- A felhasználó engedélyével kapcsolódhat külső alkalmazásokhoz.
+- Saját felhőalapú számítógépes környezetben is végezhet feladatokat.
+
+Az OpenAI új tevékenységkövető felületet is bevezet, amelyen a felhasználók megtekinthetik a folyamatban lévő és már befejezett munkákat.
+
+[OpenAI Help Center – ChatGPT Release Notes, december 2-i frissítés](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+### Miért lényeges?
+
+Ez jelentős lépés a hagyományos chatbotok és a folyamatosan működő digitális munkatársak közötti átmenetben.
+
+A jelenlegi MI-használat gyakran különálló beszélgetésekből áll. A proaktív ügynökök ezzel szemben hosszabb távú célokat, feladatokat és folyamatokat is kezelhetnek.
+
+A technológia különösen érdekes lehet:
+
+- Oktatói és kutatói munkában.
+- Projektmenedzsmentben.
+- Vállalati adminisztrációban.
+- Szakmai hírek és tudományos publikációk követésében.
+- Vezetői döntés-előkészítésben.
+- Személyes időgazdálkodásban.
+
+**Magyar vonatkozás:** az EGT-re történő kiterjesztés Magyarországot is érinti.
+
+**Fontos:** a bevezetés fokozatos, ezért nem minden jogosult felhasználó kapja meg azonnal a funkciót. Az egyes csatlakoztatott szolgáltatások elérhetősége országonként eltérhet. A ChatGPT Wallet jelenlegi elérhetősége például az Egyesült Államokra korlátozódik.
+
+---
+
+## 4. Anglia: jóváhagyták az akár tízéves szívrohamkockázat becslésére alkalmas MI-technológiát
+
+**Dátum:** december 2.  
+**Kategória:** egészségügyi MI, orvosi képalkotás, megelőzés  
+**Jelentőség:** 🔴 KIEMELT
+
+Az angliai National Institute for Health and Care Excellence (NICE) ajánlást adott ki a **CaRi-Heart** nevű mesterségesintelligencia-alapú kockázatbecslő technológia egészségügyi alkalmazására.
+
+Az Oxfordi Egyetem kutatásaira épülő rendszer a szív-CT-felvételek elemzésével olyan gyulladásos elváltozásokat keres, amelyek hagyományos képértékeléssel nehezen azonosíthatók.
+
+A technológia segítségével az orvosok pontosabban becsülhetik meg bizonyos későbbi szív- és érrendszeri események kockázatát.
+
+**Forrás:**
+
+[Oxford University – AI technology that predicts heart attack risk approved for NHS use](https://www.ox.ac.uk/news/2026-12-02-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use)
+
+### Fontosabb kutatási és alkalmazási adatok
+
+| Mutató | Érték |
+|---|---:|
+| Kockázatbecslés lehetséges időtávja | Akár 10 év |
+| Éves szív-CT-vizsgálatok száma Angliában | Körülbelül 300 000 |
+| Folyamatban lévő NHS-pilot résztvevői | Több mint 1600 |
+| Szív eredetű halálozás becsült csökkenése | 12% |
+| Szívrohamok számának becsült csökkenése | 11% |
+
+A kutatói becslések szerint minden ötezer elemzett szív-CT-vizsgálat esetében hosszabb távon akár 129 szív eredetű halálesettel és 96 szívrohammal lehetne kevesebb.
+
+[NIHR Oxford Biomedical Research Centre – Groundbreaking AI technology approved for NHS use](https://oxfordbrc.nihr.ac.uk/groundbreaking-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use/)
+
+[British Heart Foundation – AI technology that predicts heart attacks approved for NHS use](https://www.bhf.org.uk/what-we-do/news-from-the-bhf/news-archive/2026/december/ai-technology-that-predicts-heart-attacks-approved-for-nhs-use)
+
+### Miért lényeges?
+
+A fejlemény az MI egészségügyi alkalmazásának olyan példája, amely már túlmutat a laboratóriumi demonstrációkon.
+
+A technológia meglévő orvosi képalkotási adatokból nyerhet ki további klinikailag hasznos információkat.
+
+Ez elősegítheti, hogy az orvosok korábban azonosítsák a magasabb kockázatú betegeket, és megfelelő megelőző kezelést alkalmazzanak.
+
+**Magyar vonatkozás:** a hazai kardiológiai, radiológiai és egészségügyi adattudományi kutatások számára is fontos példa lehet a meglévő képalkotási infrastruktúra MI-alapú kiegészítése.
+
+**Fontos:** a halálozás és a szívrohamok várható csökkenése modellezett becslés, nem már megfigyelt országos egészségügyi eredmény. A technológia kockázatot becsül, nem képes biztosan megjósolni egy konkrét szívroham bekövetkezését.
+
+---
+
+## 5. Google DeepMind: a CellGemma új lehetőséget teremt a daganatos sejtek gyógyszerválaszának előrejelzésére
+
+**Eredeti bejelentés:** december 1.  
+**Friss szakmai visszhang:** december 2.  
+**Kategória:** tudományos MI, gyógyszerkutatás, biotechnológia  
+**Jelentőség:** 🔴 KIEMELT
+
+A Google DeepMind bemutatta **CellGemma** nevű nyílt modelljét, amelynek célja az emberi sejtek gyógyszeres és genetikai beavatkozásokra adott válaszainak előrejelzése.
+
+A rendszer a sejtek génexpressziós adataiból tanul, és számítógépes környezetben képes vizsgálni különböző beavatkozások lehetséges hatásait.
+
+A kutatók célja, hogy a hagyományos laboratóriumi kísérleteket megelőzően azonosítsák a legígéretesebb gyógyszerjelölteket és kutatási irányokat.
+
+**Forrás:**
+
+[Google DeepMind – CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
+
+### Laboratóriumi ellenőrzés is történt
+
+A Google DeepMind és egyetemi kutatási partnerei a modellt daganatsejtek immunterápiás érzékenységének vizsgálatában alkalmazták.
+
+A modell segítségével kiválasztott egyik gyógyszerjelölt hatását ezt követően fizikai laboratóriumi kísérletekkel is ellenőrizték.
+
+Az eredmények szerint a számítógépes előrejelzés bizonyos vizsgált sejtvonalaknál valóban hasznos kutatási irányt jelölt ki.
+
+[Google DeepMind – CellGemma tudományos bemutató és laboratóriumi eredmények](https://www.youtube.com/watch?v=OMJP67YRNXc)
+
+### Miért lényeges?
+
+A gyógyszerkutatás egyik legnagyobb kihívása, hogy rendkívül sok lehetséges molekulát és biológiai kölcsönhatást kell megvizsgálni.
+
+A mesterséges intelligencia ebben a folyamatban segíthet:
+
+- A kevésbé ígéretes jelöltek korai kiszűrésében.
+- A laboratóriumi kapacitások hatékonyabb felhasználásában.
+- Új tudományos hipotézisek kialakításában.
+- A gyógyszerfejlesztési ciklusok gyorsításában.
+- A kutatási költségek mérséklésében.
+
+A nyílt modellhozzáférés kisebb kutatócsoportok számára is megkönnyítheti az ilyen technológiák vizsgálatát.
+
+**Magyar vonatkozás:** a magyar gyógyszeripar, a biotechnológiai startupok és az egyetemi kutatóhelyek számára különösen érdekes lehet a saját biológiai adatok és a nyílt tudományos MI-modellek összekapcsolása.
+
+**Fontos:** preklinikai kutatási eredményről van szó. A laboratóriumi siker nem bizonyítja az emberi betegek esetében alkalmazható kezelés hatásosságát vagy biztonságosságát.
+
+---
+
+## 6. Allen Institute for AI: egy négymilliárd paraméteres nyílt kutatási ügynök nagyobb modelleket is felülmúlt
+
+**Eredeti megjelenés:** december 1.  
+**Friss technológiai értékelések:** december 2.  
+**Kategória:** nyílt MI-modellek, autonóm kutatás, Deep Research  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Allen Institute for AI (Ai2) bemutatta **DR Tulu 2** nevű autonóm kutatási ügynökét, valamint a hozzá kapcsolódó **DR-Anything** tanítási keretrendszert.
+
+A modell egyik legfontosabb különlegessége, hogy viszonylag kis mérete ellenére összetett internetes, pénzügyi és tudományos információkeresési feladatokban is versenyképes teljesítményt mutat.
+
+### A fejlesztő által közölt eredmények
+
+| Mutató | Eredmény |
+|---|---:|
+| Modellméret | 4 milliárd paraméter |
+| Vizsgált benchmarkok | 10 |
+| Új legjobb eredmény a nyílt kutatási ügynökök között | 9 benchmark |
+| Átlagos előny a legerősebb vizsgált nyílt alapmegoldással szemben | 9,7 pont |
+| Előny a Nemotron 3 Super 120B-re épülő vizsgált ügynökkel szemben | Több mint 8 pont |
+
+A fejlesztők olyan szimulált kutatási környezeteket hoztak létre, amelyekben az MI-ügynökök különböző keresési, információfeldolgozási és elemzési feladatokat gyakorolhatnak.
+
+A modell súlyait, a tanítási módszertant és a kapcsolódó kutatási infrastruktúrát is hozzáférhetővé tették.
+
+**Forrás:**
+
+[Ai2 – Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://allenai.org/blog/dr-tulu2)
+
+### Miért lényeges?
+
+A fejlemény arra utal, hogy az MI-ügynökök hatékonyságát nem kizárólag a modell paraméterszáma határozza meg.
+
+A megfelelő tanítási környezet, az eszközhasználat és a feladatokra specializált fejlesztés kisebb modellek esetében is jelentős teljesítményjavulást eredményezhet.
+
+Ez különösen fontos lehet a felsőoktatási intézmények és kutatóhelyek számára, amelyek korlátozott számítási és pénzügyi erőforrásokkal rendelkeznek.
+
+### Lehetséges egyetemi alkalmazások
+
+- Tudományos szakirodalom keresése.
+- Több forrásból származó információk összevetése.
+- Kutatási jelentések előkészítése.
+- Pénzügyi és gazdasági dokumentumok feldolgozása.
+- Saját intézményi kutatási ügynökök fejlesztése.
+- MI-ügynökök működésének és hibáinak oktatási vizsgálata.
+
+**Fontos:** a teljesítményadatok meghatározott benchmarkokra és a fejlesztő által alkalmazott összehasonlítási módszertanra vonatkoznak. Nem bizonyítják, hogy a négymilliárd paraméteres modell általánosságban jobb lenne minden nagyobb MI-rendszernél.
+
+---
+
+## 7. Google: 17 milliárd dolláros új adatközponti beruházást jelentettek be az Egyesült Államokban
+
+**Dátum:** december 2.  
+**Kategória:** MI-infrastruktúra, adatközpontok, energetika  
+**Jelentőség:** 🔴 KIEMELT
+
+A Google bejelentette, hogy 17 milliárd dolláros beruházással új adatközponti kampuszt hoz létre az amerikai Georgia állam Columbia megyéjében.
+
+A fejlesztés a vállalat számítási és felhőinfrastruktúrájának további bővítését szolgálja.
+
+A beruházáshoz energetikai és szakemberképzési programok is kapcsolódnak.
+
+### A bejelentés legfontosabb számai
+
+| Mutató | Bejelentett érték |
+|---|---:|
+| Adatközponti beruházás | 17 milliárd USD |
+| Hosszú távú üzemeltetési munkahelyek | 450 |
+| Helyi energiahatékonysági támogatások kerete | 15 millió USD |
+| Szakemberképzési cél 2030-ig | Több mint 2700 új tanuló |
+
+A vállalat szerint a beruházás az építkezés időszakában további több ezer munkahelyet teremthet.
+
+**Forrás:**
+
+[Google – Columbia County data center investment and community plan, hivatalos bejelentés](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/)
+
+### Miért lényeges?
+
+A mesterséges intelligencia terjedése egyre jelentősebb fizikai infrastruktúrát igényel.
+
+A következő időszakban a technológiai vállalatok versenyképességét nemcsak a modellfejlesztés, hanem a rendelkezésre álló villamosenergia-kapacitás, adatközponti infrastruktúra és mérnöki szakértelem is meghatározhatja.
+
+Különösen figyelemre méltó a beruházás és a tartósan létrejövő közvetlen munkahelyek számának viszonya.
+
+Az adatközpontok rendkívül tőkeigényes létesítmények, amelyek gazdasági jelentősége nem feltétlenül elsősorban a közvetlen foglalkoztatásban jelenik meg.
+
+**Magyar vonatkozás:** a hazai MI-infrastruktúra fejlesztésénél is fontos lehet a villamosenergia-hálózat, az energiahatékony hűtés, a szakemberképzés és az adatközponti beruházások gazdasági hatásainak együttes vizsgálata.
+
+**Fontos:** a 17 milliárd dollár bejelentett beruházási érték, nem már teljes egészében elköltött összeg. A munkahelyek száma vállalati előrejelzés.
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 3.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#bme-a-deepfake-alapú-csalások-elleni-védekezés-és-az-embermi-együttműködés-kerül-a-mai-tudományos-fórum-középpontjába">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Információbiztonság</span></span>
+<span class="emi-ig-adat">dec. 3.</span>
+<span class="emi-ig-adat-cimke">16:00, BME Q épület, xTalk – Technology meets Science</span>
+<span class="emi-ig-tetel-cim">BME xTalk: deepfake-védelem és hibrid ember–MI minőségellenőrzés</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#itsmf-magyarország-az-autonóm-mi-ügynökök-irányítása-és-jóváhagyása-kerül-a-vállalati-it-konferencia-középpontjába">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">MI-irányítás</span></span>
+<span class="emi-ig-adat">dec. 3.</span>
+<span class="emi-ig-adat-cimke">09:00–17:00, Graphisoft Park, 16. itSMF-konferencia</span>
+<span class="emi-ig-tetel-cim">itSMF Magyarország: az MI-ügynökök irányítása a vállalati IT-ben</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#semmelweis-egyetem-az-egészségügyi-mi-jártasság-új-szakmai-követelménnyé-válik">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Egészségügyi képzés</span></span>
+<span class="emi-ig-adat">70 tanulmány</span>
+<span class="emi-ig-adat-cimke">a hivatkozott nemzetközi áttekintés terjedelme</span>
+<span class="emi-ig-tetel-cim">Semmelweis Egyetem: az egészségügyi MI-jártasság új szakmai követelmény</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#budai-egészségközpont-mesterséges-intelligencia-támogatja-a-prosztatarák-célzott-diagnosztikai-mintavételét">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Klinikai MI</span></span>
+<span class="emi-ig-adat">227</span>
+<span class="emi-ig-adat-cimke">prosztatarák-gyanús beteg a korábbi vizsgálatban</span>
+<span class="emi-ig-tetel-cim">Budai Egészségközpont: MI-támogatott fúziós prosztatabiopszia</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Magyarországon az MI-irányítás, az információbiztonság és a szakterületi, köztük az egészségügyi MI-kompetenciák fejlesztése kerül előtérbe.</p>
+</figure>
+```
+
+A mai hazai blokk két egészségügyi szakmai beszámolót és két december 3-i szakmai rendezvényt tartalmaz.
+
+---
+
+## 1. BME: a deepfake-alapú csalások elleni védekezés és az ember–MI együttműködés kerül a mai tudományos fórum középpontjába
+
+**Dátum:** 2026. december 3., 16:00  
+**Helyszín:** BME Q épület, Budapest  
+**Kategória:** magyar MI-kutatás, ipari innováció, információbiztonság  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Budapesti Műszaki és Gazdaságtudományi Egyetem Automatizálási és Alkalmazott Informatikai Tanszéke ma rendezi meg az **xTalk – Technology meets Science** rendezvénysorozat első eseményét.
+
+A program célja az ipari technológiai fejlesztések és az egyetemi kutatások összekapcsolása.
+
+### A meghirdetett előadások
+
+| Téma | Alkalmazási terület |
+|---|---|
+| Deepfake Guard | Deepfake-alapú csalások elleni védelem |
+| Hibrid ember–MI minőségellenőrzés | Hibamentes gyártásra törekvő ipari rendszerek |
+
+A rendezvényen vállalati és egyetemi szakemberek közösen mutatják be az érintett kutatási és fejlesztési kérdéseket.
+
+**Források:**
+
+[BME – xTalk – Technology meets Science, hivatalos eseményoldal](https://www.bme.hu/esemenyek/xTalk-bme-aut)
+
+[BME Villamosmérnöki és Informatikai Kar – Részletes rendezvényprogram](https://vik.bme.hu/esemenyek/1658/)
+
+### Miért lényeges?
+
+A rendezvény két olyan területet kapcsol össze, amelyek Magyarország számára különösen fontosak lehetnek.
+
+A deepfake-alapú csalások elleni védekezés a vállalati és társadalmi információbiztonság egyre jelentősebb kérdése.
+
+Az intelligens ipari minőségellenőrzés pedig a magyar járműipar, elektronikai gyártás és feldolgozóipar versenyképességét támogathatja.
+
+A hibrid ember–MI rendszerek kutatása azért is fontos, mert a teljes automatizáció helyett bizonyos alkalmazásokban az emberi és gépi képességek megfelelő kombinációja adhatja a legjobb eredményt.
+
+**Fontos:** a rendezvény ma délután kezdődik. A meghirdetett program ismert, de új kutatási eredményeket még nem lehet megerősíteni.
+
+---
+
+## 2. itSMF Magyarország: az autonóm MI-ügynökök irányítása és jóváhagyása kerül a vállalati IT-konferencia középpontjába
+
+**Dátum:** december 3., 09:00–17:00  
+**Helyszín:** Graphisoft Park, Budapest  
+**Kategória:** magyar vállalati MI, IT-irányítás, AI governance  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+Az itSMF Magyarország ma rendezi meg 16. éves szakmai konferenciáját.
+
+A rendezvény programjában kiemelt szerepet kapnak a mesterséges intelligencia vállalati bevezetésével, az autonóm ügynökök ellenőrzésével és az informatikai szolgáltatásmenedzsment átalakításával kapcsolatos kérdések.
+
+### Kiemelt MI-témájú előadások
+
+| Szervezet | Meghirdetett téma |
+|---|---|
+| Reinventures | Az MI-ügynökök jóváhagyása és irányítása |
+| SCI-Hálózat | MI-biztonság és DevSecOps |
+| iCore | Informatikai szolgáltató vállalat MI-transzformációja |
+| Deutsche Telekom TSI Hungary | MI az ajánlatadásban és adatfeldolgozásban |
+| culTUNEration | Az Ipar 5.0 és az informatikai szolgáltatásmenedzsment kapcsolata |
+
+A rendezvény programjában az OTP Bank, a Budapesti Corvinus Egyetem és más szakmai szervezetek képviselői is szerepelnek.
+
+**Forrás:**
+
+[itSMF Magyarország – 16. éves konferencia, hivatalos szakmai program](https://www.itsmf.hu/itsmf-magyarorszag-16-konferenciaja/)
+
+### Miért lényeges?
+
+A vállalati MI következő fejlődési szakaszában egyre több olyan rendszer jelenik meg, amely nemcsak információt szolgáltat, hanem műveleteket is kezdeményezhet.
+
+Ez új szervezeti kérdéseket teremt:
+
+- Ki engedélyezheti egy MI-ügynök működését?
+- Ki határozza meg a hozzáférési jogosultságait?
+- Ki felel az általa végrehajtott műveletekért?
+- Hogyan ellenőrizhető a teljesítménye?
+- Milyen esetekben szükséges emberi jóváhagyás?
+
+A hazai vállalatok számára az MI-irányítási kompetenciák fejlesztése legalább olyan fontossá válhat, mint az egyes technológiai eszközök ismerete.
+
+**Fontos:** a konferencia meghirdetett programját ismertetem. Az előadásokon bemutatott esetleges új vállalati eredményeket még nem ellenőriztem.
+
+---
+
+## 3. Semmelweis Egyetem: az egészségügyi MI-jártasság új szakmai követelménnyé válik
+
+**Szakmai közlemény:** december 1.  
+**Kategória:** magyar egészségügyi MI, felsőoktatás, szakemberképzés  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Semmelweis Egyetem részletes összefoglalót tett közzé a mesterséges intelligencia egészségügyi alkalmazásának lehetőségeiről és kockázatairól.
+
+Dr. Joó Tamás, az Egészségügyi Menedzserképző Központ igazgatóhelyettese a Szenior Akadémia keretében ismertette az egészségügyi MI gyakorlati alkalmazási kérdéseit.
+
+A szakmai anyag egy 2026 novemberében megjelent, 70 tanulmány eredményeit feldolgozó nemzetközi áttekintésre is hivatkozik.
+
+### A szükséges új kompetenciák
+
+- Az MI-eszközök működésének megértése.
+- A modellek klinikai alkalmazhatóságának értékelése.
+- Az algoritmikus hibák és torzítások felismerése.
+- Az adatvédelmi és betegbiztonsági követelmények ismerete.
+- Az MI által előállított eredmények kritikus ellenőrzése.
+- Az emberi szakmai döntési felelősség megőrzése.
+
+A Semmelweis Egyetem 2024-ben indította el Egészségügyi adattudomány mesterképzését, amely szintén ezeknek az új szakmai kompetenciáknak a fejlesztéséhez kapcsolódik.
+
+**Forrás:**
+
+[Semmelweis Egyetem – Mesterséges intelligencia az egészségügyben: lehetőség vagy kockázat?](https://semmelweis.hu/hirek/2026/12/01/mesterseges-intelligencia-az-egeszsegugyben-lehetoseg-vagy-kockazat/)
+
+### Miért lényeges?
+
+Az angliai CaRi-Heart technológia mai összefoglalóban ismertetett engedélyezése és a Google DeepMind tudományos fejlesztései jól mutatják az egészségügyi MI gyors fejlődését.
+
+A technológia biztonságos magyarországi alkalmazásához azonban nem elegendő új eszközöket beszerezni.
+
+Szükség van olyan egészségügyi szakemberekre, akik képesek értelmezni, ellenőrizni és megfelelően alkalmazni az MI által előállított eredményeket.
+
+**A fő tanulság:** az egészségügyi MI-jártasság nem kizárólag informatikai tudást, hanem klinikai, statisztikai, etikai és adatbiztonsági kompetenciákat is jelent.
+
+**Fontos:** a közlemény szakmai és oktatási összefoglaló, nem új egészségügyi MI-rendszer bevezetéséről vagy klinikai áttörésről szóló bejelentés.
+
+---
+
+## 4. Budai Egészségközpont: mesterséges intelligencia támogatja a prosztatarák célzott diagnosztikai mintavételét
+
+**Friss szakmai beszámoló:** december 1.  
+**Kapcsolódó kutatási adatok:** korábbi, 2025-ben publikált vizsgálat  
+**Kategória:** magyar egészségügyi MI, orvosi képalkotás, precíziós diagnosztika  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Budai Egészségközpontban mesterséges intelligenciával támogatott MR–ultrahang fúziós technológiát alkalmaznak a prosztatarák gyanúja esetén végzett célzott mintavétel támogatására.
+
+A rendszer segíti az orvosokat a különböző képalkotási információk összekapcsolásában és a vizsgálandó területek meghatározásában.
+
+Az eljárás során a mesterséges intelligencia döntéstámogató eszközként működik, miközben a végső szakmai döntést és a tényleges beavatkozást az orvos végzi.
+
+Egy friss szakmai beszámoló egy korábbi, a Budai Egészségközpont és a Szegedi Tudományegyetem együttműködésében végzett vizsgálat eredményeit is ismertette.
+
+A kutatás 227 prosztatarák-gyanús beteg adatait dolgozta fel.
+
+**Források:**
+
+[Kódvéna – MI segíti a prosztatarák gyanújának pontos biopsziáját: hazai referenciaélmény](https://kodvena.hu/hirek/mi-segiti-a-prosztatarak-gyanujanak-pontos-biopsziajat-hazai-referenciaelmeny)
+
+[Budai Egészségközpont – Urológiai műtétek és MI-támogatott fúziós prosztatabiopszia](https://bhc.hu/szolgaltatasaink/magankorhazi-szolgaltatasok/muteti-beavatkozasok/urologia-muteti-beavatkozasok)
+
+### Miért lényeges?
+
+Ez a mesterséges intelligencia hazai egészségügyi alkalmazásának olyan példája, amelyben az algoritmus nem önálló diagnózist állít fel, hanem a szakorvos munkáját támogatja.
+
+A képalkotási adatok intelligens feldolgozása és a célzott mintavétel összekapcsolása elősegítheti a diagnosztikai folyamatok pontosabb megtervezését.
+
+A magyar egészségügyi MI-fejlesztések szempontjából fontos lehet az ilyen rendszerek klinikai teljesítményének, betegbiztonságának és gazdaságosságának hosszú távú vizsgálata.
+
+**Fontos:** a decemberi beszámoló egy már korábban alkalmazott technológiát és korábbi kutatási eredményeket ismertet. Nem új december 3-i klinikai bejelentés. Az eredeti tudományos publikáció teljes szövegét nem ellenőriztem közvetlenül, ezért a részletes klinikai teljesítménymutatókat nem közlöm.
+
+---
+
+# 📊 DECEMBER 3. LEGFONTOSABB MI-TRENDJEI
+
+## 1. A kriptográfiai biztonságban új korszak kezdődhet
+
+Az NSA figyelmeztetése azt jelzi, hogy az MI matematikai képességeinek fejlődését már a kritikus információbiztonsági infrastruktúrák tervezésénél is figyelembe kell venni.
+
+A hosszú távú biztonság egyik meghatározó követelménye a kriptográfiai rugalmasság lehet.
+
+Ez azt jelenti, hogy egy szervezet szükség esetén gyorsan és ellenőrizhető módon képes lecserélni az elavult vagy sérülékennyé vált titkosítási megoldásokat.
+
+**Következtetés:** az információbiztonság egyre kevésbé tekinthető egyszeri technológiai beruházásnak; folyamatos alkalmazkodást igénylő szervezeti képességgé válik.
+
+---
+
+## 2. A fejlett MI-modellek képességeinek növekedése felgyorsítja a kibervédelmi versenyt
+
+A brit AISI eredményei szerint a fejlett modellek autonóm problémamegoldó képességei gyorsabban fejlődhetnek, mint azt a korábbi szakértői előrejelzések feltételezték.
+
+A védekező szervezetek számára ezért felértékelődik:
+
+- A gyors sérülékenységkezelés.
+- Az automatizált biztonsági ellenőrzés.
+- A folyamatos rendszerfelügyelet.
+- A hozzáférési jogosultságok megfelelő korlátozása.
+- A szakemberek rendszeres továbbképzése.
+
+**Következtetés:** az MI-biztonság és a hagyományos információbiztonság közötti határ egyre kevésbé lesz éles.
+
+---
+
+## 3. A chatbotoktól a folyamatosan működő személyes MI-ügynökök felé haladunk
+
+A ChatGPT Dots szélesebb körű bevezetése új fejlődési szakaszt jelez.
+
+A felhasználó és a mesterséges intelligencia közötti kapcsolat egyre inkább hosszabb távú feladatok és célok köré szerveződhet.
+
+| Hagyományos chatbot | Proaktív MI-ügynök |
+|---|---|
+| Kérdésre válaszol | Változásokat is követhet |
+| Egyszeri feladatokat végez | Folyamatos feladatokat is kezelhet |
+| A felhasználó kezdeményez | Bizonyos helyzetekben önállóan jelez |
+| Elkülönült beszélgetések | Hosszabb távú kontextus |
+| Elsősorban információt ad | Munkafolyamatokat is támogathat |
+
+**Következtetés:** a következő generációs MI-jártasság egyik fontos eleme lehet a hosszú távú feladatok megfelelő delegálása és ellenőrzése.
+
+---
+
+## 4. Az egészségügyi MI egyre több területen lép át a gyakorlati alkalmazás szakaszába
+
+A CaRi-Heart klinikai alkalmazásának támogatása, a CellGemma laboratóriumi vizsgálatai és a magyar egészségügyi példák egyaránt azt mutatják, hogy a mesterséges intelligencia jelentős szerepet kaphat az orvosi munkafolyamatokban.
+
+Az egyes fejlesztések érettségi szintje ugyanakkor jelentősen különbözik:
+
+| Technológia | Jelenlegi érettségi szint |
+|---|---|
+| CaRi-Heart | Egészségügyi alkalmazást támogató szakmai ajánlás |
+| CellGemma | Preklinikai kutatás és laboratóriumi ellenőrzés |
+| Magyar MI-támogatott fúziós biopszia | Már alkalmazott klinikai döntéstámogató technológia |
+| Egészségügyi adattudományi képzés | Szakember-utánpótlás fejlesztése |
+
+**Következtetés:** az egészségügyi MI fejlődésében külön kell kezelni a kutatási eredményt, a klinikai validációt, a szabályozási jóváhagyást és a tényleges betegellátási alkalmazást.
+
+---
+
+## 5. A kisebb és specializált modellek szerepe tovább növekszik
+
+Az Ai2 négymilliárd paraméteres kutatási ügynöke újabb példája annak, hogy egy megfelelően optimalizált kisebb modell bizonyos feladatokban nagyobb rendszerekkel is versenyezhet.
+
+Ez különösen fontos a kisebb költségvetéssel rendelkező vállalatok, egyetemek és kutatócsoportok számára.
+
+A modellválasztásban egyre fontosabb lehet:
+
+- A feladatspecifikus teljesítmény.
+- A működtetési költség.
+- A válaszadási sebesség.
+- A helyi futtatás lehetősége.
+- A nyílt modellhozzáférés.
+- Az ellenőrizhetőség és reprodukálhatóság.
+
+**Következtetés:** nem feltétlenül a legnagyobb modell biztosítja a legjobb gazdasági és szakmai eredményt.
+
+---
+
+## 6. Magyarországon az MI-irányítás és a gyakorlati szakmai alkalmazás kerül előtérbe
+
+A mai BME- és itSMF-rendezvények programjai azt mutatják, hogy az MI alkalmazásán belül egyre nagyobb hangsúlyt kapnak a konkrét mérnöki és szervezeti kérdések.
+
+A következő fejlődési szakaszban különösen fontossá válhat:
+
+- Az MI-ügynökök irányítása.
+- Az emberi jóváhagyási mechanizmusok kialakítása.
+- Az információbiztonság.
+- Az intelligens ipari minőségellenőrzés.
+- Az egyetemi és vállalati kutatási együttműködés.
+- Az egészségügyi és más szakterületi MI-kompetenciák fejlesztése.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | December 3. kiemelt fejleménye |
+|---|---|
+| Kriptográfia | NSA: a posztkvantum-átállás azonnali felgyorsításának sürgetése |
+| Frontier-MI biztonság | Brit AISI: az OpenAI modellek új kiberbiztonsági teszteredményei |
+| Személyes MI-ügynökök | ChatGPT Dots kiterjesztése Magyarországra is |
+| Egészségügyi MI | CaRi-Heart: szív- és érrendszeri kockázatbecslés az angliai egészségügyben |
+| Tudományos MI | Google DeepMind CellGemma |
+| Nyílt kutatási ügynökök | Ai2 DR Tulu 2, négymilliárd paraméter |
+| MI-infrastruktúra | Google: 17 milliárd dolláros adatközponti beruházás |
+| Magyar MI-kutatás | BME xTalk: deepfake-védelem és intelligens minőségellenőrzés |
+| Magyar vállalati MI | itSMF: MI-ügynökök irányítása és információbiztonság |
+| Magyar egészségügyi oktatás | Semmelweis Egyetem: egészségügyi MI-jártasság |
+| Magyar klinikai MI | MI-támogatott fúziós prosztatabiopszia |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG SZÁMÁRA
+
+## 1. Az MI-biztonság és a kriptográfia oktatása kiemelt prioritássá válhat
+
+A nemzetközi fejlemények alapján indokolt lehet a hazai informatikai és mérnöki képzésekben erősíteni a posztkvantum-kriptográfia, a formális ellenőrzés, az MI-biztonság és az autonóm rendszerek felügyeletének oktatását.
+
+A magyar kutatóintézetek számára ezek a területek új nemzetközi együttműködési lehetőségeket is teremthetnek.
+
+## 2. Az autonóm MI-ügynökök használata új oktatási módszertant igényel
+
+A proaktív asszisztensek elterjedésével a felhasználóknak már nemcsak jó kérdéseket kell tudniuk megfogalmazni.
+
+Fontos lesz a hosszabb távú célok meghatározása, a feladatok delegálása, a megfelelő hozzáférési jogosultságok beállítása és az elvégzett munka ellenőrzése.
+
+A felsőoktatásban ezért érdemes külön kompetenciaként kezelni az MI-ügynökök használatát.
+
+## 3. A nyílt kutatási modellek jelentős lehetőséget kínálnak a hazai felsőoktatás számára
+
+Az Ai2 és a Google DeepMind fejlesztései azt mutatják, hogy egyre több korszerű kutatási technológia válik szélesebb körben hozzáférhetővé.
+
+A magyar egyetemek számára különösen érdekes lehet:
+
+- Saját kutatási MI-ügynökök fejlesztése.
+- Magyar nyelvű kutatási környezetek kialakítása.
+- Intézményi tudásbázisok intelligens feldolgozása.
+- Specializált tudományos MI-modellek alkalmazása.
+- A modellek független értékelése.
+
+## 4. Az egészségügyi MI-ben a technológiai fejlesztést össze kell kapcsolni a szakemberképzéssel
+
+A magyar egészségügyi intézmények számára jelentős lehetőséget jelenthet a mesterséges intelligencia integrálása a meglévő képalkotási, diagnosztikai és adminisztratív rendszerekbe.
+
+A biztonságos alkalmazás feltétele azonban a megfelelő klinikai validáció, az adatbiztonság és az egészségügyi szakemberek felkészítése.
+
+## 5. A vállalati MI-irányítást már a bevezetés kezdetén meg kell tervezni
+
+Az autonóm rendszerek használatakor nem elegendő utólag meghatározni a felelősségi és biztonsági szabályokat.
+
+A vállalati MI-rendszerek tervezésének kezdettől fogva tartalmaznia kell a jogosultságkezelést, az emberi jóváhagyást, az ellenőrizhetőséget és a teljesítménymérést.
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A kiadás elsősorban december 1–3. között közzétett információkra épül.
+- A nemzetközi híreknél az eredeti hatósági, kutatóintézeti, egyetemi és vállalati közleményeket részesítettem előnyben.
+- Az előző napi összefoglalóban részletesen ismertetett AWS- és NVIDIA-bejelentéseket nem ismételtem meg.
+- Az NSA közleménye új fejlemény a korábbi kriptográfiai kutatásokhoz képest. A bizalmasan közölt eredmények pontos tartalma továbbra sem ismert.
+- A brit AISI kiberbiztonsági eredményei speciális tesztkörnyezetre vonatkoznak, nem a nyilvánosan elérhető ChatGPT normál működésére.
+- A ChatGPT Dots magyarországi bevezetése fokozatos, ezért az egyéni fiókok tényleges hozzáférése eltérhet.
+- A CaRi-Heart várható egészségügyi előnyeire vonatkozó számszerű eredmények modellezett becslések.
+- A CellGemma eredményei preklinikai kutatási szakaszhoz tartoznak.
+- A DR Tulu 2 teljesítményadatai fejlesztői benchmarkokból származnak.
+- A Google beruházási összege és foglalkoztatási adatai vállalati bejelentésen alapulnak.
+- A december 3-i reggeli hírlezárásig nem sikerült négy önálló, aznapi magyar MI-bejelentést azonosítani. Ezért a hazai blokk két aktuális szakmai rendezvényt és két december 1-i egészségügyi szakmai beszámolót tartalmaz.
+- A Budai Egészségközponttal kapcsolatos eredeti tudományos publikáció teljes szövegét nem ellenőriztem, ezért a részletes klinikai eredmények ismertetését mellőztem.
+- A BME és az itSMF rendezvényeit hivatalos programjuk alapján ismertettem, nem már lezajlott események eredményeiként.
+- A magyar vonatkozások és stratégiai következtetések egy része saját szakmai értékelés, nem új intézményi bejelentés.
+
+---
+
+**Napi összegzés – 2026. december 3.: A mesterséges intelligencia fejlődésének egyik legfontosabb aktuális következménye, hogy a korábban stabilnak tekintett technológiai és információbiztonsági alapokat is folyamatosan újra kell értékelni. Miközben a fejlett modellek új kriptográfiai és kiberbiztonsági kihívásokat teremtenek, az egészségügyben, gyógyszerkutatásban és tudományos információfeldolgozásban jelentős lehetőségeket nyitnak meg. A ChatGPT proaktív MI-asszisztensének magyarországi bevezetése pedig a mindennapi munkavégzés új szakaszát jelezheti. Magyarország számára a tudományos szakértelem, a gyakorlati MI-kompetenciák, a technológiai infrastruktúra és az ellenőrizhető, biztonságos alkalmazás összekapcsolása jelentheti a legfontosabb hosszú távú versenyképességi lehetőséget.**
