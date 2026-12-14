@@ -1,0 +1,152 @@
+---
+title: "MI és pszichológia – 2026. nov. 30-dec. 6."
+author: "OpenAI - ChatGpt"
+date: "2026-12-07"
+temak: ["Hangból, arckifejezésből és szövegből becsülné a pszichés állapotot egy új modell", "Klinikusok 12 hetes tapasztalatai egy MI-alapú szakirodalmi döntéstámogatóval", "Konkrétabb szabályokat sürgetnek a serdülők mentálhigiénés chatbot-használatához"]
+---
+
+**Vizsgált időszak:** 2026. november 30. – december 6.
+
+> A válogatás az adott héten elsőként online megjelent forrásokra épül. A decemberi lapszámokba sorolt, de novemberben vagy korábban online publikált cikkeket nem vettem fel újra.
+
+## Nemzetközi hírek
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. november 30. – december 6.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">5 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#hangból-arckifejezésből-és-szövegből-becsülné-a-pszichés-állapotot-egy-új-modell">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Multimodális MI</span></span>
+<span class="emi-ig-adat">83,1%</span>
+<span class="emi-ig-adat-cimke">pontosság a depresszió osztályozásában (DAIC-WOZ)</span>
+<span class="emi-ig-tetel-cim">Hangból, arckifejezésből és szövegből becsülné a pszichés állapotot egy új modell</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#klinikusok-12-hetes-tapasztalatai-egy-mi-alapú-szakirodalmi-döntéstámogatóval">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Klinikai gyakorlat</span></span>
+<span class="emi-ig-adat">59%</span>
+<span class="emi-ig-adat-cimke">szerint egyszerűsödött a döntési folyamat</span>
+<span class="emi-ig-tetel-cim">Klinikusok 12 hetes tapasztalatai egy MI-alapú szakirodalmi döntéstámogatóval</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#konkrétabb-szabályokat-sürgetnek-a-serdülők-mentálhigiénés-chatbot-használatához">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Serdülők</span></span>
+<span class="emi-ig-adat">11</span>
+<span class="emi-ig-adat-cimke">áttekintett felelős-MI-keretrendszer</span>
+<span class="emi-ig-tetel-cim">Konkrétabb szabályok a serdülők mentálhigiénés chatbot-használatához</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#mentálisállapot-jelzések-felismerése-tamil-és-kevert-nyelvű-szövegekben">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Nyelvi méltányosság</span></span>
+<span class="emi-ig-adat">~80%</span>
+<span class="emi-ig-adat-cimke">átlagos Macro-F1 külső tamil adatokon</span>
+<span class="emi-ig-tetel-cim">Mentálisállapot-jelzések felismerése tamil és kevert nyelvű szövegekben</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#új-multimodális-pszichiátriai-adatbázis-mi-kutatásokhoz">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Adatbázis</span></span>
+<span class="emi-ig-adat">83 páciens</span>
+<span class="emi-ig-adat-cimke">MRI-, EEG- és fNIRS-adatai a Psy-MMD-ben</span>
+<span class="emi-ig-tetel-cim">Új multimodális pszichiátriai adatbázis MI-kutatásokhoz</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> A technikai pontosság javulása továbbra sem azonos a klinikai érvényességgel, a biztonsággal vagy a kedvező betegkimenetellel.</p>
+</figure>
+```
+
+### 1. Hangból, arckifejezésből és szövegből becsülné a pszichés állapotot egy új modell
+
+**Típus:** lektorált eredeti módszertani tanulmány  
+**Megjelenés:** 2026. december 2., *Discover Artificial Intelligence*
+
+Az MSTAM nevű modell egyesíti a pszichológiai interjú hang-, videó- és szövegadatait, miközben az interjú időbeli alakulását is figyelembe veszi. A DAIC-WOZ adathalmazon a depresszió osztályozásában 83,1%-os pontosságot és 81,5%-os F1-értéket, a generalizált szorongás felismerésében 81,9%-os pontosságot és 80,2%-os F1-et jelentettek. A rendszer a kategóriák mellett a kérdőíves tünetpontszámokat is becsüli.
+
+**Miért fontos?** A pszichés állapot nemcsak a kimondott szavakban, hanem a hanghordozásban, a szünetekben, az arckifejezésekben és ezek időbeli változásában is megjelenhet. A többféle adat együttes vizsgálata elvileg robusztusabb szűrőeszközökhöz vezethet.
+
+**Korlátok:** A cím egyetemisták támogatását emeli ki, de az alkalmazott nyilvános adathalmazokat nem kifejezetten egyetemistáktól gyűjtötték. A vizsgálat nem külső klinikai validáció, és nem bizonyítja, hogy a modell diagnosztikai vagy ellátási környezetben biztonságosan használható. A videó-, hang- és szövegelemzés jelentős adatvédelmi és torzítási kockázatokat is felvet.
+
+[Az eredeti tanulmány](https://doi.org/10.1007/s44163-026-02158-3)
+
+---
+
+### 2. Klinikusok 12 hetes tapasztalatai egy MI-alapú szakirodalmi döntéstámogatóval
+
+**Típus:** lektorált, longitudinális megfigyeléses tanulmány  
+**Megjelenés:** 2026. december 2., *Discover Artificial Intelligence*
+
+A vizsgálatban egészségügyi szakemberek egy több mint 40 millió tudományos közleményben és irányelvben kereső, beszélgetéses MI-eszközt próbáltak ki. A résztvevők 81%-a legalább valamennyire relevánsnak értékelte a kapott válaszokat, 59% szerint az eszköz egyszerűsítette a döntési folyamatot, a tizenkettedik hét kérdőívét kitöltők 63%-a pedig tudásbővülésről számolt be. A válaszok észlelt relevanciája ugyanakkor idővel csökkent.
+
+**Miért fontos?** A kutatás a rövid bemutatótesztek helyett azt vizsgálta, hogyan változik a klinikusok véleménye többhetes tényleges használat során. A mentális egészségügyi szakemberek különösen hasznosnak érezték a gyors szakirodalmi keresést, bár az alcsoportok közötti különbségek statisztikailag bizonytalanok maradtak.
+
+**Korlátok:** A 71 résztvevőből csak 35 töltötte ki a záró kérdőívet, és a motivált, MI-re nyitott klinikusok felülreprezentáltak lehettek. Elsősorban önértékelt hasznosságot mértek, nem a döntések objektív pontosságát vagy a betegek kimeneteleit. A rendszer sok esetben csak címekre és absztraktokra támaszkodott, és nem tudta automatikusan értékelni a tanulmányok teljes módszertani minőségét.
+
+[Az eredeti tanulmány](https://doi.org/10.1007/s44163-026-02854-0)
+
+---
+
+### 3. Konkrétabb szabályokat sürgetnek a serdülők mentálhigiénés chatbot-használatához
+
+**Típus:** lektorált szakmai perspektíva és ajánlás  
+**Megjelenés:** 2026. december 4., *npj Digital Medicine*
+
+A szerzők 11 felelős-MI-keretrendszert tekintettek át, és több érintetti műhely eredményeiből fogalmaztak meg javaslatokat. A vizsgált keretek általában egyetértettek abban, hogy védeni kell a serdülők mentális fejlődését, kerülni kell a manipulatív vagy függőséget ösztönző funkciókat, és kezelni kell az érzelmi függőség kockázatát. A konkrét megvalósítás, a felelősségi viszonyok és a krízishelyzeti továbbirányítás azonban gyakran kidolgozatlan maradt.
+
+**Miért fontos?** A fiatalok nemcsak kifejezetten mentálhigiénés alkalmazásoktól kérnek segítséget, hanem általános célú chatbotoktól is. Emiatt a szerzők szerint a biztonsági követelményeknek a széles körben használt általános rendszerekre is ki kell terjedniük. Javasolják a mentális egészség beépítését a hatásvizsgálatokba, valamint a rendszerek közös tervezését serdülőkkel, szakemberekkel és tapasztalati szakértőkkel.
+
+**Korlátok:** Ez nem hatásossági vizsgálat vagy szisztematikus klinikai áttekintés. Az ajánlások a 2026 júliusáig azonosított keretekből és a műhelyek résztvevőinek megítéléséből származnak; nem bizonyítják, hogy az egyes javaslatok ténylegesen csökkentik a károkat.
+
+[Az eredeti tanulmány](https://doi.org/10.1038/s41746-026-03461-0)
+
+---
+
+### 4. Mentálisállapot-jelzések felismerése tamil és kevert nyelvű szövegekben
+
+**Típus:** lektorált eredeti módszertani tanulmány  
+**Megjelenés:** 2026. december 4., *Frontiers in Artificial Intelligence*
+
+A TARC-MH rendszer azt vizsgálja, mennyire marad következetes egy nyelvi modell, ha ugyanazt a tartalmat angolul, tamilul, latin betűs tamil nyelven, kevert nyelven vagy eltérő helyesírással fogalmazzák meg. A feladat a szövegek szorongás, depresszió, stressz és semleges kategóriába sorolása volt. Külső tamil adatokon a modell átlagos Macro-F1-értéke megközelítette a 80%-ot.
+
+**Miért fontos?** A mentális állapotra utaló nyelvi jelek felismerésére szolgáló rendszereket túlnyomórészt angol adatokon fejlesztik. A nyelvi és helyesírási változatosság vizsgálata ezért fontos lépés a kevés erőforrással rendelkező nyelveken működő, kevésbé egyenlőtlen rendszerek felé.
+
+**Korlátok:** Az új módszer előnye a legerősebb összehasonlított megoldással szemben nem volt statisztikailag szignifikáns. A címkéket nem ellenőrizték független klinikai szakértők, a külső adatbázis pedig nem volt önálló, természetes Tanglish-tesztkészlet. A kategóriák szövegosztályozási címkék, nem klinikailag megerősített diagnózisok.
+
+[Az eredeti tanulmány](https://doi.org/10.3389/frai.2026.1983252)
+
+---
+
+### 5. Új multimodális pszichiátriai adatbázis MI-kutatásokhoz
+
+**Típus:** lektorált adatközlemény  
+**Megjelenés:** 2026. december 6., *Scientific Data*
+
+A Psy-MMD adatbázis 83, valós klinikai környezetben vizsgált pszichiátriai páciens strukturális MRI-, EEG- és fNIRS-adatait kapcsolja össze többdimenziós tünetértékelésekkel. Az EEG-felvételek különböző nyugalmi és aktivációs szakaszokat, az fNIRS-adatok pedig egy kínai szóalkotási feladatot tartalmaznak. A közlemény elemzési kódot, adatleírásokat és minőség-ellenőrzési eredményeket is biztosít.
+
+**Miért fontos?** Az ilyen, azonos személyeknél több agyi mérési módszert és pszichológiai tünetdimenziót összekapcsoló adatok ritkák. Az adatbázis használható multimodális MI-modellek, tünetdimenziós elemzések és előfeldolgozási módszerek összehasonlítására.
+
+**Korlátok:** A minta kicsi, egyetlen klinikai központból származik, életkor és tünettan szempontjából erősen heterogén. A tünetfelmérések és a műszeres mérések között egyes résztvevőknél hosszabb idő telt el. Az adatbázis kutatási célú; klinikai diagnózisra vagy kezelési döntésre nem használható, hozzáférése pedig az újraazonosítás veszélye miatt ellenőrzött.
+
+[Az eredeti adatközlemény](https://doi.org/10.1038/s41597-026-09011-3)
+
+## Magyar vonatkozású hírek
+
+### Semmelweis-előadás az MI egészségügyi használatáról és a kritikus értékelés szükségességéről
+
+**Típus:** intézményi beszámoló és videó, nem új kutatási tanulmány  
+**Megjelenés:** 2026. december 1., Semmelweis Egyetem
+
+A Szenior Akadémia keretében Joó Tamás az MI egészségügyi alkalmazásait, valamint adatvédelmi, betegbiztonsági és etikai kockázatait mutatta be. Az előadás kiemelte, hogy az MI alkalmas lehet dokumentációs, információkeresési és adatelemzési feladatokra, de válaszait forrásellenőrzés nélkül nem szabad öndiagnózisra vagy önálló kezelésre használni. A kapcsolódó intézményi fejlemény az egészségügyi adattudományi képzés folytatása, amelyben az MI kritikus értékelése is hangsúlyt kap.
+
+**Miért fontos?** A közlemény az MI-műveltséget nem egyszerű technikai eszközhasználatként, hanem a torzítások, tévedések, adatvédelmi kockázatok és az emberi felelősség felismeréseként értelmezi. Ez a klinikai pszichológiai és mentálhigiénés alkalmazásoknál is alapvető követelmény.
+
+**Korlátok:** A beszámoló nem közöl új empirikus pszichológiai eredményt, és az előadás az egészségügy egészére, nem kifejezetten a pszichológiára összpontosított.
+
+[A Semmelweis Egyetem beszámolója és a videó](https://semmelweis.hu/hirek/2026/12/01/mesterseges-intelligencia-az-egeszsegugyben-lehetoseg-vagy-kockazat/)
+
+### Kutatási helyzetkép
+
+A vizsgált héten nem találtam új, ellenőrizhető magyar lektorált tanulmányt vagy preprintet, amely elsőként 2026. november 30. és december 6. között jelent volna meg, és közvetlenül az MI–pszichológia metszetével foglalkozna. A korábbi hetekben közölt magyar kutatásokat nem ismételtem meg.
+
+## Rövid összkép
+
+A hét eredményei az MI pszichológiai alkalmazásának három szintjét mutatják: új modellek próbálnak érzékenyebb mentálisállapot-jelzéseket felismerni; a klinikusok már valódi munkakörnyezetben tesztelik az MI-alapú információkeresést; a szabályozási keretek pedig próbálnak felzárkózni a serdülők gyorsan terjedő chatbot-használatához. A technikai pontosság javulása ugyanakkor továbbra sem azonos a klinikai érvényességgel, a biztonsággal vagy a kedvező betegkimenetellel.

@@ -1,0 +1,843 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. december 4."
+author: "OpenAI - ChatGpt"
+date: "2026-12-04"
+temak: ["Nyolc technológiai óriás sürgeti a titkosítási rendszerek korszerűsítését – új állásfoglalást adott ki a NIST", "Világgazdasági Fórum: 89 millióval nőhet a munkahelyek száma 2032-ig, de jelentős átképzésre lesz szükség", "Európai Bizottság: a Meta nem védte megfelelően a felhasználókat az MI-vel manipulált csaló hirdetésektől"]
+---
+
+**Hírlezárás:** 2026. december 4., 09:13 (CET)  
+**Vizsgált időszak:** elsősorban 2026. december 2–4.  
+**Tartalom:** 7 nemzetközi hír és 4 magyar vonatkozás.  
+**Kiemelt témák:** MI és munkaerőpiac, kriptográfia, multimodális modellek, valós idejű tolmácsolás, ipari szimuláció, autonóm vállalati ügynökök és felsőoktatás.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A mai MI-hírek középpontjában a mesterséges intelligencia munkaerőpiaci következményei, a digitális infrastruktúrák biztonsága és az iparági alkalmazások gyors fejlődése áll.
+
+**A nap legfontosabb fejleményei:**
+
+- Nyolc vezető technológiai vállalat közösen sürgeti a posztkvantum-kriptográfiára történő átállást. Az amerikai NIST december 3-án új hivatalos értékelést adott ki.
+- A Világgazdasági Fórum előrejelzése szerint 2032-ig 217 millió új munkahely jöhet létre, miközben 128 millió megszűnhet.
+- Az Európai Bizottság előzetes megállapítása szerint a Meta nem lépett fel megfelelően a csaló, köztük az MI-vel manipulált hirdetésekkel szemben.
+- A Google új Gemini 4 Live modellje 0,39 másodperces kezdeti válaszidőt és több mint 70 nyelven működő valós idejű tolmácsolást kínál.
+- A kínai MiniMax bemutatta 2740 milliárd paraméteres M4 modelljét.
+- A francia Mistral mesterséges intelligenciával másodpercek alatt modellezné a gépjárművek frontális ütközését.
+- Az OpenAI és a Salesforce tovább mélyíti együttműködését a vállalati munkafolyamatok automatizálásában.
+- Egy magyar kutatás szerint közel hárommillió hazai munkavállaló napi feladatait alakíthatja át jelentősen az MI.
+- Több mint húsz magyar matematikus szerepel az OpenAI gépi matematikai kéziratainak hivatkozásait összesítő adatbázisban.
+- A Semmelweis Egyetemen közel százmillió forintos támogatást nyert egy MI-alapú gyógyszerkutatási projekt.
+
+**A nap fő üzenete:** a mesterséges intelligencia gazdasági hatásai egyre inkább konkrét munkakörökben, ipari folyamatokban és tudományos alkalmazásokban jelennek meg. A technológia fejlődése mellett a társadalmi alkalmazkodás, a szakemberképzés és az információbiztonság válik meghatározóvá.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 4.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#nyolc-technológiai-óriás-sürgeti-a-titkosítási-rendszerek-korszerűsítését-új-állásfoglalást-adott-ki-a-nist">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Kriptográfia</span></span>
+<span class="emi-ig-adat">8 cég</span>
+<span class="emi-ig-adat-cimke">sürgeti közösen a posztkvantum-átállást</span>
+<span class="emi-ig-tetel-cim">Nyolc technológiai óriás sürgeti a titkosítás korszerűsítését, új NIST-állásfoglalás</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#világgazdasági-fórum-89-millióval-nőhet-a-munkahelyek-száma-2032-ig-de-jelentős-átképzésre-lesz-szükség">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Munkaerőpiac</span></span>
+<span class="emi-ig-adat">+89 millió</span>
+<span class="emi-ig-adat-cimke">nettó munkahelybővülés 2032-ig (WEF-előrejelzés)</span>
+<span class="emi-ig-tetel-cim">Világgazdasági Fórum: nőhet a munkahelyek száma, de átképzés kell</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#európai-bizottság-a-meta-nem-védte-megfelelően-a-felhasználókat-az-mi-vel-manipulált-csaló-hirdetésektől">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Szabályozás</span></span>
+<span class="emi-ig-adat">DSA</span>
+<span class="emi-ig-adat-cimke">előzetes megállapítás a csaló hirdetésekről</span>
+<span class="emi-ig-tetel-cim">Európai Bizottság: a Meta nem védett meg az MI-vel manipulált csaló hirdetésektől</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#google-a-gemini-4-live-valós-idejű-hangmodell-039-másodperc-alatt-kezd-válaszolni">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Hangalapú MI</span></span>
+<span class="emi-ig-adat">0,39 mp</span>
+<span class="emi-ig-adat-cimke">a Gemini 4 Live kezdeti válaszideje</span>
+<span class="emi-ig-tetel-cim">Google: megjelent a Gemini 4 Live valós idejű hangmodell</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#minimax-m4-2740-milliárd-paraméteres-kínai-modell-lép-be-a-frontier-mi-versenybe">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Kínai MI</span></span>
+<span class="emi-ig-adat">2740 Mrd</span>
+<span class="emi-ig-adat-cimke">paraméter a MiniMax M4 modellben</span>
+<span class="emi-ig-tetel-cim">MiniMax M4: 2740 milliárd paraméteres kínai frontier-modell</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#mistral-crashtral-másodpercek-alatt-szimulálhatja-az-mi-a-gépjárművek-frontális-ütközését">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Ipari MI</span></span>
+<span class="emi-ig-adat">40 000</span>
+<span class="emi-ig-adat-cimke">ütközési szimuláció a modell tanításához</span>
+<span class="emi-ig-tetel-cim">Mistral Crashtral: másodpercek alatt szimulált frontális ütközés</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#openai-és-salesforce-a-chatgpt-közvetlenül-kapcsolódik-a-vállalati-értékesítési-és-marketingfolyamatokhoz">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">Vállalati MI</span></span>
+<span class="emi-ig-adat">ChatGPTforce</span>
+<span class="emi-ig-adat-cimke">Salesforce-munkafolyamatok a ChatGPT-ben</span>
+<span class="emi-ig-tetel-cim">OpenAI és Salesforce: CRM-folyamatok közvetlenül a ChatGPT-ben</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI gazdasági hatásai egyre inkább konkrét munkakörökben, ipari folyamatokban és tudományos alkalmazásokban jelennek meg, miközben az információbiztonság is folyamatos alkalmazkodást igényel.</p>
+</figure>
+```
+
+## 1. Nyolc technológiai óriás sürgeti a titkosítási rendszerek korszerűsítését – új állásfoglalást adott ki a NIST
+
+**Közös vállalati nyilatkozat:** december 2.  
+**Új hivatalos NIST-állásfoglalás:** december 3.  
+**Kategória:** MI-biztonság, kriptográfia, kritikus infrastruktúra  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Amazon, az Anthropic, az Apple, a Cloudflare, a Google, a Microsoft, az OpenAI és az Oracle közös nyilatkozatban támogatta az amerikai kormányzat azon felhívását, amely a posztkvantum-kriptográfiai technológiákra történő gyorsított átállást sürgeti.
+
+A vállalatok vállalták, hogy támogatják a kormányzatokat és a szervezeteket a korszerű titkosítási szabványok bevezetésében.
+
+A december 3-i legfontosabb új fejlemény, hogy az amerikai National Institute of Standards and Technology (NIST) saját szakmai értékelést is közzétett.
+
+**Forrás:**
+
+[OpenAI – Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/)
+
+### A NIST három fontos megállapítása
+
+| Terület | Hivatalos álláspont |
+|---|---|
+| Jelenlegi posztkvantum-szabványok | A NIST továbbra is megbízhatónak tartja őket |
+| Átállási ütem | Jelentős gyorsítás szükséges |
+| Régebbi titkosítási algoritmusok | A kivezetési ütemterv szigorítását tervezik |
+
+A NIST szerint az MI matematikai képességeinek növekedése indokolttá teszi annak újraértékelését, hogy meddig biztosítanak megfelelő védelmet a kvantumszámítógépekkel szemben sérülékeny hagyományos kriptográfiai eljárások.
+
+[ NIST – Statement on Implications of Recent Research on Cryptographic Security](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)
+
+[The Guardian – OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)
+
+### Miért lényeges?
+
+Az elmúlt napok kriptográfiai fejleményei egyre szélesebb intézményi együttműködést eredményeznek.
+
+A pénzügyi intézmények, egyetemek, egészségügyi szolgáltatók és állami szervezetek számára különösen fontossá válhat:
+
+- A jelenleg használt titkosítási algoritmusok nyilvántartása.
+- A hosszú távon érzékeny adatok védelme.
+- A posztkvantum-kriptográfiai átállás megtervezése.
+- A technológiai beszállítók felkészültségének ellenőrzése.
+- A kriptográfiai algoritmusok gyors cserélhetőségének biztosítása.
+
+**Fontos:** a NIST új állásfoglalása nem erősíti meg a modern titkosítási rendszerek összeomlásáról szóló találgatásokat. Éppen ellenkezőleg: a jelenlegi posztkvantum-szabványok biztonságába vetett bizalmát ismét megerősítette.
+
+---
+
+## 2. Világgazdasági Fórum: 89 millióval nőhet a munkahelyek száma 2032-ig, de jelentős átképzésre lesz szükség
+
+**Dátum:** 2026. december 3.  
+**Kategória:** MI és munkaerőpiac, oktatás, gazdasági átalakulás  
+**Jelentőség:** 🔴 KIEMELT
+
+A World Economic Forum (WEF) közzétette a **Future of Jobs Report 2027** című jelentését, amely a következő öt év várható globális munkaerőpiaci változásait vizsgálja.
+
+A kutatás több mint 1500 munkáltató véleményére épül, amelyek együttesen több mint 24 millió munkavállalót képviselnek 55 gazdaságban.
+
+### A jelentés legfontosabb számai
+
+| Mutató | Várható érték 2032-ig |
+|---|---:|
+| Létrejövő új munkahelyek | 217 millió |
+| Megszűnő munkahelyek | 128 millió |
+| Nettó foglalkoztatásbővülés | 89 millió |
+| Kifejezetten az MI-hez kapcsolódó új állások | Körülbelül 19 millió |
+| Kifejezetten az MI miatt megszűnő állások | Körülbelül 18 millió |
+| Továbbképzésre szoruló munkavállalók | 64% |
+| Várhatóan megfelelő képzés nélkül maradók | 14% |
+
+**Forrás:**
+
+[World Economic Forum – The Future of Jobs Report 2027](https://www.weforum.org/publications/the-future-of-jobs-report-2027)
+
+A jelentés szerint a mesterséges intelligencia az egyik legerősebb munkaerőpiaci átalakító tényező, ugyanakkor a demográfiai változások, az energetikai átállás és a gazdasági folyamatok szintén jelentősen befolyásolják a foglalkoztatást.
+
+Különösen gyorsan növekedhet a kereslet a kiberbiztonsági, folyamatautomatizálási, adattudományi és mesterségesintelligencia-szakemberek iránt.
+
+[World Economic Forum – Future of Jobs Report 2027: 89 million net new jobs by 2032](https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032)
+
+[World Economic Forum – Future of Jobs 2027: Are new jobs within workers' reach?](https://www.weforum.org/stories/jobs-and-the-future-of-work/future-of-jobs-2027-new-jobs-emerging-workers-reach)
+
+### Miért lényeges?
+
+A jelentés árnyalja az MI miatt bekövetkező tömeges munkanélküliségről szóló előrejelzéseket.
+
+A globális foglalkoztatás összességében növekedhet, miközben az egyes munkakörök és szakmák jelentős átalakuláson mennek keresztül.
+
+A legfontosabb kihívás ezért nem kizárólag az új munkahelyek létrehozása, hanem annak biztosítása, hogy a megszűnő munkakörökben dolgozók megszerezhessék az új lehetőségekhez szükséges kompetenciákat.
+
+**Magyar vonatkozás:** a hazai felsőoktatásban és felnőttképzésben felértékelődhet a rövidebb, gyakorlatorientált, meglévő szaktudásra épülő MI-képzések szerepe.
+
+**Fontos:** a jelentés munkáltatói várakozásokon alapuló előrejelzés. A 89 milliós nettó növekedést nem kizárólag a mesterséges intelligencia okozná.
+
+---
+
+## 3. Európai Bizottság: a Meta nem védte megfelelően a felhasználókat az MI-vel manipulált csaló hirdetésektől
+
+**Dátum:** december 3.  
+**Kategória:** MI-szabályozás, deepfake, fogyasztóvédelem  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Európai Bizottság előzetesen megállapította, hogy a Meta megsérthette a digitális szolgáltatásokról szóló uniós rendeletet (Digital Services Act, DSA), mivel nem kezelte megfelelően a Facebookon és az Instagramon megjelenő csaló hirdetések kockázatait.
+
+A vizsgálat szerint a megtévesztő hirdetések milliói összességében több milliárd megjelenést generáltak az Európai Unióban.
+
+Az egyik kiemelt problémát az olyan MI-generált vagy manipulált tartalmak jelentik, amelyek ismert személyek nevével és képmásával visszaélve népszerűsítenek hamis befektetési lehetőségeket.
+
+**Forrás:**
+
+[Európai Bizottság – Preliminary findings against Meta over scam advertisements](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and)
+
+### A Bizottság által kifogásolt területek
+
+- A csaló hirdetések kockázatainak elégtelen felmérése.
+- Az MI-alapú megtévesztési módszerek nem megfelelő kezelése.
+- A hirdetők személyazonosságának ellenőrzési hiányosságai.
+- A csalások bejelentését segítő funkciók elégtelensége.
+- A korábban feltárt problémák kezelésének hiányosságai.
+
+A Meta vitatja a Bizottság megállapításait, és saját tájékoztatása szerint jelentős erőforrásokat fordít a csaló fiókok és hirdetések eltávolítására.
+
+[Associated Press – EU regulator calls on Meta to overhaul how it handles scam ads](https://apnews.com/article/c2a5025bc30bd59fc81495f0a5a05774)
+
+[BEUC – Meta fails to effectively tackle scams as EU Commission confirms consumer concerns](https://www.beuc.eu/press-releases/meta-fails-effectively-tackle-scams-eu-commission-confirms-consumer-concerns)
+
+### Miért lényeges?
+
+A generatív MI rendkívül olcsóvá tette a valósághű képek, hanganyagok és videók előállítását.
+
+Ez a legitim kreatív alkalmazások mellett a megtévesztő pénzügyi és kereskedelmi tartalmak tömeges előállítását is megkönnyítheti.
+
+A digitális platformok felelőssége ezért egyre inkább kiterjedhet arra, hogy megfelelő technológiai és szervezeti intézkedésekkel csökkentsék az MI-vel támogatott csalások kockázatait.
+
+**Magyar vonatkozás:** a hazai bankok, befektetési szolgáltatók, médiavállalatok és fogyasztóvédelmi szervezetek számára is fontos fejlemény.
+
+**Fontos:** előzetes hatósági megállapításról van szó, nem végleges jogsértést megállapító határozatról. A Meta még reagálhat a vizsgálat eredményeire.
+
+---
+
+## 4. Google: a Gemini 4 Live valós idejű hangmodell 0,39 másodperc alatt kezd válaszolni
+
+**Eredeti bejelentés:** december 2.  
+**Friss szakmai visszhang:** december 3–4.  
+**Kategória:** multimodális MI, hangmodellek, valós idejű tolmácsolás  
+**Jelentőség:** 🔴 KIEMELT
+
+A Google bemutatta két új, valós idejű hangfeldolgozásra optimalizált mesterségesintelligencia-modelljét:
+
+- **Gemini 4 Live:** természetes hangalapú kommunikáció és összetett feladatok végrehajtása.
+- **Gemini 4 Live Translate:** valós idejű beszédfordítás és tolmácsolás.
+
+A fejlesztések célja, hogy az ember és a mesterséges intelligencia közötti kommunikáció sebessége egyre közelebb kerüljön a természetes emberi beszélgetések ritmusához.
+
+### A modellek fontosabb jellemzői
+
+| Mutató | Bejelentett eredmény |
+|---|---:|
+| Gemini 4 Live kezdeti válaszideje | 0,39 másodperc |
+| Sebességjavulás az előző generációhoz képest | Több mint háromszoros |
+| Élő fordítás által támogatott nyelvek | Több mint 70 |
+| Előre beállított hangok | Több mint 2000 |
+| Fordítás kezdeti várakozási ideje | Kevesebb mint 2 másodperc |
+| Tau Voice v2 benchmark | 79,6% |
+| Előző Gemini-generáció eredménye | 65,1% |
+
+**Forrás:**
+
+[Google – Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+
+A modellek fokozatosan elérhetővé válnak a Gemini alkalmazásban, a Google Translate-ben, a Google Meetben és a Gemini Live API-n keresztül.
+
+### Miért lényeges?
+
+A hangalapú mesterséges intelligencia fejlődésében a válaszidő az egyik legfontosabb felhasználói élményt meghatározó tényező.
+
+A gyorsabb modellek lehetővé tehetik:
+
+- Természetesebb MI-alapú ügyfélszolgálatok kialakítását.
+- Valós idejű nemzetközi üzleti kommunikációt.
+- Idegen nyelvű egyetemi előadások követését.
+- Hangvezérelt vállalati munkafolyamatokat.
+- Interaktív oktatási asszisztensek fejlesztését.
+- Intelligens viselhető eszközök alkalmazását.
+
+**Magyar vonatkozás:** különösen érdekes lehet a technológia használata a nemzetközi felsőoktatásban, a turizmusban, a vállalati kommunikációban és a nyelvoktatásban.
+
+**Fontos:** a teljesítményadatok a Google saját méréseiből származnak. A magyar nyelvű tolmácsolás konkrét minőségét és az egyes funkciók hazai elérhetőségét külön kell vizsgálni.
+
+---
+
+## 5. MiniMax M4: 2740 milliárd paraméteres kínai modell lép be a frontier-MI versenybe
+
+**Dátum:** december 3.  
+**Kategória:** nagy nyelvi modellek, kínai MI, multimodális rendszerek  
+**Jelentőség:** 🔴 KIEMELT
+
+A kínai MiniMax bemutatta M4 nevű új zászlóshajómodelljét, amelyet összetett programozási, következtetési és autonóm ügynökfeladatokra fejlesztettek.
+
+A rendszer Mixture-of-Experts architektúrát alkalmaz, vagyis egy adott token feldolgozásakor a teljes modellnek csak egy részét aktiválja.
+
+### A MiniMax M4 főbb technikai jellemzői
+
+| Tulajdonság | Bejelentett érték |
+|---|---:|
+| Teljes paraméterszám | 2740 milliárd |
+| Tokenenként aktív paraméterek | 66 milliárd |
+| Kontextusablak | 1 millió token |
+| Bemeneti modalitások | Szöveg és kép |
+| Eszközhasználat | Támogatott |
+| Fő alkalmazások | Programozás, következtetés, autonóm ügynökök |
+| Modellsúlyok | Közzétételüket későbbre ígérik |
+
+**Forrás:**
+
+[MiniMax – MiniMax M4, hivatalos GitHub-tároló és technikai dokumentáció](https://github.com/MiniMax-AI/MiniMax-M4/)
+
+A modell fejlesztése során különös figyelmet fordítottak a memóriahasználat optimalizálására és a különböző hardverplatformokon történő hatékony futtatásra.
+
+A MiniMax M4 már elérhető bizonyos API-szolgáltatókon keresztül, többek között a Vercel AI Gateway kínálatában.
+
+[Vercel – MiniMax M4 now available on AI Gateway](https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway)
+
+### Miért lényeges?
+
+A kínai MI-fejlesztők továbbra is jelentős versenyt teremtenek az amerikai és európai modellfejlesztők számára.
+
+A MiniMax M4 különösen érdekes abból a szempontból, hogy a rendkívül nagy teljes paraméterszámot az aktív számítási igény korlátozásával próbálja gazdaságosan működtetni.
+
+A modellversenyben egyre fontosabb lehet:
+
+- A különböző hardverplatformok támogatása.
+- A hosszú kontextusok hatékony feldolgozása.
+- A feladatonkénti számítási költség.
+- A modellek helyi telepíthetősége.
+- Az autonóm ügynökök teljesítménye.
+
+**Fontos:** az M4-et bejelentették, és API-n keresztül már hozzáférhető, de a fejlesztő hivatalos GitHub-tájékoztatása szerint a modellsúlyokat még nem tették közzé. Ezért jelenleg nem kezelhető már teljes körűen letölthető nyílt súlyú modellként.
+
+---
+
+## 6. Mistral Crashtral: másodpercek alatt szimulálhatja az MI a gépjárművek frontális ütközését
+
+**Dátum:** december 3.  
+**Kategória:** európai ipari MI, járműipar, mérnöki szimuláció  
+**Jelentőség:** 🔴 KIEMELT
+
+A francia Mistral AI bemutatta **Mistral Crash Dynamics**, röviden **Crashtral** nevű modelljét.
+
+A fejlesztés nem hagyományos nyelvi modell, hanem olyan fizikai alapmodell, amely a gépjárművek frontális ütközés során bekövetkező szerkezeti deformációját próbálja előre jelezni.
+
+A rendszer célja a hagyományos, jelentős számítási kapacitást igénylő mérnöki szimulációk kiegészítése és a tervezési folyamatok felgyorsítása.
+
+### A fejlesztés fontosabb jellemzői
+
+| Mutató | Bejelentett érték |
+|---|---|
+| Tanításhoz használt ütközési szimulációk | 40 000 |
+| Vizsgált járművek | 8 |
+| MI-alapú előrejelzés időigénye | Másodpercek |
+| Hagyományos szimuláció időigénye | Akár több óra |
+| Jelenlegi alkalmazási terület | Frontális ütközés |
+| Tervezett nyílt súlyú kiadás | 2027. január |
+
+A Mistral szerint a modell bizonyos vizsgálati körülmények között milliméteres nagyságrendű pontossággal képes előre jelezni a szerkezeti deformációkat.
+
+**Forrás:**
+
+[Mistral AI – Introducing Mistral Crash Dynamics](https://mistral.ai/news/mistral-crash-dynamics/)
+
+A Reuters beszámolója szerint a Stellantis már saját ütközési adatain vizsgálja a technológiát.
+
+A fejlesztők később az oldalirányú és hátsó ütközések szimulációjára is ki kívánják terjeszteni a rendszer képességeit.
+
+[Reuters / Euronext – Mistral unveils new AI model for car crash simulation](https://live.euronext.com/en/financial-news/mistral-unveils-new-ai-model-car-crash-simulation)
+
+### Miért lényeges?
+
+Ez az európai ipari mesterséges intelligencia egyik különösen érdekes fejlesztési iránya.
+
+Ha a mérnökök gyorsan megvizsgálhatják egy konstrukció számos változatát, akkor a részletes, nagy számításigényű szimulációkat és fizikai vizsgálatokat a legígéretesebb megoldásokra koncentrálhatják.
+
+Ez hosszabb távon csökkentheti a fejlesztési ciklusok idejét és költségét.
+
+**Magyar vonatkozás:** a hazai járműipar, mérnökképzés, gépészeti kutatás és ipari szimuláció szempontjából ez a nap egyik legfontosabb technológiai híre.
+
+**Fontos:** a Crashtral nem helyettesíti a fizikai törésteszteket, a részletes mérnöki ellenőrzéseket vagy a járműbiztonsági tanúsítást. Jelenleg előzetes hozzáférésben tesztelt fejlesztésről van szó.
+
+---
+
+## 7. OpenAI és Salesforce: a ChatGPT közvetlenül kapcsolódik a vállalati értékesítési és marketingfolyamatokhoz
+
+**Eredeti bejelentés:** december 2.  
+**Új vállalati közlemény:** december 3.  
+**Kategória:** vállalati MI, CRM, autonóm ügynökök, automatizáció  
+**Jelentőség:** 🔴 KIEMELT
+
+Az OpenAI és a Salesforce kibővítette stratégiai együttműködését.
+
+A **ChatGPTforce** néven bemutatott kezdeményezés célja, hogy a vállalatok értékesítési, marketing- és ügyfélkapcsolati munkafolyamatai közvetlenül elérhetők legyenek a ChatGPT felületéről.
+
+A felhasználók természetes nyelvű utasításokkal és akár hangvezérléssel is kezelhetnek Salesforce-adatokat, miközben a háttérben az eredeti vállalati hozzáférési szabályok és jóváhagyási folyamatok érvényesülnek.
+
+**Forrás:**
+
+[OpenAI – OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership/)
+
+### A bejelentett fejlesztések
+
+| Funkció | Elérhetőség |
+|---|---|
+| Kibővített Salesforce-csatlakozó a ChatGPT-ben | Béta |
+| Hangalapú CRM-műveletek | Támogatott az új integrációban |
+| Értékesítési és marketingmunkafolyamatok | Kibővített támogatás |
+| Tableau-csatlakozó | Elérhető |
+| MuleSoft MCP Bridge | Elérhető |
+| Hangalapú Slackbot | Tervezetten 2027 elején |
+| ChatGPT Enterprise és Codex | Salesforce-munkatársak számára történő kiterjesztés |
+
+A fejlesztés lehetővé teheti, hogy a vállalati munkatársak az egyes alkalmazások közötti folyamatos váltás helyett beszélgetésalapú felületen végezzék el feladataik jelentős részét.
+
+[Salesforce – Salesforce & OpenAI Introduce ChatGPTforce](https://www.salesforce.com/ap/news/press-releases/2026/12/03/ph-salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/?bc=OTH)
+
+### Miért lényeges?
+
+A vállalati mesterséges intelligencia következő szakaszában egyre fontosabbá válik az MI-rendszerek és a meglévő vállalatirányítási alkalmazások összekapcsolása.
+
+A chatbotok önálló használata helyett olyan integrált megoldások jelenhetnek meg, amelyek képesek a vállalati adatokat értelmezni és megfelelő felhatalmazás mellett műveleteket is végrehajtani.
+
+**A fő tanulság:** az MI gazdasági értéke egyre nagyobb részben a meglévő munkafolyamatokba történő integrációból származhat.
+
+**Fontos:** az elérhetőség előfizetéstől, vállalati beállításoktól és jogosultságoktól függ. Nem minden funkció érhető el automatikusan valamennyi ChatGPT- vagy Salesforce-felhasználó számára.
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 4.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#magyar-kutatás-közel-hárommillió-munkavállaló-feladatait-alakíthatja-át-a-mesterséges-intelligencia">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Munkaerőpiac</span></span>
+<span class="emi-ig-adat">2,92 millió</span>
+<span class="emi-ig-adat-cimke">munkavállaló feladatai érintettek (becslés)</span>
+<span class="emi-ig-tetel-cim">Magyar kutatás: közel hárommillió munkavállaló feladatait alakíthatja át az MI</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#több-mint-húsz-magyar-matematikus-munkájára-hivatkoznak-az-openai-mi-által-generált-matematikai-kéziratai">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Matematika</span></span>
+<span class="emi-ig-adat">20+</span>
+<span class="emi-ig-adat-cimke">magyar matematikus a Cited by AGI adatbázisban</span>
+<span class="emi-ig-tetel-cim">Magyar matematikusokra hivatkoznak az OpenAI MI-generált kéziratai</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#semmelweis-egyetem-közel-százmillió-forintos-támogatást-nyert-egy-mesterséges-intelligenciára-épülő-gyógyszerkutatási-projekt">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Gyógyszerkutatás</span></span>
+<span class="emi-ig-adat">99,9 M Ft</span>
+<span class="emi-ig-adat-cimke">a ProturbAI projekt támogatása</span>
+<span class="emi-ig-tetel-cim">Semmelweis Egyetem: támogatás egy MI-alapú gyógyszerkutatási projektnek</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#ppke-megjelent-az-algoritmusok-auditóriuma-2026-konferencia-részletes-szakmai-beszámolója">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Felsőoktatás</span></span>
+<span class="emi-ig-adat">nov. 25–26.</span>
+<span class="emi-ig-adat-cimke">az Algoritmusok Auditóriuma konferencia napjai</span>
+<span class="emi-ig-tetel-cim">PPKE: beszámoló az Algoritmusok Auditóriuma 2026 konferenciáról</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> A meglévő szakmai tudás MI-vel történő kiegészítése, a tudományos és ipari alkalmazások fejlesztése és a biztonságos MI-használat oktatása a fő feladat.</p>
+</figure>
+```
+
+A mai hazai blokk középpontjában a magyar munkaerőpiac átalakulása, a tudományos eredmények nemzetközi hasznosulása, az MI-alapú gyógyszerkutatás és a felsőoktatás áll.
+
+---
+
+## 1. Magyar kutatás: közel hárommillió munkavállaló feladatait alakíthatja át a mesterséges intelligencia
+
+**Friss hazai sajtóbeszámoló:** december 3.  
+**Kategória:** magyar munkaerőpiac, MI-kompetenciák, gazdasági versenyképesség  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+Az AI Budapest és a BeHive Consulting közös kutatása 462 magyarországi foglalkozást vizsgált meg abból a szempontból, hogy a mesterséges intelligencia milyen mértékben változtathatja meg a napi munkafeladatokat a következő két-három évben.
+
+A kutatás közel 4,7 millió magyar munkavállaló foglalkozási adatait fedi le.
+
+### A magyar munkaerőpiac becsült MI-kitettsége
+
+| Kategória | Érintett munkavállalók | Arány |
+|---|---:|---:|
+| Jelentősen átalakuló munkakörök | 414 000 fő | 9% |
+| Részben automatizálható feladatok | 2 510 000 fő | 54% |
+| Várhatóan kisebb változás | 1 750 000 fő | 37% |
+| Összes jelentősebben vagy részben érintett munkavállaló | 2 924 000 fő | 63% |
+
+**Forrás:**
+
+[Világgazdaság – Közel hárommillió magyar munkavállaló mindennapjait írhatja át az AI](https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/magyar-munkavallalo-ai-jelentos-atalakulas-felmeres)
+
+### A leginkább érintett, nagyobb létszámú magyar foglalkozások
+
+| Foglalkozás | Érintett létszám a kutatásban | MI-kitettségi pontszám |
+|---|---:|---:|
+| Általános irodai adminisztrátor | 60 845 | 8/10 |
+| Titkár | 31 266 | 8/10 |
+| Analitikus könyvelő | 24 547 | 8/10 |
+| Adó- és illetékhivatali ügyintéző | 24 436 | 8/10 |
+| Adatrögzítő, kódoló | 21 842 | 10/10 |
+| Szoftverfejlesztő | 21 039 | 9/10 |
+| Pénzügyi ügyintéző | 19 952 | 8/10 |
+| Informatikai rendszerelemző | 17 139 | 8/10 |
+
+A vizsgálat egyik fontos megállapítása, hogy létszám alapján az irodai, adminisztratív és ügyintézési munkakörök különösen erősen érintettek.
+
+[Business Online – Saját AI-asszisztenst építhetünk három este alatt – most bárki ingyen belevághat](https://bonline.hu/cikk/166992/)
+
+### Miért lényeges?
+
+Ez a kutatás konkrét magyar foglalkozásokhoz kapcsolja a mesterséges intelligencia várható munkaerőpiaci hatásait.
+
+A hazai képzési rendszerek számára az egyik legfontosabb következtetés, hogy nem kizárólag informatikusokat és MI-fejlesztőket kell képezni.
+
+Legalább ilyen fontos a már meglévő szakmai tudás mesterséges intelligenciával történő kiegészítése.
+
+Különösen nagy jelentősége lehet a könyvelők, ügyintézők, oktatók, jogászok, vezetők és gazdasági szakemberek gyakorlati MI-továbbképzésének.
+
+**Fontos módszertani korlát:** a kutatók a KSH foglalkoztatási adatait és a foglalkozási feladatleírásokat használták fel, utóbbiakat nagy nyelvi modell segítségével értékelték. A kitettségi pontszámok becslések, nem megfigyelt munkahelymegszűnések vagy statisztikailag igazolt foglalkoztatási előrejelzések.
+
+**A közel hárommilliós szám nem azt jelenti, hogy hárommillió magyar munkahely megszűnik.**
+
+---
+
+## 2. Több mint húsz magyar matematikus munkájára hivatkoznak az OpenAI MI által generált matematikai kéziratai
+
+**Eredeti HUN-REN-közlemény:** november 27.  
+**Friss MTI-alapú sajtóbeszámoló:** december 3.  
+**Kategória:** magyar tudományos MI, matematika, kutatási hatás  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A HUN-REN Magyar Kutatási Hálózat beszámolója szerint több mint húsz magyar matematikus szerepel a **Cited by AGI** nevű adatbázisban.
+
+A Will DePue, az OpenAI korábbi munkatársa által kezdeményezett adatbázis azokat a tudományos publikációkat gyűjti össze, amelyekre az OpenAI egyik még nem nyilvános modellje által előállított matematikai kéziratok hivatkoznak.
+
+### Az adatbázis fontosabb jellemzői
+
+| Mutató | Érték |
+|---|---:|
+| Feldolgozott matematikai kéziratok | 722 |
+| Azonosított tudományos szerzők | 9399 |
+| Összesített hivatkozások | 16 576 |
+| Azonosított magyar matematikusok | Több mint 20 |
+| Kollár János helyezése | 8. |
+
+Különösen figyelemre méltó Kollár János nemzetközi eredményeinek gyakori megjelenése az MI által létrehozott matematikai kéziratok hivatkozásjegyzékeiben.
+
+**Források:**
+
+[HUN-REN – Elismerés az AI nevében a matematikusoknak](https://hun-ren.hu/tudomanyos_hirek/elismeres-az-ai-neveben-a-matematikusoknak-110531)
+
+[Hungary Today / MTI – Hungarian Mathematicians Among Most Cited Researchers in OpenAI’s New Database](https://hungarytoday.hu/hungarian-mathematicians-among-most-cited-researchers-in-openais-new-database/)
+
+### Miért lényeges?
+
+A fejlemény új szempontot vet fel a tudományos kutatások hatásának mérésében.
+
+A hagyományos tudománymetriai rendszerek elsősorban az emberi kutatók publikációiban megjelenő hivatkozásokat vizsgálják.
+
+A fejlett mesterséges intelligencia térnyerésével azonban egyre érdekesebbé válik annak elemzése is, hogy az MI által támogatott kutatási eredmények milyen korábbi tudományos munkákra épülnek.
+
+Magyarország számára különösen fontos, hogy a hazai matematikai iskola nemzetközi eredményei ebben az új kutatási környezetben is megjelennek.
+
+**Fontos:** a Cited by AGI független kezdeményezés, nem az OpenAI hivatalos tudománymetriai rangsora. A hivatkozások gyakorisága nem bizonyítja automatikusan sem az MI által előállított matematikai eredmények helyességét, sem az adott kutatók teljes tudományos hatását.
+
+---
+
+## 3. Semmelweis Egyetem: közel százmillió forintos támogatást nyert egy mesterséges intelligenciára épülő gyógyszerkutatási projekt
+
+**Támogatási döntés:** november 24.  
+**Friss egyetemi közlemény:** december 3.  
+**Kategória:** magyar tudományos MI, gyógyszerkutatás, biotechnológia  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Semmelweis Egyetem 19 kutatási projektje összesen több mint 2,54 milliárd forintos támogatást nyert a Nemzeti Kutatási Kiválósági Program keretében.
+
+A támogatott fejlesztések között szerepel a **ProturbAI** nevű kutatási projekt, amely mesterséges intelligenciát és hálózati modellezési módszereket alkalmazna a gyógyszerek által kiváltott fehérjeaktivitás-változások előrejelzésére.
+
+A kutatást Ágg Bence Károly, a Farmakológiai és Farmakoterápiás Intézet munkatársa vezeti.
+
+### A kutatási program fontosabb adatai
+
+| Mutató | Érték |
+|---|---|
+| Semmelweis Egyetem támogatott projektjei | 19 |
+| Teljes egyetemi támogatás | 2,54 milliárd Ft |
+| ProturbAI projekt támogatása | 99 901 000 Ft |
+| Tervezett projektindulás | 2027. január 1. |
+| Lehetséges maximális futamidő | 4 év |
+
+A ProturbAI kutatás célja, hogy elősegítse a szívvédő terápiák fejlesztését a gyógyszerek biológiai hatásainak pontosabb megértésével.
+
+**Forrás:**
+
+[Semmelweis Egyetem – Több mint 2,5 milliárd forint kutatási támogatást nyert a Semmelweis Egyetem](https://semmelweis.hu/hirek/2026/12/03/tobb-mint-25-milliard-forint-kutatasi-tamogatast-nyert-a-semmelweis-egyetem/)
+
+### Miért lényeges?
+
+A projekt jól illeszkedik a mesterséges intelligenciával támogatott nemzetközi gyógyszerkutatás fejlődési irányaihoz.
+
+Magyarország számára különösen értékes lehet a hagyományosan erős gyógyszeripari és élettudományi kompetenciák összekapcsolása a korszerű adattudományi, matematikai és MI-módszerekkel.
+
+A támogatás emellett lehetőséget biztosíthat a fiatal kutatók és doktori hallgatók képzésére is.
+
+**Fontos:** új kutatási finanszírozásról van szó, nem már igazolt gyógyszerkutatási áttörésről. A 2,54 milliárd forint az egyetem valamennyi érintett nyertes projektjének összesített támogatása; nem kizárólag MI-kutatásra fordítható összeg.
+
+---
+
+## 4. PPKE: megjelent az Algoritmusok Auditóriuma 2026 konferencia részletes szakmai beszámolója
+
+**Rendezvény:** november 25–26.  
+**Új hivatalos egyetemi beszámoló:** december 3.  
+**Kategória:** magyar felsőoktatás, MI-pedagógia, tudományos integritás  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Pázmány Péter Katolikus Egyetem részletes összefoglalót tett közzé az **Algoritmusok Auditóriuma 2026 – Mesterséges intelligencia és a felsőoktatás** című kétnapos konferenciájáról.
+
+A rendezvény központi kérdése az volt, hogy a generatív mesterséges intelligencia miként alakítja át az egyetemi oktatást, a kutatást, a hallgatói teljesítmény értékelését és az emberi tudás szerepét.
+
+### A konferencián tárgyalt fontosabb témák
+
+| Terület | Vizsgált kérdés |
+|---|---|
+| Magyar nyelvi modellek | Nyelvi teljesítmény és humorértelmezés |
+| Agentic assessment | MI-ügynökökkel támogatott értékelés |
+| Proaktív oktatási asszisztensek | Valós idejű tanulástámogatás |
+| Szakdolgozatírás | Akadémiai integritás |
+| Robotika | Ember–gép együttműködés |
+| Pedagógiai módszertan | Generatív MI az egyetemi oktatásban |
+| Digitális egyenlőtlenségek | Az MI-hez való hozzáférés különbségei |
+
+A konferencián többek között magyar nyelvi modellek működéséről, MI-vel támogatott hallgatói értékelési kísérletekről és az irodalomelméleti oktatásban használható valós idejű asszisztensekről is beszámoltak.
+
+**Forrás:**
+
+[PPKE – Algoritmusok Auditóriuma 2026: Mesterséges intelligencia és a felsőoktatás, hivatalos szakmai beszámoló](https://ppke.hu/kiemelt/algoritmusok-auditoriuma-2026-mesterseges-intelligencia-es-a-felsooktatas-2)
+
+### Miért lényeges?
+
+A mesterséges intelligencia felsőoktatási alkalmazásának egyik legfontosabb kihívása már nem önmagában az eszközök használata, hanem az oktatás módszertani átalakítása.
+
+Az egyetemek számára egyre fontosabb kérdés, hogyan lehet az MI-t úgy beépíteni a tanulási és értékelési folyamatokba, hogy közben megmaradjon:
+
+- Az önálló hallgatói gondolkodás.
+- A kritikus forrásértékelés.
+- A tudományos integritás.
+- Az oktatók szakmai felelőssége.
+- A tényleges hallgatói kompetenciák mérhetősége.
+
+A konferencia különösen értékes abból a szempontból, hogy nem kizárólag informatikai, hanem pedagógiai, jogi, filozófiai és társadalomtudományi nézőpontból is vizsgálta a kérdést.
+
+**Fontos:** a konferencia korábban már szerepelt az összefoglalóban programelőzetesként. A mostani tétel új információja a december 3-án megjelent hivatalos beszámoló, amely már a ténylegesen megtartott előadásokat ismerteti.
+
+---
+
+# 📊 DECEMBER 4. LEGFONTOSABB MI-TRENDJEI
+
+## 1. A munkahelyek helyett egyre inkább a munkafeladatok átalakulására kell koncentrálni
+
+A Világgazdasági Fórum globális előrejelzése és az AI Budapest–BeHive Consulting magyar kutatása egyaránt arra utal, hogy a mesterséges intelligencia hatását nem elegendő kizárólag a létrejövő és megszűnő munkahelyek számával mérni.
+
+A legtöbb foglalkozás különböző típusú feladatokból áll.
+
+Ezek egy része automatizálható, más része MI-vel támogatható, bizonyos feladatok pedig továbbra is emberi szakértelmet és felelősséget igényelnek.
+
+| Hagyományos megközelítés | Feladatalapú megközelítés |
+|---|---|
+| Melyik munkakör szűnik meg? | Melyik feladat automatizálható? |
+| Melyik szakma marad meg? | Milyen kompetenciák értékelődnek fel? |
+| Hány munkavállaló érintett? | Milyen átképzés szükséges? |
+| Melyik MI-eszközt vezessük be? | Hogyan alakítsuk át a munkafolyamatot? |
+
+**Következtetés:** a magyar vállalatok és felsőoktatási intézmények számára a feladatalapú MI-kompetenciafejlesztés jelentős stratégiai lehetőséget kínálhat.
+
+---
+
+## 2. Az MI-tudomány fejlődésével a kriptográfiai biztonság is folyamatos alkalmazkodást igényel
+
+A nyolc technológiai vállalat közös nyilatkozata és a NIST új állásfoglalása azt mutatja, hogy a fejlett mesterséges intelligencia tudományos eredményei már a globális információbiztonsági stratégiákat is befolyásolhatják.
+
+Az intézmények számára felértékelődik a gyors technológiai alkalmazkodás képessége.
+
+**Következtetés:** a kriptográfiai infrastruktúra modernizációját nem egyszeri informatikai projektként, hanem hosszú távú szervezeti feladatként érdemes kezelni.
+
+---
+
+## 3. Az európai ipari MI a fizikai világ modellezésében teremthet jelentős versenyelőnyt
+
+A Mistral Crashtral bemutatása azt jelzi, hogy az MI fejlődése egyre inkább túlmutat a szöveg-, kép- és videógeneráláson.
+
+A fizikai alapmodellek hosszabb távon új lehetőségeket teremthetnek:
+
+- A járműtervezésben.
+- Az anyagtudományban.
+- Az energetikai szimulációkban.
+- A gyártási folyamatok optimalizálásában.
+- A mérnöki konstrukciók fejlesztésében.
+- A prediktív karbantartásban.
+
+Magyarország számára ezek a területek különösen fontosak lehetnek a meglévő járműipari, gépészeti és mérnöki kompetenciák miatt.
+
+---
+
+## 4. A természetes hangalapú kommunikáció az MI egyik alapvető kezelőfelületévé válhat
+
+A Gemini 4 Live modellek és az OpenAI–Salesforce együttműködés egyaránt azt mutatják, hogy a mesterséges intelligencia használata egyre kevésbé korlátozódik az írott utasításokra.
+
+A hangalapú rendszerek új lehetőségeket teremthetnek a digitális szolgáltatások hozzáférhetőségében, az ügyfélszolgálati folyamatokban és az oktatásban.
+
+**Következtetés:** a jövő MI-rendszereinek egyik fontos versenyelőnye lehet a természetes, többnyelvű és valós idejű kommunikáció.
+
+---
+
+## 5. A tudományos MI fejlődése új tudománymetriai kérdéseket teremt
+
+A Cited by AGI adatbázis és a magyar matematikusok szereplése arra utal, hogy a tudományos eredmények hatásának mérésében új megközelítések jelenhetnek meg.
+
+Érdekes kutatási kérdéssé válhat:
+
+- Milyen tudományos publikációkra támaszkodnak a fejlett MI-modellek?
+- Mennyire pontosak a generált hivatkozások?
+- Hogyan ellenőrizhetők az MI által előállított bizonyítások?
+- Hogyan mérhető az emberi kutatók hozzájárulása?
+- Hogyan biztosítható az eredeti tudományos teljesítmény megfelelő elismerése?
+
+**Következtetés:** az MI-vel támogatott tudományos kutatásban a források ellenőrizhetősége és a szellemi hozzájárulások dokumentálása egyre fontosabbá válhat.
+
+---
+
+## 6. Az autonóm vállalati ügynökök fejlődését az integráció és a jogosultságkezelés határozhatja meg
+
+Az OpenAI és a Salesforce együttműködése jól példázza, hogy az MI-modellek önmagukban csak korlátozott üzleti értéket teremthetnek, ha nem férnek hozzá a feladat elvégzéséhez szükséges megfelelő vállalati információkhoz.
+
+Az autonóm rendszerek sikeres bevezetéséhez ezért szükség van:
+
+- Megbízható vállalati adatforrásokra.
+- Egyértelmű hozzáférési jogosultságokra.
+- Emberi jóváhagyási mechanizmusokra.
+- Naplózható és ellenőrizhető műveletekre.
+- Megfelelő adatvédelmi szabályokra.
+- Mérhető üzleti eredményekre.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | December 4. kiemelt fejleménye |
+|---|---|
+| Kriptográfia | Nyolc technológiai óriás közös fellépése és új NIST-állásfoglalás |
+| Globális munkaerőpiac | WEF: 89 milliós nettó foglalkoztatásbővülés lehetősége 2032-ig |
+| Európai MI-szabályozás | Előzetes bizottsági megállapítás a Meta csaló hirdetéseivel kapcsolatban |
+| Valós idejű hangalapú MI | Gemini 4 Live és Live Translate |
+| Kínai frontier-MI | MiniMax M4, 2740 milliárd paraméter |
+| Európai ipari MI | Mistral Crashtral ütközési szimuláció |
+| Vállalati automatizáció | OpenAI–Salesforce ChatGPTforce együttműködés |
+| Magyar munkaerőpiac | Közel hárommillió munkavállaló becsült MI-kitettsége |
+| Magyar matematika | Több mint húsz kutató a Cited by AGI adatbázisban |
+| Magyar gyógyszerkutatás | Semmelweis ProturbAI projekt, közel 100 millió Ft támogatás |
+| Magyar felsőoktatás | PPKE: Algoritmusok Auditóriuma konferenciabeszámoló |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG SZÁMÁRA
+
+## 1. A magyar MI-képzési rendszernek a meglévő szakemberek átképzésére is koncentrálnia kell
+
+A közel hárommillió magyar munkavállalót érintő becsült feladatátalakulás arra utal, hogy az új informatikai és mesterségesintelligencia-képzések mellett jelentős igény lehet a már dolgozó szakemberek továbbképzésére.
+
+Különösen fontos lehet a gyakorlati, rövidebb képzési programok kialakítása, amelyek az adott szakterület tényleges munkafolyamataira épülnek.
+
+---
+
+## 2. Az egyetemi MI-oktatásban külön kompetenciaként érdemes kezelni az autonóm rendszerek használatát
+
+A korszerű MI-jártasságnak egyre inkább ki kell terjednie:
+
+- Az összetett feladatok megfelelő meghatározására.
+- Az MI-ügynökök koordinálására.
+- A vállalati és tudományos adatforrások kezelésére.
+- Az MI által előállított eredmények ellenőrzésére.
+- A munkafolyamatok automatizálására.
+- Az emberi döntési felelősség megőrzésére.
+
+A hagyományos promptolási ismeretek fontosak maradnak, de önmagukban egyre kevésbé lesznek elegendők.
+
+---
+
+## 3. A magyar ipari és tudományos MI-fejlesztésekben jelentős nemzetközi lehetőségek rejlenek
+
+A Mistral Crashtral és a Semmelweis Egyetem ProturbAI projektje két eltérő alkalmazási területen mutatja be az MI és a magas szintű szaktudás összekapcsolásának lehetőségeit.
+
+Magyarország számára különösen ígéretes lehet:
+
+- A gyógyszerkutatás és biotechnológia.
+- A járműipari mérnöki szimuláció.
+- Az intelligens gyártási rendszerek.
+- A matematikai modellezés.
+- Az egészségügyi adattudomány.
+- Az ipari folyamatautomatizálás.
+
+---
+
+## 4. A magyar intézményeknek fel kell készülniük az MI-biztonsági követelmények változására
+
+A NIST kriptográfiai állásfoglalása és az Európai Bizottság Meta-vizsgálata egyaránt arra utal, hogy az MI fejlődése új technológiai és szervezeti biztonsági követelményeket teremt.
+
+A hazai szervezetek számára indokolt lehet a kriptográfiai infrastruktúra, az adatvédelmi szabályok, a beszállítói kockázatok és a munkavállalói MI-használati kompetenciák rendszeres felülvizsgálata.
+
+---
+
+## 5. A magyar nyelvű és többnyelvű MI-alkalmazások fejlesztése továbbra is stratégiai lehetőség
+
+A Gemini új hangmodelljei és a PPKE konferenciáján ismertetett magyar nyelvmodell-kutatások egyaránt rámutatnak a nyelvi képességek jelentőségére.
+
+A hazai felsőoktatás és kutatás számára értékes fejlesztési irány lehet a magyar nyelvű MI-rendszerek teljesítményének mérése, a szaknyelvi adatbázisok kialakítása és a többnyelvű oktatási asszisztensek fejlesztése.
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A kiadás elsősorban december 2–4. között közzétett információkra épül.
+- A nemzetközi híreknél az eredeti hatósági, vállalati, egyetemi és kutatási közleményeket részesítettem előnyben.
+- Az előző napi összefoglalóban már tárgyalt kriptográfiai témát a NIST új, december 3-i állásfoglalása miatt aktualizáltam.
+- A Világgazdasági Fórum foglalkoztatási adatai munkáltatói várakozásokon alapuló előrejelzések.
+- A Meta ügyében előzetes hatósági megállapítás született, nem végleges határozat.
+- A Google és a MiniMax technológiai teljesítményállításai fejlesztői adatok.
+- A MiniMax M4 modellsúlyai a hivatalos GitHub-tájékoztatás szerint még nem hozzáférhetők.
+- A Mistral Crashtral technológiája nem helyettesíti a hagyományos mérnöki és fizikai biztonsági vizsgálatokat.
+- A Salesforce-integráció egyes funkcióinak elérhetősége előfizetéshez és vállalati jogosultságokhoz kötött.
+- A magyar munkaerőpiaci kutatás becsült feladatkitettséget vizsgál, nem tényleges munkahelymegszűnéseket.
+- A magyar matematikusokkal kapcsolatos eredeti HUN-REN-közlemény november 27-i. A december 3-i új sajtóbeszámoló miatt szerepeltettem.
+- A HUN-REN magyar nyelvű közleményének kereshető kivonata elérhető volt, de a teljes oldal közvetlen megnyitása nem sikerült. Az adatokat MTI-alapú beszámolóval is összevetettem.
+- A Semmelweis Egyetem támogatási döntése november 24-i, a részletes egyetemi közlemény december 3-án jelent meg.
+- A PPKE konferenciáját a frissen megjelent hivatalos beszámoló alapján ismertettem.
+- A hazai blokkban a friss sajtóbeszámolók mellett korábbi események új intézményi közleményei is szerepelnek.
+- A stratégiai következtetések saját szakmai értékelések, nem új kormányzati vagy intézményi bejelentések.
+
+---
+
+**Napi összegzés – 2026. december 4.: A mesterséges intelligencia fejlődése egyre közvetlenebbül alakítja át a munkaerőpiacot, a tudományos kutatást, az ipari tervezést és a vállalati munkafolyamatokat. A mai magyar hírek közül különösen fontos a közel hárommillió munkavállaló becsült MI-kitettségét feltáró kutatás. Magyarország számára a következő évek egyik meghatározó feladata a meglévő szakmai tudás mesterséges intelligenciával történő kiegészítése, a tudományos és ipari alkalmazások fejlesztése, valamint a biztonságos és ellenőrizhető MI-használat széles körű oktatása lehet.**

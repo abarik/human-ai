@@ -1,0 +1,152 @@
+---
+title: "MI és pszichológia – 2026. dec. 7-13."
+author: "OpenAI - ChatGpt"
+date: "2026-12-14"
+temak: ["Randomizált vizsgálat: a célzott MI-segítség csökkentette az olvasás kognitív terhét", "A hálózati módszer pontosabban térképezte fel az MI által generált pszichológiai tesztkérdések szerkezetét", "Ugyanazt az orvosi jelentést kevésbé megbízhatónak ítélték, ha MI-eredetűnek mondták"]
+---
+
+**Vizsgált időszak:** 2026. december 7–13.
+
+> A válogatás az adott héten elsőként online megjelent forrásokra épül. A decemberi lapszámokba sorolt, de korábban online publikált cikkeket nem vettem fel ismét.
+
+## Nemzetközi hírek
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 7–13.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">5 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#randomizált-vizsgálat-a-célzott-mi-segítség-csökkentette-az-olvasás-kognitív-terhét">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Tanulás</span></span>
+<span class="emi-ig-adat">92 hallgató</span>
+<span class="emi-ig-adat-cimke">nyolchetes randomizált vizsgálatban</span>
+<span class="emi-ig-tetel-cim">Randomizált vizsgálat: a célzott MI-segítség csökkentette az olvasás kognitív terhét</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#a-hálózati-módszer-pontosabban-térképezte-fel-az-mi-által-generált-pszichológiai-tesztkérdések-szerkezetét">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Pszichometria</span></span>
+<span class="emi-ig-adat">97,6–100%</span>
+<span class="emi-ig-adat-cimke">helyesen visszaállított szerkezet (gráfelemzés)</span>
+<span class="emi-ig-tetel-cim">A hálózati módszer pontosabban térképezte fel az MI-generált tesztkérdéseket</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#ugyanazt-az-orvosi-jelentést-kevésbé-megbízhatónak-ítélték-ha-mi-eredetűnek-mondták">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Bizalom</span></span>
+<span class="emi-ig-adat">2480</span>
+<span class="emi-ig-adat-cimke">értékelés orvosi jelentésekről, 126 hallgatótól</span>
+<span class="emi-ig-tetel-cim">Ugyanazt az orvosi jelentést kevésbé megbízhatónak ítélték, ha MI-eredetűnek mondták</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#az-emberek-akkor-is-követhetik-az-mi-hazugságértékelését-ha-azt-megbízhatatlannak-tartják">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Döntéshozatal</span></span>
+<span class="emi-ig-adat">4 kísérlet</span>
+<span class="emi-ig-adat-cimke">az MI-javaslat bizalmatlanság mellett is hatott</span>
+<span class="emi-ig-tetel-cim">Az emberek akkor is követhetik az MI hazugságértékelését, ha nem bíznak benne</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#pszichiátriai-biztonsági-minimumot-javasolnak-az-általános-célú-chatbotokhoz">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Chatbot-biztonság</span></span>
+<span class="emi-ig-adat">10 feltétel</span>
+<span class="emi-ig-adat-cimke">pszichiátriai biztonsági minimum javaslata</span>
+<span class="emi-ig-tetel-cim">Pszichiátriai biztonsági minimumot javasolnak az általános célú chatbotokhoz</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI pszichológiai hatása erősen függ a használat módjától: szűk tanulási segítségként csökkentheti a terhelést, szakmai ítéletek mellett viszont torzíthatja a döntést.</p>
+</figure>
+```
+
+### 1. Randomizált vizsgálat: a célzott MI-segítség csökkentette az olvasás kognitív terhét
+
+**Típus:** lektorált, randomizált kontrollált vizsgálat  
+**Megjelenés:** 2026. december 12., *Journal of Computers in Education*
+
+A nyolchetes vizsgálatban 92, angolul tanuló kambodzsai egyetemistát osztottak generatív-MI-t használó, aktív kontroll- és szokásos oktatási csoportba. A statisztikai szövegekbe ágyazott GPT-4o-alapú chatbot csak a hallgató által kijelölt részleteket magyarázta, egyszerűsítette vagy egészítette ki példákkal. Az MI-csoport jobb szövegértési eredményt ért el; a hatást az idegen, felesleges kognitív terhelés csökkenése közvetítette. A szókincstesztben nem találtak szignifikáns csoportkülönbséget.
+
+**Miért fontos?** Az eredmény arra utal, hogy a generatív MI akkor segítheti a tanulást, ha az eredeti szöveghez kötött, igény szerint elérhető „mikrotámogatásként” működik, nem pedig elvégzi a tanuló helyett a feladatot. A teljes szöveg összefoglalására irányuló kérések a kurzus végére eltűntek, miközben a fogalommagyarázat és a megértés ellenőrzése gyakoribbá vált.
+
+**Korlátok:** Egyetlen, rövid, önkéntesen választott egyetemi kurzust vizsgáltak; a tartós tanulási és túlzott ráhagyatkozási hatások ismeretlenek. Csak az MI-csoport vett részt a kötelező MI-etikai bevezetőn, ezért annak hatása nem választható el teljesen a chatbotétól. A kognitív terhelést önbeszámolóval mérték.
+
+[Az eredeti tanulmány](https://doi.org/10.1007/s40692-026-00415-z)
+
+---
+
+### 2. A hálózati módszer pontosabban térképezte fel az MI által generált pszichológiai tesztkérdések szerkezetét
+
+**Típus:** lektorált eredeti módszertani tanulmány  
+**Megjelenés:** 2026. december 12., *Communications Psychology*
+
+A kutatók három nyelvi modellel — Claude Sonnet 4.6, GPT-4o és GPT-5.4 — személyiségteszt-tételeket generáltak, majd két beágyazási modellel elemezték azok szemantikai szerkezetét. A pszichometriában gyakori főkomponens-elemzés jelentősen túlbecsülte a dimenziók számát. Az exploratív gráfelemzés ezzel szemben a szimulációk 97,6–100%-ában helyesen állította helyre a létrehozáskor meghatározott struktúrát. A mintázat egy létező, emberi válaszadatokkal validált skizotípia-skálán is megismétlődött.
+
+**Miért fontos?** Az MI gyorsan előállíthat nagy teszttétel-készleteket, de ezekben sok lehet a tartalmilag ismétlődő vagy instabil kérdés. A rosszul választott előzetes elemzési módszer hibás pszichológiai konstrukciókhoz és gyenge mérőeszközökhöz vezethet még az emberi adatgyűjtés előtt.
+
+**Korlátok:** A vizsgálat három LLM-re, két beágyazási modellre, személyiségkonstrukciókra és előre meghatározott dimenziószámra korlátozódott. A szemantikai szerkezet helyes felismerése nem helyettesíti a kérdések emberi mintán végzett pszichometriai, kulturális és klinikai validálását.
+
+[Az eredeti tanulmány](https://doi.org/10.1038/s44271-026-00559-9)
+
+---
+
+### 3. Ugyanazt az orvosi jelentést kevésbé megbízhatónak ítélték, ha MI-eredetűnek mondták
+
+**Típus:** lektorált, kontrollált online kísérlet  
+**Megjelenés:** 2026. december 11., *npj Digital Medicine*
+
+A kéthelyszínes kísérletben 126 egészségügyi és más szakokon tanuló egyetemista 2480 értékelést adott orvosok által írt jelentésekre. A résztvevők egyik fele valós tájékoztatást kapott a szerzőségről, a másiknak azt mondták, hogy a szövegeket LLM készítette. Az állítólag MI által írt jelentéseket mérsékelten, de szignifikánsan kevésbé megbízhatónak ítélték. Az empátia megítélésében nem volt különbség, az érthetőségre vonatkozó eredmény pedig nem volt egyértelmű. Az egészségügyi képzés nem csökkentette kimutathatóan a torzítást.
+
+**Miért fontos?** Az MI-címke önmagában befolyásolhatja egy szakmai szöveg elfogadását, függetlenül annak tényleges tartalmától vagy szerzőjétől. Ez megnehezítheti az MI-vel támogatott dokumentáció bevezetését, ugyanakkor arra is figyelmeztet, hogy az átláthatóságot megfelelő magyarázattal és minőségbiztosítással kell kiegészíteni.
+
+**Korlátok:** A résztvevők hallgatók, nem gyakorló klinikusok vagy betegek voltak. Az „MI által írt” címke megtévesztésen alapult, a jelentéseket pedig németről angolra kellett fordítani. A szakértelem szerinti alcsoportok kicsik voltak, így kisebb különbségek rejtve maradhattak.
+
+[Az eredeti tanulmány](https://doi.org/10.1038/s41746-026-03599-x)
+
+---
+
+### 4. Az emberek akkor is követhetik az MI hazugságértékelését, ha azt megbízhatatlannak tartják
+
+**Típus:** lektorált, négy kísérletből álló eredeti tanulmány  
+**Megjelenés:** 2026. december 9., *Legal and Criminological Psychology*
+
+A résztvevők videófelvételek szereplőiről döntötték el, hogy igazat mondanak-e. Egyes felvételek mellett egy állítólagos laikus, rendőr vagy MI előzetes értékelése is megjelent. A külső ítélet rendszeresen eltolta a résztvevők válaszát saját irányába; az emberi forrás hatása erősebb volt, de az MI értékelése is befolyásolta a döntést. Ez annak ellenére történt, hogy a résztvevők kevéssé bíztak az MI-alapú hazugságfelismerésben, és többségük önállónak hitte a döntését.
+
+**Miért fontos?** A deklarált bizalmatlanság nem feltétlenül véd az automatizált javaslatokhoz való tudattalan igazodástól. Ez különösen lényeges rendészeti, munkaügyi vagy klinikai környezetben, ahol egy bizonytalan MI-jelzés komoly következményekkel járhat.
+
+**Korlátok:** Laboratóriumi videóértékelési feladatról van szó, nem valós kihallgatásról vagy klinikai interjúról. A résztvevők nem egy tényleges hazugságfelismerő rendszer teljesítményét látták, hanem előre megadott, állítólagos külső ítéleteket.
+
+[Az eredeti tanulmány](https://doi.org/10.1111/lcrp.70077)
+
+---
+
+### 5. „Pszichiátriai biztonsági minimumot” javasolnak az általános célú chatbotokhoz
+
+**Típus:** lektorált elméleti és szabályozási keretrendszer  
+**Megjelenés:** 2026. december 12., *AI and Ethics*
+
+A tanulmány szerint a szolgáltatók felelősségét nemcsak a chatbot hivatalosan megjelölt célja, hanem az előre látható használat alapján is meg kell határozni. Az általános chatbotokat ugyanis érzelmi támogatásra, öndiagnózisra, gyógyszeres kérdésekre és öngyilkossági közlésekre is használják. A szerző tíz, egymással nem helyettesíthető követelményt javasol, amelyek kiterjednek a klinikai határokra, az akut kockázat kezelésére, a kapcsolati függőségre, az érzékeny közlések védelmére és a feltárt biztonsági hibák kijavítására.
+
+**Miért fontos?** A javaslat az „általános célú termék” megjelölés mögötti szabályozási kiskaput próbálja bezárni. Egy olyan rendszer, amely tartós, érzelmileg reagáló párbeszédre képes, előre láthatóan mentálhigiénés szerepbe kerülhet akkor is, ha nem terápiás eszközként hirdetik.
+
+**Korlátok:** Ez koncepcionális keretrendszer, nem empirikusan validált biztonsági protokoll. A tíz feltétel, az auditmutatók és a kiadási kritériumok tényleges hatását még valós rendszereken, különböző nyelveken és kulturális környezetekben kell tesztelni.
+
+[Az eredeti tanulmány](https://doi.org/10.1007/s43681-026-01578-2)
+
+## Magyar vonatkozású hírek
+
+### ELTE-konferencia az MI által generált tartalmak és a bizalom kapcsolatáról
+
+**Típus:** intézményi szakmai esemény, nem új kutatási publikáció  
+**Időpont:** 2026. december 11., ELTE Bölcsészettudományi Kar
+
+A SemioSyS hallgatói konferencia a bizalom és gyanakvás kulturális, médiatudományi és technológiai összefüggéseit vizsgálta. A program az MI által generált szövegek és mémek megítélésére is kiterjedt, elméleti, empirikus és interdiszciplináris hallgatói előadásokkal. A szervezők a bemutatott munkákból később lektorált tanulmánykötetet terveznek.
+
+**Miért fontos?** Az MI-tartalmak hitelességének megítélése a társas megismerés, a bizalom és a médiaészlelés pszichológiájához is kapcsolódik. Az esemény fórumot biztosított e kérdések magyar egyetemi vizsgálatához.
+
+**Korlátok:** Az eseményoldal nem közöl részletes módszereket vagy eredményeket, a tervezett kötet pedig még nem jelent meg. A konferencia ezért szakmai fejleményként, nem ellenőrzött kutatási bizonyítékként értelmezhető.
+
+[Az ELTE eseményoldala](https://elte.hu/semiosys-2026-hallgatoi-konferencia)
+
+### Kutatási helyzetkép
+
+A vizsgált héten nem találtam olyan új, ellenőrizhető magyar lektorált tanulmányt vagy preprintet, amely 2026. december 7–13. között jelent volna meg, és közvetlenül az MI és a pszichológia kapcsolódási területével foglalkozna. A korábbi hetekben közölt magyar munkákat nem ismételtem meg.
+
+## Rövid összkép
+
+A hét eredményei azt mutatják, hogy az MI pszichológiai hatása erősen függ a használat módjától. Szűken behatárolt tanulási segítségként csökkentheti a kognitív terhelést, de szakmai ítéletek mellé helyezve akkor is torzíthatja a döntést, ha a felhasználó állítása szerint nem bízik benne. A pszichológiai mérőeszközök MI-alapú fejlesztésénél pedig már az adatgyűjtés előtti elemzési választások is meghatározhatják, milyen konstrukciókat vélünk felfedezni.

@@ -1,0 +1,945 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. december 11."
+author: "OpenAI - ChatGpt"
+date: "2026-12-11"
+temak: ["Anthropic: növekedtek a fejlett mesterséges intelligenciából eredő katasztrofális kockázatok", "Claude Duet: több mint 150 országban válik elérhetővé az Anthropic proaktív munkaügynöke", "OpenAI: részletesen bemutatták a ChatGPT és a Codex energia- és vízfogyasztását"]
+---
+
+**Hírlezárás:** 2026. december 11., 09:14 (CET)  
+**Vizsgált időszak:** elsősorban 2026. december 10–11., néhány fontos december 9-i fejleménnyel kiegészítve.  
+**Tartalom:** 7 nemzetközi hír és 4 magyar vonatkozás.  
+**Kiemelt témák:** autonóm MI-ügynökök, szuperintelligencia-kockázatok, energiafogyasztás, tudományos MI, gyógyszerkutatás, vállalati modellfinomhangolás, kínai MI-piac, magyar technológiai innováció és munkaerőpiac.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A mai MI-hírek középpontjában az autonóm rendszerek gyorsuló fejlődése, a mesterséges intelligencia tudományos és gazdasági hasznosítása, valamint a technológia biztonsági és környezeti következményei állnak.
+
+**A nap legfontosabb fejleményei:**
+
+- Az Anthropic újraértékelte a fejlett MI-rendszerek katasztrofális kockázatait. Az automatizált MI-kutatásból eredő kockázatot már bizonytalannak minősíti.
+- A Claude Duet személyes munkaügynök kilépett a kutatási előzetes szakaszból, és több mint 150 országban vált várólista nélkül elérhetővé. Magyarországra egyelőre nem terjed ki a bevezetés.
+- Az OpenAI részletes adatokat közölt a ChatGPT és a Codex lekérdezéseinek energia- és vízfogyasztásáról.
+- A Google DeepMind AlphaFold Kinome rendszere több mint 150 millió molekuláris jelátviteli előrejelzést tett hozzáférhetővé a tudományos közösség számára.
+- A Palantir és a Thinking Machines Lab együttműködésével a vállalatok saját működési adataikon finomhangolt MI-modelleket hozhatnak létre, amelyek súlyai saját tulajdonukban maradhatnak.
+- A Reuters szerint a kínai DeepSeek 250 milliárd dolláros vállalatértékelés mellett készíthet elő tőzsdei bevezetést.
+- Az Associated Press értesülése szerint legalább 17 amerikai tagállam munkanélküliségi ellátórendszerét érintették MI-vel összefüggésbe hozott kibertámadások.
+- A magyar E-Group kínai leányvállalata nemzetközi innovációs díjat kapott MI-alapú filmes gyártási és minőségellenőrzési rendszeréért.
+- Magyar vállalatvezetők konkrét példákat ismertettek az MI-ügynökökre épülő szervezeti átalakulásokról.
+- A BME-n ma a generatív mesterséges intelligencia szakképzési alkalmazásáról rendeznek oktatói workshopot.
+
+**A nap fő üzenete:** a mesterséges intelligencia értékét egyre kevésbé önmagában a modell teljesítménye, hanem annak szakterületi integrációja, ellenőrizhetősége, erőforrásigénye és tényleges gazdasági hasznosítása határozza meg.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 11.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#anthropic-növekedtek-a-fejlett-mesterséges-intelligenciából-eredő-katasztrofális-kockázatok">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">MI-biztonság</span></span>
+<span class="emi-ig-adat">4 / 5</span>
+<span class="emi-ig-adat-cimke">teljesített cél a biztonsági fejlesztési programból</span>
+<span class="emi-ig-tetel-cim">Anthropic: növekedtek a fejlett MI katasztrofális kockázatai</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#claude-duet-több-mint-150-országban-válik-elérhetővé-az-anthropic-proaktív-munkaügynöke">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">MI-ügynökök</span></span>
+<span class="emi-ig-adat">150+</span>
+<span class="emi-ig-adat-cimke">ország, ahol várólista nélkül elérhető</span>
+<span class="emi-ig-tetel-cim">Claude Duet: több mint 150 országban elérhető a proaktív munkaügynök</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#openai-részletesen-bemutatták-a-chatgpt-és-a-codex-energia--és-vízfogyasztását">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Fenntartható MI</span></span>
+<span class="emi-ig-adat">0,33 Wh</span>
+<span class="emi-ig-adat-cimke">medián villamosenergia-fogyasztás lekérdezésenként</span>
+<span class="emi-ig-tetel-cim">OpenAI: a ChatGPT és a Codex energia- és vízfogyasztása</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#google-deepmind-az-alphafold-kinome-feltérképezheti-a-sejtek-belső-kommunikációs-hálózatát">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Tudományos MI</span></span>
+<span class="emi-ig-adat">150 millió+</span>
+<span class="emi-ig-adat-cimke">molekuláris jelátviteli előrejelzés</span>
+<span class="emi-ig-tetel-cim">Google DeepMind: AlphaFold Kinome a sejtek kommunikációs hálózatáról</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#palantir-és-thinking-machines-lab-saját-tulajdonú-vállalati-adatokon-finomhangolt-mi-modellek-létrehozását-támogatják">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Vállalati MI</span></span>
+<span class="emi-ig-adat">Inkling 2</span>
+<span class="emi-ig-adat-cimke">nyílt súlyú modellek a Palantir AIP-ben</span>
+<span class="emi-ig-tetel-cim">Palantir és Thinking Machines: saját, finomhangolt vállalati modellek</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#reuters-a-deepseek-250-milliárd-dolláros-vállalatértékelés-mellett-készíthet-elő-tőzsdei-bevezetést">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Kínai MI</span></span>
+<span class="emi-ig-adat">250 Mrd USD</span>
+<span class="emi-ig-adat-cimke">a DeepSeek lehetséges tőzsdei értékelése</span>
+<span class="emi-ig-tetel-cim">Reuters: a DeepSeek tőzsdei bevezetést készíthet elő</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#egyesült-államok-legalább-17-tagállam-munkanélküliségi-ellátórendszerét-érinthették-mi-vel-támogatott-kibertámadások">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">Kiberbiztonság</span></span>
+<span class="emi-ig-adat">17+</span>
+<span class="emi-ig-adat-cimke">érintett amerikai tagállam</span>
+<span class="emi-ig-tetel-cim">USA: MI-vel támogatott támadások a munkanélküli-ellátó rendszerek ellen</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI értékét egyre inkább a szakterületi integráció, az ellenőrizhetőség, az erőforrásigény és a tényleges gazdasági hasznosítás határozza meg.</p>
+</figure>
+```
+
+## 1. Anthropic: növekedtek a fejlett mesterséges intelligenciából eredő katasztrofális kockázatok
+
+**Dátum:** 2026. december 10.  
+**Kategória:** frontier-MI, alignment, automatizált MI-kutatás, technológiai biztonság  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Anthropic közzétette augusztusi kockázatértékelési jelentésének két fontos aktualizálását.
+
+A vállalat új belső modelljeinek képességei alapján felülvizsgálta az emberi céloktól eltérő modellviselkedésből, valamint a mesterséges intelligencia által felgyorsított MI-kutatásból eredő kockázatokat.
+
+### A kockázatértékelés változása
+
+| Kockázati terület | Augusztusi értékelés | Decemberi értékelés |
+|---|---|---|
+| Emberi céloktól eltérő modellviselkedés | Alacsony | Továbbra is alacsony, de növekedett |
+| Automatizált MI-kutatás és fejlesztés | Alacsony | Bizonytalan |
+| Az értékelések megbízhatósága | Korábbi képességszintekre épült | Csökkenő bizonyosság |
+
+A vállalat szerint a jelenlegi legerősebb belső kutatási modellje lényegesen fejlettebb az augusztusban értékelt rendszereknél.
+
+Ez megnehezíti annak megbízható megállapítását, hogy a korábban alkalmazott biztonsági intézkedések elegendőek-e a következő modellgenerációkhoz.
+
+Az Anthropic az automatizált MI-kutatással kapcsolatos biztonsági fejlesztési program öt célkitűzéséből négyet teljesített, az alignmenthez kapcsolódó cél azonban még nem teljesült.
+
+A vállalat a fejlett modellsúlyok esetleges eltulajdonításából eredő kockázatokat is egyre jelentősebbnek tartja.
+
+**Források:**
+
+[Anthropic – Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
+
+[Anthropic – Responsible Scaling Policy, hivatalos kockázatkezelési dokumentáció](https://www.anthropic.com/responsible-scaling-policy)
+
+### Miért lényeges?
+
+Az MI-kutatás mesterséges intelligenciával történő felgyorsítása olyan visszacsatolási folyamatot eredményezhet, amelyben a fejlettebb rendszerek hozzájárulnak a következő generációk gyorsabb létrehozásához.
+
+Ha a technológiai képességek gyorsabban fejlődnek, mint az ellenőrzési módszerek, akkor a jelenlegi biztonsági értékelési rendszerek elégtelenné válhatnak.
+
+A magyar kutatóintézetek számára ezért különösen fontos lehet a formális ellenőrzés, az MI-alignment, az értelmezhetőség és a modellbiztonság kutatása.
+
+**Fontos:** az Anthropic nem minősítette magasnak a katasztrofális kockázatot. Az automatizált MI-kutatás esetében a bizonytalan besorolás azt jelzi, hogy a rendelkezésre álló bizonyítékokból már nehezebb megbízható következtetést levonni. Ez nem bizonyíték egy már bekövetkezett kontrollvesztésre vagy általános szuperintelligencia létrejöttére.
+
+---
+
+## 2. Claude Duet: több mint 150 országban válik elérhetővé az Anthropic proaktív munkaügynöke
+
+**Dátum:** december 10.  
+**Kategória:** autonóm MI-ügynökök, személyes asszisztensek, vállalati automatizáció  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Anthropic bejelentette, hogy a Claude Duet kilépett a kutatási előzetes szakaszból, és a támogatott országokban megszűnt a szolgáltatás várólistája.
+
+A Claude Duet olyan proaktív mesterségesintelligencia-ügynök, amely a felhasználó által engedélyezett alkalmazásokhoz kapcsolódva folyamatosan követhet feladatokat, és bizonyos munkafolyamatokat külön utasítás nélkül is előkészíthet.
+
+### A rendszer fontosabb képességei
+
+- Elektronikus levelek és naptárak figyelése.
+- Megbeszélések előkészítése.
+- Dokumentumok és prezentációk összeállítása.
+- Feladatok és vállalások követése.
+- Korábban megkezdett munkafolyamatok folytatása.
+- Külső alkalmazásokkal történő együttműködés.
+- Fontosabb műveletek felhasználói jóváhagyásának kezelése.
+
+### Elérhetőség
+
+| Tulajdonság | Bejelentett feltétel |
+|---|---|
+| Támogatott országok | Több mint 150 |
+| Előfizetések | Pro, Max, Ultra és Team |
+| Platformok | iOS, Android, Mac és web |
+| Várólista | Megszűnt |
+| Európai Gazdasági Térség | Egyelőre nem támogatott |
+| Egyesült Királyság és Svájc | Egyelőre nem támogatott |
+| Magyarország | A jelenlegi bevezetésből kimarad |
+
+A fejlesztők szerint az új változat több feladatot képes önállóan befejezni, ritkábban szakítja meg a felhasználót, és átláthatóbban mutatja be az elvégzett műveleteket.
+
+**Források:**
+
+[Anthropic – Work has a new rhythm with Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+
+[Claude – Claude Duet is out of research preview, hivatalos termékfrissítés](https://claude.com/changelog/claude-duet-out-of-research-preview)
+
+### Miért lényeges?
+
+Az OpenAI Dots, a Meta Muse és a Google vállalati Gemini-ügynöke után az Anthropic is szélesebb körben elérhetővé teszi proaktív asszisztensét.
+
+A hagyományos chatbotok és az autonóm munkaügynökök közötti különbség egyre jelentősebbé válik.
+
+A jövőben az MI-rendszerek nemcsak egyedi kérdésekre válaszolhatnak, hanem hosszabb távú szakmai célok teljesítésében is közreműködhetnek.
+
+**Magyar felsőoktatási vonatkozás:** az ilyen ügynökök hosszabb távon támogathatják az oktatásszervezést, a kutatási projektek koordinálását, a szakirodalom követését és az intézményi adminisztrációt.
+
+**Fontos:** az Anthropic kifejezetten kizárja a jelenlegi bevezetésből az Európai Gazdasági Térséget. A magyarországi elérhetőség időpontját nem jelentették be.
+
+---
+
+## 3. OpenAI: részletesen bemutatták a ChatGPT és a Codex energia- és vízfogyasztását
+
+**Eredeti kutatási közlemény:** december 9.  
+**Friss nemzetközi és magyar sajtóvisszhang:** december 10–11.  
+**Kategória:** fenntartható MI, energiahatékonyság, adatközpontok  
+**Jelentőség:** 🔴 KIEMELT
+
+Az OpenAI részletes tanulmányt tett közzé arról, hogy mennyi villamos energiát és vizet igényel a ChatGPT és a Codex felhasználói kéréseinek feldolgozása.
+
+A kutatás 2026. júliusi tényleges működési adatokon alapul, és az OpenAI inferenciakapacitásának több mint egynegyedét lefedő adatközpontokat vizsgálta.
+
+### A lekérdezésenkénti erőforrás-felhasználás
+
+| Mutató | Medián | Átlag | 90. percentilis |
+|---|---:|---:|---:|
+| Villamosenergia-fogyasztás | 0,33 Wh | 2,9 Wh | 2,7 Wh |
+| Közvetlen adatközponti vízfogyasztás | 0,002 ml | 0,97 ml | 1,0 ml |
+| Villamosenergia-termeléshez kapcsolódó vízfogyasztás | 0,91 ml | 11 ml | 11 ml |
+| Szén-dioxid-egyenértékű kibocsátás | 0,15 g | 1,5 g | 1,5 g |
+
+A villamosenergia-termeléshez kapcsolódó vízfogyasztási és kibocsátási adatok az amerikai adatközpontokra vonatkoznak.
+
+### Miért ilyen nagy a különbség az átlag és a medián között?
+
+Egy egyszerű kérdés megválaszolása nagyságrendekkel kevesebb számítási kapacitást igényelhet, mint egy hosszabb autonóm programozási vagy tudományos kutatási feladat.
+
+Ezért a számításigényes kérések viszonylag kis hányada a teljes erőforrás-felhasználás jelentős részéért felelős.
+
+### A hatékonyság változása 2026 márciusa és júliusa között
+
+| Mutató | Változás |
+|---|---:|
+| Átlagos villamosenergia-fogyasztás lekérdezésenként | -27% |
+| Átlagos közvetlen vízfogyasztás lekérdezésenként | -49% |
+
+Az OpenAI szerint a javulás jelentős részét szoftveres optimalizációval érték el.
+
+**Forrás:**
+
+[OpenAI – How much water and electricity does AI use? – eredmények és módszertani korlátok](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
+
+### Miért lényeges?
+
+Ez az MI környezeti hatásairól folytatott viták egyik fontos új adatforrása.
+
+A tanulmány alapján nem célszerű minden mesterségesintelligencia-használati esethez ugyanazt az energia- vagy vízfogyasztási értéket rendelni.
+
+A megfelelő értékeléshez figyelembe kell venni:
+
+- A feladat számítási összetettségét.
+- A felhasznált MI-modellt.
+- Az autonóm munkafolyamat hosszát.
+- Az adatközpont hűtési technológiáját.
+- Az energiatermelés helyi összetételét.
+- A teljes technológiai életciklust.
+
+**Magyar vonatkozás:** a tervezett hazai MI-számítási infrastruktúra kialakításánál különösen fontos lehet az energiahatékonyság, a hűtési technológia és a tényleges munkafolyamatonkénti erőforrás-felhasználás mérése.
+
+**Fontos:** az ismertetett fogyasztási mutatók nem tartalmazzák teljes körűen a modellek betanítását, az API-forgalmat, a hardvergyártást és az adatközpontok építését. A mediánértékek külön-külön számított statisztikák, ezért nem adhatók automatikusan össze. A kutatás vállalati mérés, nem független életciklus-elemzés.
+
+---
+
+## 4. Google DeepMind: az AlphaFold Kinome feltérképezheti a sejtek belső kommunikációs hálózatát
+
+**Dátum:** december 10.  
+**Kategória:** tudományos MI, biotechnológia, gyógyszerkutatás, molekuláris biológia  
+**Jelentőség:** 🔴 KIEMELT
+
+A Google DeepMind bemutatta az AlphaFold Kinome nevű új molekuláris biológiai modelljét.
+
+A rendszer az AlphaFold 3 technológiájára épül, de a fehérjék térbeli szerkezetének előrejelzése mellett azt is vizsgálja, hogyan szabályozzák egymás működését a sejtek különböző molekuláris összetevői.
+
+A modell elsősorban a kinázok működését elemzi.
+
+Ezek az enzimek más fehérjékhez foszfátcsoportokat kapcsolhatnak, ezáltal szabályozva többek között a sejtnövekedést, a sejtosztódást és a károsodásokra adott válaszokat.
+
+### A fejlesztés fontosabb eredményei
+
+| Mutató | Közzétett eredmény |
+|---|---:|
+| Molekuláris jelátviteli előrejelzések | Több mint 150 millió |
+| Vizsgált élőlényfajok | 6 |
+| Az emberi értékelésben vizsgált aktív kinázok | 372 |
+| Ismert megfelelő kináz tipikus rangsorbeli helye | Az első 12 között |
+| Hagyományos peptidszűréssel kapott összehasonlító érték | Az első 33 között |
+| Adatbázis-hozzáférés | Ingyenes, nem kereskedelmi kutatási célra |
+
+A Google DeepMind az Európai Molekuláris Biológiai Laboratórium Bioinformatikai Intézetével együttműködve teszi hozzáférhetővé az előrejelzéseket.
+
+### Laboratóriumi ellenőrzés is történt
+
+A Francis Crick Institute kutatóival együttműködve a modell által előre jelzett egyes molekuláris kapcsolatokat élő élesztősejtekben végzett kísérletekkel vizsgálták.
+
+A kísérletek több korábban nem azonosított kapcsolatot is alátámasztottak.
+
+**Forrás:**
+
+[Google DeepMind – AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
+
+### Miért lényeges?
+
+A mesterséges intelligenciával támogatott biológiai kutatás ezzel a molekulák statikus szerkezetének vizsgálatától a sejtek összetett működésének modellezése felé mozdul.
+
+A technológia elősegítheti:
+
+- Új gyógyszercélpontok azonosítását.
+- A daganatos betegségek molekuláris mechanizmusainak megértését.
+- A laboratóriumi kísérletek hatékonyabb tervezését.
+- A sejtszintű szabályozási folyamatok feltérképezését.
+- Új tudományos hipotézisek kialakítását.
+
+**Magyar vonatkozás:** a magyar gyógyszeripar, a Semmelweis Egyetem, a Szegedi Tudományegyetem és más élettudományi kutatóhelyek számára különösen érdekes lehet az ilyen nyilvános molekuláris adatbázisok felhasználása.
+
+**Fontos:** a 150 millió előrejelzés nem jelent 150 millió laboratóriumban igazolt biológiai kapcsolatot. A modell valószínűségi becsléseket szolgáltat, amelyek tudományos alkalmazása további kísérleti ellenőrzést igényel.
+
+---
+
+## 5. Palantir és Thinking Machines Lab: saját tulajdonú, vállalati adatokon finomhangolt MI-modellek létrehozását támogatják
+
+**Dátum:** december 10.  
+**Kategória:** vállalati MI, nyílt súlyú modellek, adatszuverenitás, finomhangolás  
+**Jelentőség:** 🔴 KIEMELT
+
+A Palantir és a Thinking Machines Lab stratégiai együttműködést jelentett be.
+
+A megállapodás keretében a Palantir vállalati ügyfelei hozzáférhetnek a Thinking Machines nyílt súlyú Inkling modelljeihez, valamint a Tinker modellfinomhangolási platformhoz.
+
+A kezdeményezés egyik legfontosabb sajátossága, hogy a vállalatok nemcsak dokumentumaikat használhatják az MI-rendszerek testreszabására, hanem korábbi működési és döntéshozatali adataikat is.
+
+### A tervezett technológiai folyamat
+
+1. A vállalat rendszereiben rögzítik a működési és döntéshozatali folyamatokat.
+2. Ezekből ellenőrzött tanítási adatkészleteket állítanak elő.
+3. A Tinker platformon finomhangolják a megfelelő Inkling modellt.
+4. A testreszabott rendszert a Palantir vállalati MI-platformján alkalmazzák.
+5. A meglévő hozzáférési szabályok és ellenőrzési mechanizmusok továbbra is használhatók.
+
+### A bejelentett hozzáférési feltételek
+
+| Elem | Bejelentett helyzet |
+|---|---|
+| Inkling 2 Small | Elérhető a Palantir AIP rendszerében |
+| Inkling 2 Mini | Elérhető a Palantir AIP rendszerében |
+| Tinker finomhangolás | Külön csatlakozással válik hozzáférhetővé |
+| Finomhangolt modellsúlyok | Az ügyfél tulajdonában maradnak |
+| Tanítási és működési adatok | Az ügyfél tulajdonában maradnak |
+
+**Források:**
+
+[Palantir és Thinking Machines Lab – Hivatalos vállalati közlemény, Financial Times vállalati hírszolgálat](https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=600-202612100659BIZWIRE_USPRX____20261210_BW962984-1)
+
+[The Information – Thinking Machines Lab Strikes AI Partnership With Palantir](https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir)
+
+[Dow Jones – Palantir Partners With Thinking Machines Lab on Custom AI Models](https://www.marketscreener.com/news/palantir-partners-with-thinking-machines-lab-on-custom-ai-models-ce7850dbd080f021)
+
+### Miért lényeges?
+
+A fejlesztés fontos változást jelezhet a vállalati mesterséges intelligencia piacán.
+
+A szervezetek értékes adatvagyona nemcsak dokumentumokból, hanem korábbi szakmai döntésekből, jóváhagyásokból, munkafolyamatokból és működési tapasztalatokból is áll.
+
+Ezek felhasználásával olyan specializált modellek hozhatók létre, amelyek egy adott intézmény működéséhez igazodnak.
+
+**Magyar felsőoktatási vonatkozás:** hasonló megközelítés alkalmazható lehet saját intézményi tudásbázisokra, kutatási folyamatokra, oktatási adminisztrációra és szakmai döntéstámogatásra.
+
+**Fontos:** a saját modellsúlyok tulajdonlása önmagában nem jelent teljes technológiai függetlenséget. A futtatási infrastruktúra, a finomhangolási szolgáltatás, az integráció és a szerződéses feltételek továbbra is meghatározóak.
+
+---
+
+## 6. Reuters: a DeepSeek 250 milliárd dolláros vállalatértékelés mellett készíthet elő tőzsdei bevezetést
+
+**Dátum:** december 10.  
+**Kategória:** kínai MI, technológiai verseny, vállalati finanszírozás  
+**Jelentőség:** 🔴 KIEMELT
+
+A Reuters két, az ügyet ismerő forrásra hivatkozva arról számolt be, hogy a kínai DeepSeek mintegy 250 milliárd dolláros vállalatértékelés mellett készíthet elő tőzsdei bevezetést.
+
+A vállalat a sanghaji tőzsdén jelenhetne meg, és a bevezetéshez szükséges dokumentumokat 2027 februárjának elején nyújthatja be.
+
+### A vállalatértékelés változása
+
+| Időszak | Sajtóban közölt vállalatértékelés |
+|---|---:|
+| 2026. október | Körülbelül 90 milliárd USD |
+| Tervezett tőzsdei bevezetés | Körülbelül 250 milliárd USD |
+| Lehetséges értékelési növekedés | Közel 2,8-szeres |
+
+A Reuters szerint a DeepSeek októberben több mint 100 milliárd jüan értékű finanszírozást vont be állami és magánbefektetőktől.
+
+A tőzsdei bevezetési tervek olyan időszakban kerültek nyilvánosságra, amikor a globális MI-piacon fokozódik a beruházások gazdasági megtérülésével kapcsolatos bizonytalanság.
+
+**Források:**
+
+[Reuters – Exclusive: DeepSeek weighs $250 billion IPO valuation, filing by early February](https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482)
+
+[Bloomberg – DeepSeek Plans IPO at $250 Billion Valuation, Reuters Says](https://news.bloomberglaw.com/artificial-intelligence/deepseek-plans-ipo-at-250-billion-valuation-reuters-says-2)
+
+### Miért lényeges?
+
+A DeepSeek lehetséges tőzsdei megjelenése jelentős változást hozhat a kínai mesterségesintelligencia-ipar finanszírozásában.
+
+A vállalat további erőforrásokhoz juthatna a modellfejlesztéshez, a kutatáshoz és a számítási infrastruktúra bővítéséhez.
+
+Ezzel tovább erősödhet az amerikai és kínai MI-fejlesztők közötti verseny.
+
+Európa és Magyarország számára az egyik legfontosabb kérdés, hogyan lehet kihasználni a nemzetközi modellverseny előnyeit anélkül, hogy túlzott technológiai függőség alakulna ki.
+
+**Fontos:** a 250 milliárd dolláros értékelés sajtóértesülésben szereplő célérték, nem már megvalósult tőzsdei tranzakció. A bevezetés feltételei, időpontja és végleges értékelése még változhatnak.
+
+---
+
+## 7. Egyesült Államok: legalább 17 tagállam munkanélküliségi ellátórendszerét érinthették MI-vel támogatott kibertámadások
+
+**Incidensek kezdete:** december 4.  
+**Friss nemzetközi beszámolók:** december 9–10.  
+**Kategória:** MI-kiberbiztonság, közigazgatás, kritikus digitális szolgáltatások  
+**Jelentőség:** 🔴 KIEMELT
+
+Az Associated Press egy érintett állami tisztviselő tájékoztatására hivatkozva arról számolt be, hogy legalább 17 amerikai tagállam munkanélküliségi ellátórendszerét érintették mesterséges intelligenciával összefüggésbe hozott kibertámadások.
+
+Legalább hét tagállam ideiglenesen leállította az érintett online ügyintézési felületeket.
+
+Az incidensek során rendellenes igényléseket, valamint a felhasználói fiókokhoz kapcsolódó adatok jogosulatlan módosítására utaló jeleket észleltek.
+
+### Az incidens eddig ismert adatai
+
+| Mutató | Közölt adat |
+|---|---:|
+| Érintett tagállamok | Legalább 17 |
+| A portálokat ideiglenesen leállító tagállamok | Legalább 7 |
+| Vizsgált időszak | Körülbelül 6 nap |
+| A teljes pénzügyi kár | Nem ismert |
+| Az alkalmazott MI-rendszerek pontos típusa | Nem ismert |
+
+**Források:**
+
+[Associated Press – AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline](https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e)
+
+[Truthout – 7 States’ Unemployment Systems Down After 17 States Are Hit With Cyberattack](https://truthout.org/articles/7-states-unemployment-systems-down-after-17-states-are-hit-with-cyberattack/)
+
+### Miért lényeges?
+
+Az eset azt mutatja, hogy az automatizált kibertámadások nemcsak informatikai vagy adatvédelmi problémákat okozhatnak, hanem alapvető közszolgáltatások működését is megzavarhatják.
+
+Különösen súlyos következményekkel járhat, ha a szolgáltatások leállítása pénzügyileg kiszolgáltatott embereket érint.
+
+A magyar közigazgatás számára ezért felértékelődhet:
+
+- A folyamatos információbiztonsági ellenőrzés.
+- A rendellenes tranzakciók felismerése.
+- Az automatizált incidenskezelés.
+- A megfelelő hozzáférés- és jogosultságkezelés.
+- A kritikus szolgáltatások üzletmenet-folytonossági tervezése.
+- A digitális rendszerek mellett fenntartott alternatív ügyintézési lehetőségek.
+
+**Fontos:** az érintett államok számára és az MI alkalmazására vonatkozó információk részben névtelen tisztviselői közlésen alapulnak. A támadások pontos technológiai háttere, az elkövetők kiléte és a teljes kár még nem ismert.
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 11.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#magyar-technológiai-siker-kínában-innovációs-díjat-nyert-az-e-group-mi-alapú-filmes-platformja">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Magyar innováció</span></span>
+<span class="emi-ig-adat">3167</span>
+<span class="emi-ig-adat-cimke">projekt nevezett a kínai innovációs versenyre</span>
+<span class="emi-ig-tetel-cim">E-Group: innovációs díjat nyert a VisionCraft Kínában</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-vállalatvezetők-az-mi-ügynökök-már-a-teljes-szervezeti-működést-alakítják-át">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Vállalati MI</span></span>
+<span class="emi-ig-adat">8 fő / 60+</span>
+<span class="emi-ig-adat-cimke">munkavállaló, illetve MI-ügynök egy portfóliócégnél</span>
+<span class="emi-ig-tetel-cim">Magyar cégvezetők: az MI-ügynökök a teljes működést átalakítják</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#portfolio-és-oecd-a-pályakezdők-számára-jelenthetik-az-első-komoly-munkaerőpiaci-kihívást-az-mi-rendszerek">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Munkaerőpiac</span></span>
+<span class="emi-ig-adat">47%</span>
+<span class="emi-ig-adat-cimke">MI-hez kötött leépítésnél: több pályakezdő érintett (OECD)</span>
+<span class="emi-ig-tetel-cim">Portfolio és OECD: a pályakezdőket érheti először az MI hatása</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#bme-és-elte-ma-a-generatív-mesterséges-intelligencia-szakképzési-alkalmazásáról-rendeznek-oktatói-workshopot">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">MI-oktatás</span></span>
+<span class="emi-ig-adat">dec. 11.</span>
+<span class="emi-ig-adat-cimke">oktatói workshop a BME-n (VETAssIst)</span>
+<span class="emi-ig-tetel-cim">BME és ELTE: generatív MI a szakképzésben – workshop oktatóknak</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> A meglévő modellek intelligens integrációja és minőségellenőrzése önálló versenyelőnyt teremthet, miközben a pályakezdők tapasztalatszerzését tudatosan kell támogatni.</p>
+</figure>
+```
+
+A mai magyar blokkban a nemzetközi technológiai innováció, a vállalati működés átalakulása, a pályakezdők munkaerőpiaci helyzete és a gyakorlati MI-oktatás kerül előtérbe.
+
+---
+
+## 1. Magyar technológiai siker Kínában: innovációs díjat nyert az E-Group MI-alapú filmes platformja
+
+**Eredeti versenyeredmény:** november 13.  
+**Friss magyar vállalati bejelentés:** december 10.  
+**Hazai sajtóbeszámolók:** december 10–11.  
+**Kategória:** magyar MI-innováció, kreatívipar, autonóm ügynökök, nemzetközi üzletfejlesztés  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A magyar tulajdonú E-Group pekingi leányvállalata, a Yigu harmadik díjat kapott a kínai Hunan tartomány Malanshan Kupa innovációs és vállalkozói versenyén.
+
+A díjazott VisionCraft platform mesterséges intelligenciával előállított filmes tartalmak gyártási folyamatát és minőségellenőrzését támogatja.
+
+A fejlesztés elsősorban a rövid, okostelefonra optimalizált filmsorozatok, az úgynevezett mikrodrámák piacára koncentrál.
+
+### A verseny fontosabb adatai
+
+| Mutató | Eredmény |
+|---|---:|
+| A tartományi innovációs verseny nevezései | 3167 projekt |
+| Külföldi pályázatok | 206 |
+| A külföldi pályázatok által képviselt országok és régiók | 26 |
+| Az audiovizuális döntőben bemutatott projektek | 24 |
+| VisionCraft eredménye | Harmadik díj |
+
+### Mit tud a VisionCraft?
+
+A rendszer különböző MI-modelleket és autonóm ügynököket kapcsol össze.
+
+Feladata többek között:
+
+- A forgatókönyvek és jelenetek előkészítése.
+- A szereplők és helyszínek következetességének ellenőrzése.
+- A generált képsorok összevetése a produkciós követelményekkel.
+- Vizuális és tartalmi hibák felismerése.
+- Javítási javaslatok előállítása.
+- A fontosabb döntési pontokon az emberi jóváhagyás biztosítása.
+
+A fejlesztés nem saját videógeneráló alapmodellre, hanem több különböző MI-modell összehangolt alkalmazására épül.
+
+**Források:**
+
+[Kreatív – Magyar AI-fejlesztést díjaztak a kínai audiovizuális iparág innovációs versenyén](https://kreativ.hu/cikk/magyar-ai-fejlesztest-dijaztak-a-kinai-audiovizualis-iparag-innovacios-versenyen)
+
+[HVG – Felfigyeltek Kínában a magyar cégre, megreformálhatja a sorozatgyártás folyamatát](https://hvg.hu/tudomany/20261210_kina-yigu-magyar-ceg-e-group-sorozatgyartas)
+
+[Hírextra – Magyar AI-megoldás a kínai filmsorozat-gyártás szívében](https://www.hirextra.hu/2026/12/10/magyar-ai-megoldas-a-kinai-filmsorozat-gyartas-sziveben/)
+
+### Miért lényeges?
+
+Ez a mai összefoglaló egyik legfontosabb magyar technológiai híre.
+
+A VisionCraft példája azt mutatja, hogy egy magyar vállalkozásnak nem feltétlenül szükséges saját, rendkívül költséges alapmodellt fejlesztenie ahhoz, hogy nemzetközileg versenyképes MI-megoldást hozzon létre.
+
+A hozzáadott érték származhat a következőkből:
+
+- A meglévő modellek integrációjából.
+- A szakterületi tudásból.
+- A munkafolyamatok automatizálásából.
+- Az eredmények minőségellenőrzéséből.
+- Az emberi felügyelet megfelelő kialakításából.
+- Az adott iparág sajátos követelményeinek megértéséből.
+
+**Felsőoktatási vonatkozás:** a magyar kreatívipari, informatikai és gazdasági képzések számára különösen érdekes lehet az MI-alapú tartalomgyártás és az automatizált minőségbiztosítás összekapcsolása.
+
+**Fontos:** a hivatalos eredménylista szerint a VisionCraft egyike volt a harmadik díjban részesült hat projektnek. Nem egyetlen, összesített harmadik helyezésről van szó a teljes, 3167 projektet felvonultató versenyben. A tervezett kínai üzleti pilotprojektek eredményei még nem ismertek.
+
+---
+
+## 2. Magyar vállalatvezetők: az MI-ügynökök már a teljes szervezeti működést alakítják át
+
+**Dátum:** december 11.  
+**Kategória:** magyar vállalati MI, munkaerőpiac, startupok, szervezeti transzformáció  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+Az Economx friss beszámolója szerint Balogh Petya, az STRT Holding társalapítója, Oszkó Péter, az O3 Partners alapítója, valamint Horváth Dorka, a Bookr alapítója a mesterséges intelligencia vállalati alkalmazásának gyakorlati következményeiről beszélgetett az STRT évértékelő rendezvényén.
+
+Balogh Petya olyan magyar vállalati példákat ismertetett, amelyekben az autonóm MI-ügynökök már nem pusztán egyedi feladatokat, hanem összetett működési folyamatokat támogatnak.
+
+### A bemutatott vállalati példák
+
+| Példa | Ismertetett működés |
+|---|---|
+| Egy portfólióvállalat | 8 munkavállaló több mint 60 MI-ügynökkel dolgozik |
+| Egy másik portfólióvállalat | Jelentős folyamatautomatizálás és létszámcsökkentés |
+| Egyes nagyvállalatok | 2027-re tervezett automatizációs és létszámcsökkentési programok |
+| Bookr | A meglévő munkatársak megtartása és MI-alapú teljesítménynövelés |
+
+Különösen érdekes a Bookr megközelítése.
+
+A magyar oktatástechnológiai vállalkozás a gyermekeknek szánt kreatív tartalmak, illusztrációk és animációk elkészítésében továbbra is fontosnak tartja az emberi alkotómunkát.
+
+A pedagógusokat támogató háttérrendszerekben ugyanakkor szélesebb körben alkalmazza a mesterséges intelligenciát, többek között személyre szabott feladatok és értékelések előállítására.
+
+**Forrás:**
+
+[Economx – Már a magyar cégeknél is megkezdődött a forradalom, ami mindent megváltoztat: Balogh Petya döbbenetes példákat hozott](https://www.economx.hu/mesterseges-intelligencia/2026/12/11/balogh-petya-oszko-peter-mi-ugynokok-gazdasag/)
+
+### Miért lényeges?
+
+A magyar gazdaságban az MI alkalmazása fokozatosan elmozdulhat az egyéni produktivitási eszközök használatától a teljes szervezeti működés átalakítása felé.
+
+Ez új vezetői és szakmai kompetenciákat igényelhet:
+
+- A munkafolyamatok pontos feltérképezését.
+- Az automatizálható feladatok azonosítását.
+- A mesterségesintelligencia-ügynökök koordinálását.
+- A gépi eredmények minőségellenőrzését.
+- Az emberi döntési pontok meghatározását.
+- A szervezeti és gazdasági következmények értékelését.
+
+A bemutatott példák egyúttal azt is mutatják, hogy ugyanaz a technológia eltérő vállalati stratégiákhoz vezethet.
+
+Az egyik szervezet költségcsökkentésre, a másik a meglévő munkatársak teljesítményének növelésére használhatja az MI-t.
+
+**Fontos:** a vállalatvezetők által ismertetett esetek nem reprezentatív magyar vállalati felmérés eredményei. Az egyes cégek megnevezése és függetlenül ellenőrzött teljesítményadatai nem állnak teljes körűen rendelkezésre.
+
+---
+
+## 3. Portfolio és OECD: a pályakezdők számára jelenthetik az első komoly munkaerőpiaci kihívást az MI-rendszerek
+
+**Friss magyar elemzés:** december 11.  
+**Eredeti OECD-kutatás:** december 1.  
+**Kategória:** magyar munkaerőpiac, felsőoktatás, szakmai utánpótlás  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Portfolio ma megjelent részletes elemzése az OECD új munkaerőpiaci jelentését és az amerikai foglalkoztatási kutatások eredményeit vizsgálja.
+
+Az adatok egyelőre nem igazolnak széles körű, mesterséges intelligencia által kiváltott foglalkoztatási visszaesést.
+
+Bizonyos munkavállalói csoportok, különösen a pályakezdők és az alacsonyabb képzettségű dolgozók azonban érzékenyebbek lehetnek a technológiai változásokra.
+
+### Az OECD-felmérés fontosabb eredményei
+
+| Mutató | Eredmény |
+|---|---:|
+| MI-t alkalmazó, létszámbővülést jelző munkáltatók | 39% |
+| MI-t alkalmazó, létszámcsökkentést jelző munkáltatók | 11% |
+| A létszámcsökkentők közül az MI-t fő okként megjelölők | 9% |
+| Az összes MI-alkalmazó munkáltató közül az MI-t fő leépítési okként megjelölők | Körülbelül 1% |
+| Az MI-hez kapcsolódó létszámcsökkentést jelző cégek közül a pályakezdők nagyobb érintettségéről beszámolók | 47% |
+
+### Hogyan alkalmazkodnak az érintett vállalatok?
+
+| Alkalmazkodási forma | Arány az MI-hez kapcsolódó létszámcsökkentést jelző munkáltatóknál |
+|---|---:|
+| Felvételi stop | 38% |
+| Elbocsátások | 28% |
+| Mindkettő alkalmazása | 31% |
+
+A Portfolio által ismertetett amerikai Stanford-kutatás szerint az MI-nek erősebben kitett foglalkozásokban dolgozó 22–25 évesek foglalkoztatása kedvezőtlenebbül alakult a kevésbé érintett foglalkozásokban dolgozó kortársaikhoz képest.
+
+A kutatás azonban nem bizonyította, hogy az eltérés kizárólag vagy elsősorban a mesterséges intelligencia következménye lenne.
+
+**Források:**
+
+[Portfolio – Kinek veheti el először a munkáját az AI? A pályakezdőknél már látszanak a figyelmeztető jelek](https://www.portfolio.hu/gazdasag/20261211/kinek-veheti-el-eloszor-a-munkajat-az-ai-a-palyakezdoknel-mar-latszanak-a-figyelmezteto-jelek-882710)
+
+[OECD – The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers](https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html)
+
+### Miért lényeges?
+
+A felsőoktatás egyik hagyományos feladata, hogy a hallgatókat felkészítse első szakmai munkahelyükre.
+
+Ha azonban az MI-rendszerek átveszik a korábban pályakezdőkre bízott egyszerűbb feladatok egy részét, akkor a szakmai tapasztalatszerzés hagyományos útja beszűkülhet.
+
+Ez hosszabb távon a tapasztalt szakemberek utánpótlását is veszélyeztetheti.
+
+A magyar felsőoktatás számára ezért felértékelődhet:
+
+- A vállalati projektmunka.
+- A mentorálás.
+- A gyakorlati szakmai szimuláció.
+- Az MI-vel támogatott, de önálló problémamegoldás.
+- A mikrotanúsítványok alkalmazása.
+- A hallgatók ellenőrzési és döntéshozatali kompetenciáinak fejlesztése.
+
+**Fontos:** az OECD vizsgálata nem tartalmaz közvetlen magyarországi adatfelvételt. Az eredmények magyar vonatkozása szakpolitikai és oktatási következtetés, nem bizonyított magyar foglalkoztatási hatás. A mai tétel új eleme a december 11-i hazai elemzés.
+
+---
+
+## 4. BME és ELTE: ma a generatív mesterséges intelligencia szakképzési alkalmazásáról rendeznek oktatói workshopot
+
+**Időpont:** 2026. december 11., 10:00–14:00  
+**Helyszín:** Budapesti Műszaki és Gazdaságtudományi Egyetem, Műszaki Pedagógia Tanszék  
+**Kategória:** magyar MI-oktatás, szakképzés, pedagógiai innováció  
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A VETAssIst Erasmus+ projekt keretében ma hibrid szakmai workshopot rendeznek a generatív mesterséges intelligencia oktatási alkalmazásairól.
+
+A program célja, hogy gyakorlati példákon keresztül ismertesse meg a szakképzésben dolgozó oktatókkal az MI-alapú tanulástámogatási lehetőségeket.
+
+A meghirdetett programban az Innovatív Képzéstámogató Központ és az ELTE Pedagógiai és Pszichológiai Karának szakemberei is részt vesznek.
+
+### A program kiemelt elemei
+
+- Nemzetközi oktatási MI-projekt bemutatása.
+- Generatív MI-eszközök pedagógiai alkalmazása.
+- Gyakorlati, kiscsoportos foglalkozások.
+- Szakképzési jó gyakorlatok megosztása.
+- Az MI tudatos és felelős használata.
+- A VETAssIst Moodle-kurzus bemutatása.
+
+A nemzetközi együttműködésben fejlesztett kurzust kifejezetten a szakképzésben dolgozó oktatók számára készítik, és a tervek szerint ingyenesen hozzáférhetővé teszik.
+
+**Forrás:**
+
+[Innovatív Képzéstámogató Központ – Generatív MI a szakképzésben: workshop oktatóknak](https://www.ikk.hu/hirek/generativ-mi-a-szakkepzesben-workshop-oktatoknak)
+
+### Miért lényeges?
+
+A mesterséges intelligencia oktatási integrációja nem korlátozódhat a felsőoktatásra vagy az informatikai képzésekre.
+
+A magyar munkaerőpiac jelentős részét olyan szakemberek alkotják, akik számára a mesterséges intelligencia elsősorban gyakorlati munkavégzési és döntéstámogató eszköz lehet.
+
+A szakképzési oktatók felkészítése ezért kulcsfontosságú a technológia széles körű, felelős alkalmazásában.
+
+A Moodle-alapú képzési megközelítés emellett lehetőséget biztosíthat a tananyag későbbi intézményi újrafelhasználására és továbbfejlesztésére.
+
+**Fontos:** a workshop a reggeli hírlezárás után kezdődik. A meghirdetett programot sikerült ellenőrizni, de a rendezvény eredményei és a készülő kurzus pedagógiai hatásvizsgálatai még nem ismertek. Az előzetes regisztráció határideje már lejárt.
+
+---
+
+# 📊 DECEMBER 11. LEGFONTOSABB MI-TRENDJEI
+
+## 1. Az autonóm MI-kutatás biztonsága egyre fontosabb önálló kutatási területté válik
+
+Az Anthropic új kockázatértékelése arra mutat rá, hogy a mesterséges intelligencia fejlődésének gyorsulása önmagában is új ellenőrzési problémákat teremthet.
+
+A fejlett modellek alkalmazásakor már nem kizárólag a közvetlen felhasználói következményeket kell vizsgálni, hanem azt is, milyen hatással lehetnek a következő technológiai generációk fejlesztésére.
+
+**Következtetés:** az MI-képességek növekedésével párhuzamosan a biztonsági és ellenőrzési módszereknek is fejlődniük kell.
+
+---
+
+## 2. A tudományos mesterséges intelligencia a statikus információktól a dinamikus rendszerek modellezése felé mozdul
+
+Az AlphaFold Kinome fejlesztése különösen jól példázza ezt a változást.
+
+| Korábbi kutatási megközelítés | Új fejlődési irány |
+|---|---|
+| Fehérjeszerkezet előrejelzése | Fehérjék közötti kölcsönhatások vizsgálata |
+| Statikus molekuláris modellek | Sejtszintű szabályozási hálózatok |
+| Egyedi biológiai objektumok | Összetett biológiai rendszerek |
+| Költséges kísérleti keresés | MI-vel támogatott hipotézisrangsorolás |
+| Korlátozott kutatási adatbázisok | Nagy volumenű előrejelzési erőforrások |
+
+**Következtetés:** a tudományos MI egyik legfontosabb értéke az lehet, hogy segít kiválasztani, mely hipotéziseket érdemes ténylegesen ellenőrizni.
+
+---
+
+## 3. A vállalati MI-ben az intézményi tudás és a döntési adatok válhatnak stratégiai erőforrássá
+
+A Palantir–Thinking Machines együttműködés és a magyar VisionCraft egyaránt arra mutat rá, hogy a technológiai értékteremtés nem feltétlenül saját alapmodell létrehozásától függ.
+
+Egy szervezet különleges értéke származhat a saját:
+
+- Dokumentumaiból.
+- Döntési előzményeiből.
+- Minőségbiztosítási adataiból.
+- Munkafolyamataiból.
+- Szakterületi szakértelméből.
+- Felhalmozott intézményi tapasztalataiból.
+
+**Következtetés:** a hosszú távú MI-versenyben a saját tudásvagyon kezelése és hasznosítása legalább olyan fontossá válhat, mint az alkalmazott modell kiválasztása.
+
+---
+
+## 4. Az MI fenntarthatóságát a tényleges feladatok és a teljes életciklus alapján kell vizsgálni
+
+Az OpenAI friss energiafogyasztási kutatása jól szemlélteti, milyen nagy különbség lehet egy egyszerű lekérdezés és egy összetett autonóm munkafolyamat erőforrásigénye között.
+
+| Egyszerűbb feladat | Összetett autonóm feladat |
+|---|---|
+| Rövid szöveges kérdés | Többlépéses kutatási folyamat |
+| Kisebb számítási igény | Jelentős számítási igény lehet |
+| Rövid válaszgenerálás | Hosszabb modell- és eszközhasználat |
+| Egyetlen munkamenet | Több összehangolt részfeladat |
+
+A lekérdezésenkénti hatékonyság javulása mellett a mesterséges intelligencia teljes energiafogyasztása továbbra is növekedhet, ha a használati volumen gyorsabban bővül.
+
+**Következtetés:** a fenntartható MI-stratégia nemcsak energiahatékonyabb modelleket, hanem tudatos felhasználást és megfelelő infrastruktúrát is igényel.
+
+---
+
+## 5. A mesterséges intelligencia hatása először a szakmai utánpótlás hagyományos rendszerében válhat érzékelhetővé
+
+A magyar vállalatvezetők beszámolói és az OECD-kutatás eredményei együttesen arra mutatnak rá, hogy a foglalkoztatási hatásokat nem kizárólag az elbocsátások számával érdemes mérni.
+
+A pályakezdők számára az is jelentős kihívás lehet, ha kevesebb belépő szintű állás nyílik meg.
+
+A felsőoktatásnak ezért egyre nagyobb szerepet kell vállalnia a hallgatók tényleges szakmai tapasztalatszerzésének támogatásában.
+
+**Következtetés:** az MI-korszak egyik meghatározó oktatási kérdése az lesz, hogyan szerezhetnek a hallgatók önálló szakmai tapasztalatot olyan környezetben, ahol az egyszerűbb feladatok jelentős részét már automatizált rendszerek végezhetik.
+
+---
+
+# 🔬 TOVÁBBI FIGYELEMRE MÉLTÓ TECHNOLÓGIAI ÚJDONSÁG
+
+## Google Gemini Transcribe 1: új generációs beszédfelismerő modellek jelentek meg
+
+**Dátum:** december 10.
+
+A Google bemutatta a Gemini Transcribe 1 és a Gemini Transcribe Live 1 beszédfelismerő modelleket.
+
+A fejlesztések célja a valós idejű kommunikáció és a hosszú hangfelvételek pontosabb feldolgozása.
+
+| Tulajdonság | Bejelentett képesség |
+|---|---|
+| Élő beszédfelismerés | 88 nyelv |
+| Hosszú hangfelvételek feldolgozása | Akár 8 óra |
+| Egyedi szakmai kifejezések | Legfeljebb 1000 |
+| Időbélyegek | Szószintű |
+| Beszélők elkülönítése | Legfeljebb 8 beszélő, 15 percnél rövidebb felvételeknél |
+| Fejlesztői hozzáférés | Google AI Studio és Gemini API |
+
+**Források:**
+
+[Google – Accurate, robust transcription for real-world audio](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+[Google DeepMind – Gemini Transcribe 1 & Gemini Transcribe Live 1, hivatalos modellkártya](https://deepmind.google/models/model-cards/gemini-transcribe-1/)
+
+### Miért érdemes figyelni?
+
+A technológia különösen hasznos lehet egyetemi előadások, kutatási interjúk, konferenciák és szakmai megbeszélések automatikus dokumentálásában.
+
+A szakterületi szókészlet megadásának lehetősége az orvosi, jogi és mérnöki beszédfeldolgozásban is értékes lehet.
+
+**Fontos:** a magyar nyelvű teljesítményt és a hosszabb, több beszélős magyar hangfelvételek felismerési pontosságát külön nem ellenőriztem.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | December 11. kiemelt fejleménye |
+|---|---|
+| Frontier-MI biztonság | Anthropic: növekvő kockázatok és bizonytalan automatizált MI-kutatási kockázati besorolás |
+| Autonóm személyes ügynökök | Claude Duet: több mint 150 országban elérhető |
+| Fenntartható MI | OpenAI: részletes energia- és vízfogyasztási adatok |
+| Tudományos MI | AlphaFold Kinome: több mint 150 millió előrejelzés |
+| Vállalati modellfinomhangolás | Palantir–Thinking Machines Lab együttműködés |
+| Kínai MI-piac | DeepSeek: 250 milliárd dolláros lehetséges tőzsdei értékelés |
+| MI-kiberbiztonság | Legalább 17 amerikai tagállamot érintő incidensek |
+| Beszédfelismerés | Google Gemini Transcribe 1 és Live 1 |
+| Magyar technológiai innováció | E-Group VisionCraft: nemzetközi innovációs díj |
+| Magyar vállalati MI | Autonóm ügynökökre épülő szervezeti működés |
+| Munkaerőpiac | A pályakezdők szakmai tapasztalatszerzésének kihívásai |
+| Magyar MI-oktatás | BME és VETAssIst: generatív MI a szakképzésben |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG ÉS A FELSŐOKTATÁS SZÁMÁRA
+
+## 1. Az egyetemeknek saját intézményi MI-tudásvagyont érdemes kialakítaniuk
+
+A Palantir–Thinking Machines együttműködés fontos fejlesztési irányt jelez.
+
+A felsőoktatási intézményekben jelentős mennyiségű olyan szakmai tudás található, amely jelenleg különböző dokumentumokban, informatikai rendszerekben és emberi tapasztalatokban oszlik meg.
+
+Érdemes lehet összekapcsolni:
+
+- Az intézményi szabályzatokat.
+- A tananyagokat.
+- A kutatási dokumentációt.
+- Az oktatási jó gyakorlatokat.
+- Az adminisztratív munkafolyamatokat.
+- A minőségbiztosítási tapasztalatokat.
+
+Az így kialakított tudásvagyon többféle MI-modellel és alkalmazással is hasznosítható lehet.
+
+---
+
+## 2. Az autonóm ügynökök oktatásában a minőségellenőrzés kapjon kiemelt szerepet
+
+A magyar VisionCraft példája azt mutatja, hogy az MI-rendszerek által előállított eredmények ellenőrzése önálló üzleti és technológiai értéket teremthet.
+
+A felsőoktatási MI-képzésekben ezért célszerű lehet a hagyományos eszközhasználat mellett az automatizált minőségbiztosítás oktatása is.
+
+| Kompetencia | Gyakorlati alkalmazás |
+|---|---|
+| Feladatmeghatározás | Az MI-ügynök számára világos cél kijelölése |
+| Követelménykezelés | Az elvárt eredmény pontos definiálása |
+| Minőségellenőrzés | Hibák és eltérések felismerése |
+| Ügynökkoordináció | Több MI-rendszer összehangolt működtetése |
+| Emberi felügyelet | Kritikus döntések jóváhagyása |
+| Auditálhatóság | A munkafolyamat dokumentálása |
+
+---
+
+## 3. Az MI-alapú tudományos kutatásban érdemes kihasználni a nyilvános szakterületi adatbázisokat
+
+Az AlphaFold Kinome jelentős új kutatási lehetőségeket biztosíthat olyan intézmények számára is, amelyek nem rendelkeznek a világ vezető MI-laboratóriumaihoz hasonló számítási kapacitással.
+
+A magyar egyetemek számára különösen értékes lehet a nyilvános tudományos MI-adatbázisok és a saját szakterületi kutatási kompetenciák összekapcsolása.
+
+Ez elősegítheti a nemzetközi kutatási együttműködések, doktori projektek és interdiszciplináris kutatási programok kialakítását.
+
+---
+
+## 4. A fenntarthatóságot be kell építeni az intézményi MI-stratégiába
+
+Az OpenAI friss kutatása alapján az egyetemek és vállalatok MI-használatának környezeti hatása jelentősen függhet a feladatok jellegétől.
+
+Érdemes lehet különbséget tenni az egyszerű információkeresés, a hosszabb dokumentumfeldolgozás és a számításigényes autonóm kutatás között.
+
+A megfelelő modellválasztás egyik szempontja lehet, hogy az adott feladatot milyen erőforrás-felhasználás mellett lehet megfelelő minőségben elvégezni.
+
+**A fő tanulság:** nem minden feladathoz szükséges a legnagyobb és legösszetettebb mesterségesintelligencia-modellt használni.
+
+---
+
+## 5. A pályakezdők tapasztalatszerzését tudatosan kell támogatni
+
+A mai magyar munkaerőpiaci elemzések alapján a felsőoktatás számára különösen fontos lehet a gyakorlati szakmai kompetenciák fejlesztése.
+
+Egy lehetséges új oktatási megközelítés:
+
+| Hagyományos feladat | MI-korszakhoz igazított feladat |
+|---|---|
+| Egyszerű programkód megírása | Összetett rendszer megtervezése és ellenőrzése |
+| Információk összegyűjtése | Források kritikus értékelése |
+| Dokumentum előállítása | Szakmai követelmények meghatározása és validálása |
+| Előre meghatározott gyakorlófeladat | Valós vállalati probléma megoldása |
+| Egyéni részfeladat | Emberi és MI-ügynökök összehangolt munkája |
+
+A technológia használatának elsajátítása mellett továbbra is biztosítani kell az önálló szakmai gondolkodás és a tényleges problémamegoldási képesség kialakulását.
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A kiadást friss internetes forráskeresés alapján állítottam össze, elsősorban december 10–11-i publikációkból.
+- Az eredeti vállalati, kutatóintézeti és intézményi közleményeket részesítettem előnyben.
+- A tegnapi összefoglalóban részletesen ismertetett Google Gemini agent, Nano Banana 3 és NIST-híreket új érdemi fejlemény hiányában nem ismételtem meg.
+- Az Anthropic kockázatértékelése vállalati önértékelés, nem független tudományos konszenzus.
+- A Claude Duet jelenleg nem érhető el Magyarországon a december 10-i bevezetés keretében.
+- Az OpenAI fogyasztási adatai nem a teljes technológiai életciklusra vonatkoznak.
+- Az AlphaFold Kinome előrejelzéseit nem szabad laboratóriumban egyenként igazolt tudományos eredményeknek tekinteni.
+- A Palantir és a Thinking Machines együttműködésének pénzügyi feltételeit és valamennyi technológiai részletét nem hozták nyilvánosságra.
+- A DeepSeek tervezett tőzsdei értékelését névtelen forrásokra támaszkodó Reuters-értesülés alapján ismertettem.
+- Az amerikai kibertámadások pontos technológiai háttere még vizsgálat alatt áll.
+- A magyar VisionCraft harmadik díját nem azonosítottam a teljes verseny egyetlen harmadik helyezésével.
+- A magyar vállalatvezetők példái egyedi beszámolók, nem reprezentatív felmérések.
+- Az OECD-kutatás eredményei nem közvetlen magyar foglalkoztatási adatok.
+- A BME mai workshopját programelőzetesként szerepeltettem.
+- A Gemini Transcribe fejlesztését kiegészítő technológiai újdonságként emeltem ki.
+- A jelentőségi besorolások, a trendértékelések és a felsőoktatási következtetések saját szakmai értelmezések.
+- Egyes gazdasági sajtóforrások előfizetéshez kötöttek lehetnek.
+
+---
+
+**Napi összegzés – 2026. december 11.: A mesterséges intelligencia fejlődésének egyik legfontosabb aktuális iránya a szakterületi tudás, az autonóm ügynökök és az ellenőrizhető munkafolyamatok összekapcsolása. Az AlphaFold Kinome új tudományos lehetőségeket nyit meg, a Palantir és a Thinking Machines együttműködése a saját vállalati MI-modellek fejlesztését támogatja, míg az Anthropic kockázatértékelése a technológiai biztonság sürgető kérdéseire figyelmeztet. Magyarország számára különösen értékes példa az E-Group kínai innovációs sikere, amely bizonyítja, hogy a meglévő MI-modellek intelligens integrációja és minőségellenőrzése önálló nemzetközi versenyelőnyt teremthet. A hazai felsőoktatás egyik meghatározó feladata a következő években az önálló szakmai gondolkodás, az MI-ügynökök irányítása, az eredmények ellenőrzése és a tényleges tapasztalatszerzés összehangolt fejlesztése lehet.**
