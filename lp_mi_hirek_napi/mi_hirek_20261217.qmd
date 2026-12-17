@@ -1,0 +1,1030 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. december 17."
+author: "OpenAI - ChatGpt"
+date: "2026-12-17"
+temak: ["Négy amerikai tagállam pert indított a világ vezető MI-fejlesztői ellen, és a magas kockázatú modellek fejlesztésének felfüggesztését kéri", "Google: egymilliárd dolláros egyezség született a gyermekek mesterségesintelligencia-használatával kapcsolatos ügyben", "OpenAI: önálló amerikai mesterségesintelligencia-felügyeleti hatóság létrehozását szorgalmazza"]
+---
+
+**Hírlezárás:** 2026. december 17., 09:48 (CET)
+**Vizsgált időszak:** elsősorban 2026. december 16–17.
+**Tartalom:** 7 nemzetközi hír és 4 magyar vonatkozás.
+**Kiemelt témák:** MI-biztonság, fejlett modellek állami felügyelete, gyermekvédelem, kiberbiztonság, valós idejű multimodális kommunikáció, munkaerőpiac, vállalati tudásmenedzsment, magyar felsőoktatás és munkahelyi MI-szabályozás.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A mai hírösszefoglaló középpontjában a mesterséges intelligencia fejlesztésének jogi és technológiai ellenőrzése áll. Négy amerikai tagállam pert indított a világ vezető MI-fejlesztői ellen, miközben az OpenAI önálló szövetségi MI-felügyeleti hatóság létrehozását szorgalmazza.
+
+Magyarországon az EY új felmérése a munkahelyi mesterségesintelligencia-használat szabályozatlanságára hívja fel a figyelmet, a Miskolci Egyetem egyik oktatója pedig fontos szakmai vitát folytat az MI-korszak felsőoktatási kompetenciáiról.
+
+**A nap legfontosabb fejleményei:**
+
+- Négy amerikai tagállam bírósági úton kezdeményezi a magas kockázatú MI-modellek fejlesztésének felfüggesztését mindaddig, amíg azok biztonságát független szakértők nem igazolják.
+- A Google egymilliárd dolláros egyezséget kötött az amerikai fogyasztóvédelmi hatósággal a gyermekek MI-használatával kapcsolatos ügyben.
+- Az OpenAI vezetői önálló amerikai MI-felügyeleti hatóság létrehozását javasolják, amely szükség esetén a modellfejlesztést is leállíthatná.
+- A Google bemutatta a Gemini Titanium kiberbiztonsági modellt, amelynek segítségével öt kutató, illetve kutatócsoport 48 óra alatt több mint száz korábban ismeretlen sérülékenységet azonosított.
+- A Gemini Live Duplex 1 egyszerre képes hallgatni, beszélni és vizuális információkat értelmezni.
+- Az Anthropic új gazdasági kutatása szerint az MI-nek erősebben kitett amerikai iparágak termelékenysége gyorsabban növekszik, de egyelőre nem mutatható ki általános relatív munkanélküliségi vagy bérhatás.
+- A Databricks négymilliárd dolláros tőkebevonást jelentett be, 236 milliárd dolláros vállalatértékelés mellett.
+- Az Anthropic 17 milliárd dolláros, NVIDIA-chipek beszerzését finanszírozó hitelkonstrukcióról tárgyal.
+- Az EY magyar felmérése szerint a megkérdezettek több mint felének munkahelyén nincsenek egyértelmű MI-használati szabályok.
+- A Miskolci Egyetem oktatója szerint a mesterséges intelligencia alkalmazásának erőltetése helyett az önálló szakmai gondolkodásra és a valóban értékteremtő felhasználási esetekre kellene koncentrálni.
+- Magyar gyógyszeripari kutatás mutatott rá a chatbotok egészségügyi tájékoztatásának megbízhatósági problémáira.
+- Az RTL új magyar sorozatához mesterséges intelligenciával alakítottak mozgóképpé több évtizedes pécsi archív fotókat.
+
+**A nap fő üzenete:** a mesterséges intelligencia képességeinek növekedésével párhuzamosan az ellenőrizhetőség, az emberi döntési szabadság, a szervezeti felelősség és az alkalmazás tényleges indokoltsága válik meghatározó kérdéssé.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 17.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#négy-amerikai-tagállam-pert-indított-a-világ-vezető-mi-fejlesztői-ellen-és-a-magas-kockázatú-modellek-fejlesztésének-felfüggesztését-kéri">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Jogi felelősség</span></span>
+<span class="emi-ig-adat">4 tagállam</span>
+<span class="emi-ig-adat-cimke">közös keresete a vezető MI-fejlesztők ellen</span>
+<span class="emi-ig-tetel-cim">USA: a magas kockázatú modellek fejlesztésének felfüggesztését kérik a bíróságtól</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#google-egymilliárd-dolláros-egyezség-született-a-gyermekek-mesterségesintelligencia-használatával-kapcsolatos-ügyben">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Gyermekvédelem</span></span>
+<span class="emi-ig-adat">1 Mrd USD</span>
+<span class="emi-ig-adat-cimke">a Google és az FTC egyezségének összege</span>
+<span class="emi-ig-tetel-cim">Google: egyezség a gyermekek adatainak kezelése és a Gemini aktiválása ügyében</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#openai-önálló-amerikai-mesterségesintelligencia-felügyeleti-hatóság-létrehozását-szorgalmazza">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">MI-irányítás</span></span>
+<span class="emi-ig-adat">Új hatóság</span>
+<span class="emi-ig-adat-cimke">vállalati javaslat, nem elfogadott jogszabály</span>
+<span class="emi-ig-tetel-cim">OpenAI: önálló amerikai MI-felügyeleti hatóságot szorgalmaz</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#google-gemini-titanium-több-mint-száz-korábban-ismeretlen-sérülékenységet-találtak-48-óra-alatt-az-új-kiberbiztonsági-modell-segítségével">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Kiberbiztonság</span></span>
+<span class="emi-ig-adat">100+</span>
+<span class="emi-ig-adat-cimke">jelentett új sérülékenység 48 óra alatt (Google-adat)</span>
+<span class="emi-ig-tetel-cim">Google Gemini Titanium: új kiberbiztonsági modell, korlátozott hozzáféréssel</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#google-gemini-live-duplex-1-a-mesterséges-intelligencia-egyszerre-hallgat-beszél-és-értelmezi-a-vizuális-környezetet">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Multimodális MI</span></span>
+<span class="emi-ig-adat">Teljes duplex</span>
+<span class="emi-ig-adat-cimke">egyszerre hallgat, beszél és képet értelmez</span>
+<span class="emi-ig-tetel-cim">Google Gemini Live Duplex 1: természetesebb, valós idejű párbeszéd</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#anthropic-economic-index-gyorsul-a-termelékenység-az-mi-nek-kitett-iparágakban-de-még-nem-látható-általános-relatív-munkanélküliségi-vagy-bérhatás">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Munkaerőpiac</span></span>
+<span class="emi-ig-adat">20%+</span>
+<span class="emi-ig-adat-cimke">termelékenységnövekedés a jobban kitett iparágakban</span>
+<span class="emi-ig-tetel-cim">Anthropic Economic Index: általános munkanélküliségi vagy bérhatás még nem látható</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#databricks-négymilliárd-dolláros-tőkebevonás-és-új-vállalati-tudásra-épülő-mi-architektúra">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">Vállalati MI</span></span>
+<span class="emi-ig-adat">4 Mrd USD</span>
+<span class="emi-ig-adat-cimke">új finanszírozás, 236 milliárd dolláros értékelés mellett</span>
+<span class="emi-ig-tetel-cim">Databricks: tőkebevonás és új, vállalati tudásra épülő MI-architektúra</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI képességeinek növekedésével párhuzamosan a biztonsági állítások bizonyíthatósága és a független külső ellenőrzés válik meghatározó kérdéssé.</p>
+</figure>
+```
+
+## 1. Négy amerikai tagállam pert indított a világ vezető MI-fejlesztői ellen, és a magas kockázatú modellek fejlesztésének felfüggesztését kéri
+
+**Dátum:** 2026. december 16.
+**Kategória:** frontier-MI, állami felügyelet, jogi felelősség, alignment
+**Jelentőség:** 🔴 KIEMELT
+
+Rhode Island, Kentucky, New Hampshire és Új-Mexikó főügyészei közös keresetet nyújtottak be az Egyesült Államok szövetségi bíróságán a világ vezető mesterségesintelligencia-fejlesztő vállalatai ellen.
+
+A két republikánus és két demokrata főügyész által kezdeményezett eljárás célja, hogy a legfejlettebb MI-rendszerek fejlesztését független biztonsági ellenőrzéshez kössék.
+
+### A perben érintett fontosabb vállalatok
+
+- OpenAI.
+- Anthropic.
+- Google és Alphabet.
+- Meta.
+- SpaceX.
+- Alibaba.
+- DeepSeek.
+- Moonshot AI.
+- Z.ai.
+
+A kereset szerint a fejlesztők olyan nagy teljesítményű rendszereket hoznak létre, amelyek működését és potenciális kockázatait nem minden esetben képesek megfelelően ellenőrizni.
+
+### A főügyészek által kért intézkedések
+
+| Terület | Kért intézkedés |
+|---|---|
+| Új magas kockázatú modellek | Fejlesztésük és kiadásuk felfüggesztése megfelelő biztonsági igazolásig |
+| Biztonsági felügyelet | Független szakértők és ellenőrző szervezetek bevonása |
+| Súlyos incidensek | Kötelező jelentési mechanizmus |
+| MI-vel támogatott MI-fejlesztés | Az emberi ellenőrzés nélküli működés korlátozása |
+| Információbiztonság | Fejlett modellek fokozott védelme |
+| Visszaélések bejelentése | A bejelentők jogi védelme |
+| Biztonsági kutatás | A számítási kapacitás legalább 10%-ának biztonsági kutatásokra fordítása |
+
+A kereset nem elsősorban pénzügyi kártérítésre irányul, hanem a fejlesztési folyamatok szabályozására és a bírósági ellenőrzés lehetőségének megteremtésére.
+
+**Források:**
+
+[Rhode Island főügyészsége – Az MI-fejlesztőkkel szembeni eljárás hivatalos dokumentációja](https://riag.ri.gov/ai)
+
+[Associated Press – 4 states sue AI companies to require safety measures before release of high-risk models](https://apnews.com/article/c04a27399f3094ae1889776549b9e252)
+
+[CBS News – 4 states sue Anthropic, OpenAI and others, seeking to halt high-risk AI models](https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/)
+
+### Miért lényeges?
+
+Ez a mai nap egyik legfontosabb nemzetközi MI-biztonsági fejleménye.
+
+A korábbi szabályozási kezdeményezésekhez képest itt már konkrét bírósági eljárásról van szó, amely akár közvetlenül is befolyásolhatja a következő modellgenerációk fejlesztési ütemét.
+
+A per fontos kérdéseket vet fel:
+
+- Ki jogosult megítélni egy fejlett MI-rendszer biztonságát?
+- Milyen bizonyítékok alapján engedélyezhető egy új modell bevezetése?
+- Milyen körülmények között indokolt a fejlesztés felfüggesztése?
+- Hogyan biztosítható a független szakmai ellenőrzés?
+- Mekkora felelősséget viselnek a fejlesztők az előre nem látott következményekért?
+
+**Magyar vonatkozás:** az európai és magyar MI-szabályozás számára is fontos precedenst jelenthet, ha a fejlett modellek biztonsági ellenőrzésének kérdését a bíróságok konkrét fejlesztési kötelezettségekkel kapcsolják össze.
+
+**Fontos:** a kereset benyújtása nem jelenti azt, hogy a bíróság már elrendelte volna a modellek fejlesztésének leállítását. A keresetben szereplő állítások nem azonosak jogerős bírósági megállapításokkal. Az eljárás nem a jelenleg általánosan használt chatbotok teljes betiltására irányul.
+
+---
+
+## 2. Google: egymilliárd dolláros egyezség született a gyermekek mesterségesintelligencia-használatával kapcsolatos ügyben
+
+**Dátum:** december 16.
+**Kategória:** gyermekvédelem, MI-adatvédelem, oktatás, fogyasztói jogok
+**Jelentőség:** 🔴 KIEMELT
+
+Az amerikai Federal Trade Commission (FTC) bejelentette, hogy a Google egymilliárd dollár megfizetéséről állapodott meg a gyermekek személyes adatainak kezelésével és a Gemini automatikus aktiválásával kapcsolatos eljárásban.
+
+Az FTC szerint a Google bizonyos esetekben megfelelő szülői tájékoztatás és hozzájárulás nélkül tette elérhetővé generatív MI-szolgáltatásait a 13 év alatti gyermekek számára.
+
+A problémát tovább súlyosbította, hogy a keresőbe integrált MI-funkciók teljes kikapcsolása korábban nem minden esetben volt biztosított az iskolák és a szülők számára.
+
+### Az egyezség fontosabb elemei
+
+| Terület | Tervezett kötelezettség |
+|---|---|
+| Pénzügyi szankció | 1 milliárd USD |
+| Iskolai Google-keresés | Gemini-alapú chatbotfunkciók nélküli változat biztosítása |
+| Szülői felügyelet | A Gemini ki- és bekapcsolásának lehetősége |
+| Gyermekek személyes adatai | Megfelelő hozzájárulás nélküli adatkezelés korlátozása |
+| Tájékoztatás | Egyértelműbb adatvédelmi és biztonsági információk |
+| Megfelelési rendszer | A gyermekek adatvédelmi követelményeinek folyamatos ellenőrzése |
+
+Az FTC szerint ez az amerikai gyermekek online adatvédelméről szóló COPPA-szabályozás megsértésével kapcsolatos eddigi legnagyobb összegű pénzügyi szankció.
+
+**Források:**
+
+[FTC – A Google egymilliárd dolláros gyermekvédelmi és adatvédelmi egyezségéről szóló hivatalos közlemény](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law)
+
+[FTC – Google Gemini, az ügy hivatalos nyilvántartása](https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini)
+
+[Reuters – Google to pay $1 billion, let schools opt out of AI mode in FTC settlement](https://www.investing.com/news/stock-market-news/exclusivegoogle-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement-5090532)
+
+### Miért lényeges?
+
+Az ügy különösen fontos az oktatási intézmények számára.
+
+A generatív MI oktatási integrációja nem jelentheti automatikusan azt, hogy valamennyi hallgatónak vagy tanulónak kötelezően ilyen technológiát kell használnia.
+
+A felhasználói választás, az adatkezelési átláthatóság és az életkornak megfelelő biztonsági mechanizmusok egyre fontosabb intézményi követelmények.
+
+**Magyar felsőoktatási és közoktatási vonatkozás:** a hazai oktatási intézményeknek is érdemes megvizsgálniuk, hogy digitális szolgáltatásaikban mely MI-funkciók működnek automatikusan, milyen adatokhoz férnek hozzá, és rendelkezésre áll-e MI nélküli alternatíva.
+
+**Fontos:** az egyezség amerikai jogi eljárásban született. A benyújtott egyezségi végzés jogi hatályához bírósági jóváhagyás szükséges. A döntés nem jelent automatikusan azonos kötelezettségeket valamennyi európai szolgáltatásra.
+
+---
+
+## 3. OpenAI: önálló amerikai mesterségesintelligencia-felügyeleti hatóság létrehozását szorgalmazza
+
+**Eredeti kezdeményezés:** december 14–15.
+**Friss nemzetközi beszámoló:** december 16.
+**Kategória:** MI-irányítás, frontier-MI, nemzetközi szabályozás
+**Jelentőség:** 🔴 KIEMELT
+
+Sam Altman, az OpenAI vezérigazgatója és Greg Brockman, a vállalat elnöke amerikai törvényhozókkal és kormányzati tisztviselőkkel egyeztet egy új szövetségi MI-felügyeleti hatóság létrehozásáról.
+
+Az OpenAI elképzelése szerint az új szervezet elsősorban a legnagyobb képességű mesterségesintelligencia-rendszereket felügyelné.
+
+### A javasolt hatósági funkciók
+
+| Funkció | Lehetséges feladat |
+|---|---|
+| Képességküszöbök meghatározása | A különösen veszélyes modellképességek azonosítása |
+| Fejlesztési ellenőrzés | A modellfejlesztési folyamatok vizsgálata |
+| Biztonsági ellenőrző pontok | Kötelező értékelések meghatározott fejlesztési szakaszokban |
+| Hatósági intézkedés | A nem megfelelően biztonságos fejlesztések felfüggesztése |
+| Nemzetközi koordináció | Együttműködés más országok felügyeleti szervezeteivel |
+
+A kezdeményezéshez kapcsolódik, hogy az OpenAI december 16-i hatállyal új emberi jogi kötelezettségvállalási dokumentumot is közzétett.
+
+Ebben a vállalat a nemzetközileg elismert emberi jogok tiszteletben tartása, az emberi döntési szabadság és a felelős technológiai működés mellett foglal állást.
+
+**Források:**
+
+[Associated Press – OpenAI's leaders are pushing for a new federal agency to regulate AI tech](https://apnews.com/article/14e2ef3f802a02e266c9feddda746e7a)
+
+[Axios – OpenAI pitches new federal, global AI agencies](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies)
+
+[OpenAI – Human Rights Commitment, december 16-i hivatalos dokumentum](https://openai.com/policies/human-rights-commitment/)
+
+### Miért lényeges?
+
+A kezdeményezés különösen érdekes a mai első hírben ismertetett amerikai per fényében.
+
+Miközben egyes tagállamok bírósági úton próbálják szigorítani az MI-fejlesztések ellenőrzését, az egyik vezető fejlesztővállalat maga is új szövetségi szabályozási intézmény létrehozását javasolja.
+
+A legfontosabb kérdések közé tartozik, hogy az ilyen hatóság:
+
+- Mennyire lehet független a fejlesztővállalatoktól?
+- Milyen szakmai kompetenciával rendelkezik majd?
+- Milyen jogkörei lehetnek a fejlesztések korlátozására?
+- Hogyan kerülhető el az innováció indokolatlan akadályozása?
+- Hogyan biztosítható a nemzetközi együttműködés?
+
+**Magyar vonatkozás:** az európai AI Office és a nemzeti MI-felügyeleti szervezetek szerepének értékelésében is érdekes összehasonlítási alap lehet az amerikai kezdeményezés.
+
+**Fontos:** jelenleg vállalati szakpolitikai javaslatról van szó. Az amerikai Kongresszus még nem hozta létre az ismertetett új hatóságot. Az OpenAI emberi jogi dokumentuma vállalati kötelezettségvállalás, nem önálló jogszabály.
+
+---
+
+## 4. Google Gemini Titanium: több mint száz korábban ismeretlen sérülékenységet találtak 48 óra alatt az új kiberbiztonsági modell segítségével
+
+**Dátum:** december 16.
+**Kategória:** MI-kiberbiztonság, frontier-modellek, kritikus infrastruktúrák
+**Jelentőség:** 🔴 KIEMELT
+
+A Google DeepMind bemutatta Gemini Titanium nevű, kifejezetten kiberbiztonsági feladatokra optimalizált mesterségesintelligencia-modelljét.
+
+A fejlesztés célja a szoftverhibák felismerésének, a biztonsági javítások előállításának és az összetett információbiztonsági vizsgálatoknak a felgyorsítása.
+
+A Google öt külső biztonsági kutatónak, illetve kutatócsoportnak biztosított előzetes hozzáférést 48 órára.
+
+A vállalat közlése szerint ezen időszak alatt több mint száz korábban ismeretlen, úgynevezett zero-day sérülékenységet azonosítottak és jelentettek.
+
+A feltárt hibák kezelése felelős sérülékenység-bejelentési eljárások keretében történik.
+
+### A fejlesztés fontosabb eredményei
+
+| Mutató | Google által közölt eredmény |
+|---|---:|
+| Külső kutatók és kutatócsoportok | 5 |
+| Előzetes hozzáférés időtartama | 48 óra |
+| Jelentett, korábban ismeretlen sérülékenységek | Több mint 100 |
+| Belső Chromium-vizsgálatok során azonosított új sérülékenységek | 140 |
+| Összetett biztonsági események elemzési sebessége | Több mint 2,3-szeres javulás a korábbi vezető modellhez képest |
+
+### Korlátozott hozzáférés
+
+A Gemini Titanium nem válik általánosan elérhető fogyasztói modellé.
+
+A Google a Fairwind Beacon nevű új hozzáférési szinten keresztül biztosítja a használatot, szigorúbb szervezeti és biztonsági ellenőrzések mellett.
+
+Elsősorban kritikus infrastruktúrák üzemeltetői, ellenőrzött kiberbiztonsági kutatók és megfelelő jogosultsággal rendelkező szervezetek kaphatnak hozzáférést.
+
+### Bejelentett API-árazás
+
+| Felhasználás | Ár |
+|---|---:|
+| Egymillió bemeneti token | 6 USD |
+| Egymillió kimeneti token | 30 USD |
+
+**Források:**
+
+[Google DeepMind – Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+
+[TechCrunch – Google launches Titanium, its first dedicated frontier cyber model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
+
+### Miért lényeges?
+
+A mesterséges intelligencia a kiberbiztonságban egyre kevésbé egyszerű elemzéstámogató eszköz, és egyre inkább összetett biztonsági munkafolyamatokat támogató technológia.
+
+A fejlesztés felgyorsíthatja:
+
+- A szoftverhibák felismerését.
+- A biztonsági javítások előkészítését.
+- A kritikus rendszerek ellenőrzését.
+- Az információbiztonsági incidensek vizsgálatát.
+- A szoftverfejlesztési minőségbiztosítást.
+
+Ugyanakkor a nagy teljesítményű kiberbiztonsági modellek kettős felhasználhatósága jelentős kockázatokat is teremt.
+
+**Magyar vonatkozás:** a hazai kritikus infrastruktúrák, egyetemek, állami szervezetek és pénzügyi intézmények számára felértékelődhet az MI-alapú védekezés, a gyors biztonsági frissítés és a nemzetközi kutatási együttműködés.
+
+**Fontos:** a közölt eredmények a Google saját vizsgálataiból és előzetes tesztprogramjából származnak. A különböző vizsgálatok során azonosított sérülékenységek száma nem adható automatikusan össze. A modell magyarországi kutatói hozzáférésének konkrét feltételei nem ismertek.
+
+---
+
+## 5. Google Gemini Live Duplex 1: a mesterséges intelligencia egyszerre hallgat, beszél és értelmezi a vizuális környezetet
+
+**Dátum:** december 16.
+**Kategória:** multimodális MI, valós idejű kommunikáció, ember–MI interakció
+**Jelentőség:** 🔴 KIEMELT
+
+A Google DeepMind két új, valós idejű kommunikációra optimalizált modellt jelentett be:
+
+- Gemini Live 1.
+- Gemini Live Duplex 1.
+
+A Gemini Live Duplex 1 legfontosabb újdonsága a teljes duplex kommunikáció.
+
+A hagyományos hangalapú MI-rendszerek működése gyakran egymást követő beszélgetési fordulókra épül: először a felhasználó beszél, majd a rendszer válaszol.
+
+A teljes duplex megközelítés ezzel szemben lehetővé teszi, hogy a mesterséges intelligencia párhuzamosan dolgozza fel a beérkező hangot és a saját válaszát, miközben vizuális információkat is értelmezhet.
+
+### A két modell főbb különbségei
+
+| Tulajdonság | Gemini Live 1 | Gemini Live Duplex 1 |
+|---|---|---|
+| Elsődleges cél | Széles körű valós idejű kommunikáció | Természetesebb, párhuzamos interakció |
+| Hangfeldolgozás | Valós idejű | Valós idejű |
+| Videó- és képernyőértelmezés | Támogatott | Támogatott |
+| Egyidejű beszéd és figyelés | Hagyományosabb interakció | Teljes duplex megközelítés |
+| Elsődleges szerep | Általános asszisztensi alkalmazások | Interaktív együttműködés és természetes párbeszéd |
+
+A fejlesztés lehetővé teheti, hogy az MI egy folyamatban lévő beszélgetés közben is reagáljon az új információkra, a felhasználó pedig természetesebb módon egészíthesse ki vagy pontosíthassa az utasításait.
+
+**Forrás:**
+
+[Google DeepMind – Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+
+### Miért lényeges?
+
+A mesterséges intelligenciával történő kommunikáció egyre inkább közelíthet a természetes emberi együttműködéshez.
+
+Ez különösen érdekes lehet:
+
+- Interaktív egyetemi oktatásban.
+- Nyelvtanulásban.
+- Szoftverhasználat oktatásában.
+- Mérnöki és laboratóriumi útmutatásban.
+- Akadálymentesítésben.
+- Valós idejű szakmai mentorálásban.
+
+Egy ilyen rendszer nemcsak a hallgató kérdésére válaszolhat, hanem a feladat végrehajtása közben is segíthet felismerni és javítani a hibákat.
+
+**Magyar felsőoktatási vonatkozás:** új lehetőséget teremthet az intelligens, multimodális oktatási asszisztensek és virtuális tutorok fejlesztésében.
+
+**Fontos:** a természetesebb kommunikáció nem azonos a szakmai megbízhatóság növekedésével. A magyar nyelvű teljesítményt és az oktatási eredményességet külön kell vizsgálni. A modellek valamennyi funkciójának magyarországi elérhetőségét nem ellenőriztem.
+
+---
+
+## 6. Anthropic Economic Index: gyorsul a termelékenység az MI-nek kitett iparágakban, de még nem látható általános relatív munkanélküliségi vagy bérhatás
+
+**Eredeti kutatási közlemény:** december 15.
+**Friss nemzetközi szakmai visszhang:** december 16–17.
+**Kategória:** MI-gazdaság, munkaerőpiac, termelékenység, felsőoktatás
+**Jelentőség:** 🔴 KIEMELT
+
+Az Anthropic közzétette Economic Index kutatássorozatának új jelentését, amely az Egyesült Államok munkaerőpiacán vizsgálja a mesterséges intelligencia alkalmazásával összefüggő gazdasági változásokat.
+
+A kutatók nyilvános gazdasági adatok és saját MI-használati információik alapján hasonlították össze az eltérő mértékben érintett iparágak és foglalkozások fejlődését.
+
+### A jelentés legfontosabb eredményei
+
+| Mutató | Kutatási eredmény |
+|---|---|
+| Termelékenységnövekedés az MI-nek jobban kitett iparágakban 2022 vége óta | Több mint 20% |
+| Termelékenységnövekedés a kevésbé kitett iparágakban | Körülbelül 3% |
+| Az éves termelékenységnövekedés gyorsulásának különbsége a leginkább kitett iparágakban | 6 százalékpont |
+| Relatív munkanélküliségi hatás | Egyelőre nem mutatható ki egyértelmű változás |
+| Relatív bérhatás | Egyelőre nem mutatható ki egyértelmű változás |
+| Pályakezdők foglalkoztatása | Kedvezőtlenebb tendenciák egyes MI-nek kitett foglalkozásokban |
+
+A kutatók szerint az összesített munkaerőpiaci mutatók mögött már megjelenhetnek olyan változások, amelyek később jelentősebb hatással járhatnak.
+
+### Korai figyelmeztető jelek
+
+- Egyes vállalatok visszafogják az új munkatársak felvételét.
+- Átalakulnak a meglévő munkakörök.
+- Bizonyos foglalkozásokban csökken a pályakezdők foglalkoztatása.
+- Mérséklődik egyes informatikai képzések iránti hallgatói érdeklődés.
+- Növekednek a munkavállalók technológiai állásvesztéssel kapcsolatos aggodalmai.
+
+**Forrás:**
+
+[Anthropic – Economic Index report: Undercurrents, decemberi gazdasági és munkaerőpiaci jelentés](https://www.anthropic.com/research/economic-index-december-2026-report)
+
+### Miért lényeges?
+
+Ez a mai összefoglaló egyik legfontosabb gazdasági és felsőoktatási vonatkozású híre.
+
+A kutatás árnyalja az MI munkaerőpiaci hatásairól szóló szélsőséges előrejelzéseket.
+
+Az adatok egyelőre nem mutatnak általános relatív foglalkoztatási összeomlást, miközben bizonyos munkakörökben és korcsoportokban már megjelenhetnek jelentős alkalmazkodási problémák.
+
+Különösen fontos különbséget tenni:
+
+| Makrogazdasági mutató | Korai szerkezeti változás |
+|---|---|
+| Teljes munkanélküliség | Kevesebb pályakezdő állás |
+| Átlagbérek | Egyes szakmai feladatok értékének változása |
+| Ágazati termelékenység | Munkafolyamatok automatizálása |
+| Foglalkoztatottak száma | Új munkatársak felvételének visszafogása |
+
+**Magyar felsőoktatási vonatkozás:** az egyetemek számára nem feltétlenül a meglévő képzések gyors megszüntetése a megfelelő válasz, hanem a képzések tartalmának és a szakmai tapasztalatszerzés lehetőségeinek átalakítása.
+
+**Fontos:** az Anthropic elemzése amerikai gazdasági adatokra épül, és nem igazolja, hogy a teljes megfigyelt termelékenységnövekedést a mesterséges intelligencia okozta volna. A magyar munkaerőpiacra vonatkozó következtetések külön hazai kutatást igényelnek.
+
+---
+
+## 7. Databricks: négymilliárd dolláros tőkebevonás és új, vállalati tudásra épülő MI-architektúra
+
+**Dátum:** december 16.
+**Kategória:** vállalati MI, tudásmenedzsment, autonóm ügynökök, technológiai finanszírozás
+**Jelentőség:** 🔴 KIEMELT
+
+A Databricks bejelentette, hogy négymilliárd dollár értékű új finanszírozást vont be, amelynek keretében a vállalat értékelése elérte a 236 milliárd dollárt.
+
+A vállalat az új finanszírozást elsősorban autonóm vállalati MI-ügynökök és a szervezeti tudás egységes kezelését támogató technológiák fejlesztésére kívánja fordítani.
+
+### A vállalat fontosabb gazdasági mutatói
+
+| Mutató | Bejelentett érték |
+|---|---:|
+| Új finanszírozás | 4 milliárd USD |
+| Vállalatértékelés | 236 milliárd USD |
+| Évesített bevételi ütem | Több mint 8 milliárd USD |
+| Éves bevételnövekedés | Több mint 70% |
+| A platformot használó szervezetek | Több mint 20 000 |
+
+### Unity Ontology: új intézményi tudásréteg
+
+A finanszírozási bejelentés mellett a Databricks bemutatta a Unity Ontology nevű technológiai megközelítést.
+
+Ennek célja, hogy a különböző MI-ügynökök közösen használható, ellenőrzött szervezeti kontextust kapjanak.
+
+Egy ilyen tudásréteg összekapcsolhatja:
+
+- A vállalati adatokat.
+- A szervezeti fogalmakat.
+- Az üzleti szabályokat.
+- A munkafolyamatokat.
+- Az adatbázisokban tárolt információkat.
+- A hozzáférési jogosultságokat.
+- A különböző MI-ügynökök működését.
+
+A vállalat emellett továbbfejleszti Genie nevű autonóm munkaügynökét.
+
+**Források:**
+
+[Databricks – Hivatalos finanszírozási és Unity Ontology termékbejelentés](https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year)
+
+[Reuters – Databricks valued at $236 billion in latest funding round](https://www.investing.com/news/stock-market-news/databricks-valued-at-236-billion-in-latest-funding-round-5090133)
+
+### Kapcsolódó gazdasági fejlemény: 17 milliárd dolláros Anthropic–NVIDIA finanszírozási tárgyalások
+
+A Reuters és a Bloomberg szerint az Anthropic mintegy 17 milliárd dollár értékű finanszírozásról tárgyal NVIDIA-chipek beszerzéséhez.
+
+A konstrukció előkészítésében a Goldman Sachs, az Apollo Global Management és a Blackstone is részt vehet.
+
+A megállapodás az NVIDIA korábban bejelentett, 500 milliárd dolláros infrastruktúra-finanszírozási kezdeményezésének első ilyen tranzakciója lehet.
+
+**Források:**
+
+[Reuters – Goldman, Apollo in talks for Anthropic's $17 billion chip financing](https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601)
+
+[Financial Times – Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal](https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e)
+
+### Miért lényeges?
+
+A Databricks bejelentése különösen fontos az intézményi mesterséges intelligencia fejlődésében.
+
+A szervezetek számára egyre nagyobb értéket képviselhet egy olyan közös tudásréteg, amelyet nemcsak egyetlen chatbot, hanem több különböző MI-modell és autonóm ügynök is használhat.
+
+Az Anthropic finanszírozási tárgyalásai ezzel párhuzamosan rámutatnak arra, milyen nagy tőkeigénnyel jár a globális MI-infrastruktúra fejlesztése.
+
+**Magyar felsőoktatási vonatkozás:** egy egyetem saját intézményi ontológiája, tudásgráfja és szabályozott adatvagyona hosszú távon fontosabb erőforrás lehet, mint egyetlen konkrét nagy nyelvi modell használata.
+
+**Fontos:** a Databricks pénzügyi mutatói vállalati közlésből származnak. Az évesített bevételi ütem nem azonos a lezárt üzleti év auditált bevételével. Az Anthropic 17 milliárd dolláros finanszírozása még tárgyalási szakaszban van, nem lezárt tranzakció.
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 17.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#ey-magyarország-a-magyar-munkavállalók-jelentős-része-egyértelmű-szabályozás-nélkül-használhat-mesterséges-intelligenciát">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Munkahelyi MI</span></span>
+<span class="emi-ig-adat">50%+</span>
+<span class="emi-ig-adat-cimke">szerint munkahelyén nincsenek egyértelmű MI-szabályok</span>
+<span class="emi-ig-tetel-cim">EY Magyarország: sokan egyértelmű szabályozás nélkül használhatnak MI-t</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#miskolci-egyetem-szakmai-vita-az-mi-korszak-felsőoktatásáról-nem-minden-munkafolyamatba-szükséges-mesterséges-intelligenciát-integrálni">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Felsőoktatás</span></span>
+<span class="emi-ig-adat">Véleménycikk</span>
+<span class="emi-ig-adat-cimke">a Miskolci Egyetem adjunktusa a Telexen</span>
+<span class="emi-ig-tetel-cim">Miskolci Egyetem: nem minden munkafolyamatba szükséges MI-t integrálni</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-gyógyszeripari-kutatás-a-chatgpt-a-gemini-és-a-google-mi-összefoglalói-eltérő-egészségügyi-információkat-szolgáltathatnak">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Egészségügyi MI</span></span>
+<span class="emi-ig-adat">58%</span>
+<span class="emi-ig-adat-cimke">márkát említő válasz a hivatalos weboldal hivatkozása nélkül</span>
+<span class="emi-ig-tetel-cim">Magyar gyógyszeripari kutatás: eltérő egészségügyi információk az MI-rendszerektől</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-kreatívipar-mesterséges-intelligenciával-keltették-életre-pécs-több-évtizedes-archív-fényképeit">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Kreatívipar</span></span>
+<span class="emi-ig-adat">80-as évek</span>
+<span class="emi-ig-adat-cimke">Laufer László pécsi fotói mozgóképként</span>
+<span class="emi-ig-tetel-cim">RTL: mesterséges intelligenciával keltették életre Pécs archív fényképeit</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI eredményes alkalmazása nem azonos az általános vagy kötelező használatával: egyértelmű szabályok, szakmai ellenőrzés és indokolt felhasználás kell hozzá.</p>
+</figure>
+```
+
+A mai magyar blokkban a munkahelyi MI-irányítás, a felsőoktatási kompetenciafejlesztés, az egészségügyi MI-válaszok megbízhatósága és a kreatívipari alkalmazások kerülnek előtérbe.
+
+---
+
+## 1. EY Magyarország: a magyar munkavállalók jelentős része egyértelmű szabályozás nélkül használhat mesterséges intelligenciát
+
+**Dátum:** december 16.
+**Kategória:** magyar vállalati MI, adatvédelem, Shadow AI, szervezeti irányítás
+**Jelentőség:** 🔴 KIEMELT MAGYAR HÍR
+
+Az EY új, a 18–59 éves magyarországi lakosság körében végzett reprezentatív kutatásának eredményei szerint jelentős szabályozási és információbiztonsági hiányosságok mutatkoznak a mesterséges intelligencia munkahelyi alkalmazásában.
+
+A megkérdezettek több mint fele szerint munkahelyén nincsenek egyértelmű szabályok arra vonatkozóan, hogyan használhatják a mesterségesintelligencia-eszközöket.
+
+Az MI-t alkalmazó válaszadók körülbelül egynegyede elsősorban saját regisztrációval hozzáférhető szolgáltatásokat használ.
+
+### A kutatás kiemelt eredményei
+
+| Mutató | Eredmény |
+|---|---:|
+| Egyértelmű munkahelyi MI-szabályokat hiányoló válaszadók | Több mint 50% |
+| Elsősorban saját regisztrációval elérhető MI-eszközöket használók | Körülbelül 25% az MI-t használó válaszadók körében |
+| Vizsgált korcsoport | 18–59 év |
+| Fő kockázat | Ellenőrizetlen szervezeti adatkezelés |
+
+### Mi a Shadow AI?
+
+A Shadow AI olyan mesterségesintelligencia-használatot jelent, amely a szervezet hivatalos informatikai, adatvédelmi vagy biztonsági ellenőrzési rendszerén kívül történik.
+
+Kockázatot jelenthet például, ha egy munkatárs saját MI-fiókjában dolgoz fel:
+
+- Bizalmas szerződéseket.
+- Hallgatói vagy ügyféladatokat.
+- Belső intézményi dokumentumokat.
+- Pénzügyi információkat.
+- Nem publikált kutatási eredményeket.
+- Védett programkódokat.
+
+Az EY szerint a szervezeteknek célszerű felmérniük a tényleges MI-használati gyakorlatot, majd megfelelő vállalati eszközöket és egyértelmű szabályokat biztosítaniuk.
+
+**Források:**
+
+[Önadózó – Sürgősen tisztázniuk kell a magyar cégeknek a munkahelyi AI-használat szabályait, december 16.](https://www.onadozo.hu/hirek/surgosen-tisztazniuk-kell-a-magyar-cegeknek-a-munkahelyi-ai-hasznalat-szabalyait-14661)
+
+[EY Magyarország – Az EU AI Act szerepköreinek ára: Ön fejlesztő vagy felhasználó?](https://www.ey.com/hu_hu/insights/law/ai-act-szerepkorok-kotelezettsegek)
+
+### Miért lényeges?
+
+Ez a mai nap egyik legfontosabb magyar intézményi MI-híre.
+
+A mesterséges intelligencia ellenőrizetlen használata nemcsak adatvédelmi, hanem szerzői jogi, információbiztonsági és szervezeti felelősségi problémákat is okozhat.
+
+Az intézmények számára ugyanakkor a teljes tiltás sem feltétlenül jelent hatékony megoldást.
+
+A megfelelő megközelítés inkább a biztonságos, támogatott és dokumentált MI-használat feltételeinek kialakítása lehet.
+
+**Felsőoktatási vonatkozás:** a Gábor Dénes Egyetem és más magyar egyetemek számára különösen fontos lehet az oktatói, kutatói, hallgatói és adminisztratív MI-használat eltérő szabályainak meghatározása.
+
+**Fontos:** a felmérés teljes elsődleges kutatási dokumentumát nem sikerült közvetlenül elérnem. A százalékos adatokat az EY kutatását ismertető december 16-i szakmai közlemény alapján közlöm. A felmérés lakossági válaszokra, nem valamennyi magyar vállalat informatikai auditjára épül.
+
+---
+
+## 2. Miskolci Egyetem: szakmai vita az MI-korszak felsőoktatásáról – nem minden munkafolyamatba szükséges mesterséges intelligenciát integrálni
+
+**Dátum:** december 17.
+**Kategória:** magyar felsőoktatás, MI-kompetenciák, kritikus gondolkodás, munkaerőpiac
+**Jelentőség:** 🔴 KIEMELT MAGYAR HÍR
+
+Csépányi-Fürjes László, a Miskolci Egyetem Informatikai Intézetének adjunktusa a Telexen ma megjelent véleménycikkében reagált Vinnai Balázs, az IVSZ elnökének december 10-i írására.
+
+Az IVSZ elnöke korábban azt hangsúlyozta, hogy Magyarország versenyképességének egyik meghatározó akadálya az MI-t hatékonyan használni képes szakemberek hiánya.
+
+A miskolci egyetemi oktató szerint ugyanakkor önmagában az MI-használat arányának növelése nem lehet megfelelő oktatási vagy gazdasági cél.
+
+### A véleménycikk főbb állításai
+
+- Az algoritmikus gondolkodás továbbra is nélkülözhetetlen szakmai alapkompetencia.
+- A rendszerszintű gondolkodás és a hibák megértése nem váltható ki egyszerű eszközhasználattal.
+- Nem minden vállalati folyamat esetében indokolt mesterséges intelligenciát alkalmazni.
+- Az egyetemek feladata túlmutat az aktuális piaci eszközök oktatásán.
+- A hallgatók elmélyült, elemző gondolkodását meg kell őrizni és fejleszteni.
+- A vállalatoknak tartósabban kell együttműködniük az egyetemekkel.
+- A szakmai gyakorlatok és pályakezdő álláslehetőségek biztosítása különösen fontos.
+
+A szerző arról is beszámol, hogy a Miskolci Egyetemen már oktatnak mesterséges intelligenciát, és a terület alapképzési szintű továbbfejlesztésére is készülnek.
+
+### Két eltérő, de részben összeegyeztethető szakmai megközelítés
+
+| IVSZ megközelítése | A miskolci oktató megközelítése |
+|---|---|
+| A gyakorlati MI-kompetenciák gyors fejlesztése | A tartós szakmai alapkompetenciák megőrzése |
+| A vállalati MI-használat növelése | Az indokolt felhasználási esetek kiválasztása |
+| Gyors alkalmazkodás a piaci igényekhez | Hosszú távú szakmai gondolkodás |
+| A termelékenységi lehetőségek kiaknázása | Az emberi és gépi feladatok tudatos elhatárolása |
+
+**Források:**
+
+[Telex – Csépányi-Fürjes László: Ami ma zajlik, az nem más, mint az MI agyonerőltetése](https://telex.hu/velemeny/2026/12/17/mesterseges-intelligencia-munkaeropiac-felsoktatas)
+
+[Telex – Vinnai Balázs korábbi véleménycikke: Nem informatikusból van kevés, hanem az MI-t használni képes magyarból](https://telex.hu/velemeny/2026/12/10/nem-informatikusbol-van-keves-hanem-az-mi-t-hasznalni-kepes-magyarbol)
+
+### Miért lényeges?
+
+Ez a mai nap egyik legfontosabb magyar felsőoktatási fejleménye, mert közvetlenül érinti az egyetemi MI-stratégiák alapvető kérdését.
+
+A cél nem feltétlenül az, hogy a hallgatók minden feladatban mesterséges intelligenciát használjanak, hanem hogy képesek legyenek eldönteni:
+
+- Mikor indokolt az MI alkalmazása?
+- Mely feladatokat érdemes delegálni?
+- Mikor szükséges önálló emberi problémamegoldás?
+- Hogyan ellenőrizhető az MI eredménye?
+- Milyen esetekben rontja a technológia a munka minőségét?
+
+A két megközelítés közötti szakmai vita különösen érdekes a Gábor Dénes Egyetem és más magyar informatikai, műszaki és gazdasági képzéseket folytató intézmények számára.
+
+**Fontos:** a publikáció egyetemi oktató által jegyzett véleménycikk, nem reprezentatív kutatás vagy hivatalosan elfogadott miskolci egyetemi MI-stratégia. Az alapképzésre vonatkozó megjegyzés előkészítési irányt jelez, nem már meghirdetett új szakot.
+
+---
+
+## 3. Magyar gyógyszeripari kutatás: a ChatGPT, a Gemini és a Google MI-összefoglalói eltérő egészségügyi információkat szolgáltathatnak
+
+**Eredeti szakmai beszámoló:** december 15.
+**Friss magyar sajtóbeszámoló:** december 16.
+**Kategória:** magyar egészségügyi MI, gyógyszerbiztonság, forráskritika
+**Jelentőség:** 🔴 KIEMELT MAGYAR HÍR
+
+Az eSCom Intelligence AI közzétette Magyar Pharma AI-helyzetkép 2026 című vizsgálatának eredményeit.
+
+A kutatás azt elemezte, hogy a Magyarországon forgalmazott gyógyszerekkel, étrend-kiegészítőkkel és egyéb egészségügyi termékekkel kapcsolatban milyen információkat adnak a vezető generatív MI-rendszerek.
+
+### A kutatás fontosabb adatai
+
+| Mutató | Érték |
+|---|---:|
+| Vizsgált márkák | 18 |
+| Magyar nyelvű kérdések | 108 |
+| Vizsgált MI-rendszerek | 3 |
+| Összes futtatás | 324 |
+| Érdemi válaszok | 303 |
+| Összes vizsgált hivatkozás | 1838 |
+| A gyártó vagy termék hivatalos weboldalát nem tartalmazó, márkát említő válaszok | 58% |
+
+A kutatás a ChatGPT, a Gemini és a Google keresőjében megjelenő MI-alapú összefoglalók válaszait hasonlította össze.
+
+### A vizsgálatban azonosított problémák
+
+- Eltérő információk a gyógyszerek adagolásáról.
+- A készítmények különböző változatainak összekeverése.
+- A hivatalos terméktájékoztatók nem következetes használata.
+- Jelentős eltérések a felhasznált internetes forrásokban.
+- Kereskedelmi és egészségügyi weboldalak vegyes alkalmazása.
+
+**Források:**
+
+[RTL – Mielőtt gyógyszerről kérdezed az AI-t, ezt jobb, ha tudod](https://rtl.hu/tudomany-tech/2026/12/16/mielott-gyogyszerrol-kerdezed-az-ai-t-ezt-jobb-ha-tudod)
+
+[PharmaOnline – Webpatikákra és egészségportálokra támaszkodik az AI a gyártók helyett](https://pharmaonline.hu/cikk/webpatikakra-es-egeszsegportalokra-tamaszkodik-az-ai-a-gyartok-helyett)
+
+### Miért lényeges?
+
+A vizsgálat arra mutat rá, hogy a generatív mesterséges intelligencia nyelvileg meggyőző válaszai nem feltétlenül jelentenek szakmailag megbízható egészségügyi tájékoztatást.
+
+A forrásválasztás különösen fontos a magyar gyógyszerpiacon, ahol egy nemzetközi modell más országokban forgalmazott készítményekre vagy eltérő alkalmazási előírásokra is támaszkodhat.
+
+**Magyar felsőoktatási vonatkozás:** a hazai egészségügyi, informatikai és gyógyszerészeti képzésekben különösen fontos lehet az MI-válaszok szakmai validálásának, a hiteles források kiválasztásának és a magyar nyelvű egészségügyi benchmarkok fejlesztésének oktatása.
+
+**Fontos:** a kutatás korlátozott számú termékre és kérdésre terjedt ki. Nem tekinthető valamennyi MI-modell teljes körű klinikai validálásának. Az 58%-os adat a gyártói weboldalak hivatkozási gyakoriságát mutatja, nem a hibás egészségügyi válaszok arányát.
+
+Gyógyszeradagolási kérdésekben továbbra is a hivatalos betegtájékoztató, az alkalmazási előírás és az orvos vagy gyógyszerész tájékoztatása az irányadó.
+
+---
+
+## 4. Magyar kreatívipar: mesterséges intelligenciával keltették életre Pécs több évtizedes archív fényképeit
+
+**Dátum:** december 16.
+**Kategória:** magyar kreatívipar, generatív videó, kulturális örökség
+**Jelentőség:** 🟠 FONTOS MAGYAR VONATKOZÁS
+
+Az RTL december végén induló Ígéret című sorozatához generatív mesterséges intelligencia segítségével dolgozták fel Laufer László fotóriporter nyolcvanas években készült pécsi fényképeit.
+
+Az archív állóképekből mozgóképes jeleneteket készítettek, amelyek történelmi városképeket és hétköznapi élethelyzeteket jelenítenek meg.
+
+A technológia alkalmazásakor az alkotóknak emberi utómunkát is kellett végezniük, mivel a generatív rendszer nem minden esetben állított elő megfelelő vagy történelmileg hiteles vizuális részleteket.
+
+### A technológia alkalmazási lehetőségei
+
+| Terület | Lehetséges alkalmazás |
+|---|---|
+| Archív fotók | Mozgóképes feldolgozás |
+| Történelmi városképek | Oktatási rekonstrukció |
+| Kulturális örökség | Digitális múzeumi tartalmak |
+| Dokumentumfilmek | Szemléltető jelenetek |
+| Egyetemi oktatás | Interaktív történelmi és kulturális tananyagok |
+
+**Forrás:**
+
+[RTL – Így keltek életre a 80-as évek pécsi fotói: az AI csinált videót belőlük az RTL új sorozatához](https://rtl.hu/fokusz/2026/12/16/igeret-sorozat-mesterseges-intelligencia-pecs-archiv-fotok)
+
+### Miért lényeges?
+
+A generatív mesterséges intelligencia nemcsak új vizuális tartalmak előállítására, hanem meglévő kulturális és történelmi gyűjtemények új típusú bemutatására is alkalmas lehet.
+
+A magyar közgyűjtemények, levéltárak, múzeumok és egyetemek jelentős digitalizált képanyaggal rendelkezhetnek, amely új oktatási és kulturális felhasználási lehetőségeket kínálhat.
+
+Ugyanakkor különösen fontos megkülönböztetni az eredeti történelmi dokumentumot a mesterséges intelligenciával létrehozott rekonstrukciótól.
+
+**Fontos:** a generált mozgások és színek nem feltétlenül tükröznek valóban megtörtént eseményeket. Az MI-vel animált archív képek nem tekinthetők eredeti történelmi filmfelvételeknek. A felhasználás során az eredeti alkotások jogi helyzetét és a generált tartalom egyértelmű jelölését is figyelembe kell venni.
+
+---
+
+# 📊 DECEMBER 17. LEGFONTOSABB MI-TRENDJEI
+
+## 1. Az MI-biztonsági vita a vállalati önszabályozástól a kikényszeríthető külső ellenőrzés felé mozdul
+
+A négy amerikai tagállam által indított per és az OpenAI új hatósági kezdeményezése együttesen fontos változást jelez.
+
+| Korábbi megközelítés | Új fejlődési irány |
+|---|---|
+| Önkéntes vállalati vállalások | Kikényszeríthető biztonsági követelmények |
+| Belső modellértékelés | Független külső ellenőrzés |
+| Fejlesztői döntés a modellkiadásról | Hatósági vagy bírósági felülvizsgálat lehetősége |
+| Eseti incidensjelentés | Szabályozott jelentési mechanizmus |
+| Kockázati figyelmeztetések | Konkrét fejlesztési korlátozások lehetősége |
+
+**Következtetés:** a mesterséges intelligencia technológiai fejlődésének következő szakaszában egyre fontosabbá válhat a biztonsági állítások bizonyíthatósága.
+
+---
+
+## 2. A nagy teljesítményű MI-modellekhez való hozzáférés differenciálódik
+
+A Gemini Titanium bejelentése tovább erősíti azt a technológiai irányt, amelyben nem minden modellképesség válik automatikusan általánosan hozzáférhetővé.
+
+| Hozzáférési szint | Jellemző felhasználás |
+|---|---|
+| Nyilvános fogyasztói modellek | Általános feladatok |
+| Vállalati szolgáltatások | Ellenőrzött szervezeti munkafolyamatok |
+| Specializált MI-modellek | Szakterületi alkalmazások |
+| Ellenőrzött kutatói hozzáférés | Érzékeny kutatási feladatok |
+| Kiemelt biztonságú környezetek | Nagy kockázatú technológiai képességek |
+
+**Következtetés:** az egyetemek és kutatóintézetek számára felértékelődhet a nemzetközi kutatási partnerségek és az ellenőrzött hozzáférési programok szerepe.
+
+---
+
+## 3. Az intézményi tudásréteg egyre fontosabbá válik az MI-modellek mellett
+
+A Databricks Unity Ontology fejlesztése arra mutat rá, hogy a jövőben a szervezeti tudás strukturált kezelése önálló technológiai jelentőséget kaphat.
+
+Egy intézmény mesterségesintelligencia-rendszerének lehetséges összetevői:
+
+| Rendszerréteg | Feladat |
+|---|---|
+| Adatréteg | Dokumentumok, adatbázisok és nyilvántartások |
+| Szemantikai réteg | Fogalmak és összefüggések |
+| Szabályozási réteg | Intézményi előírások és jogosultságok |
+| Modellréteg | Nagy nyelvi és specializált modellek |
+| Ügynökréteg | Automatizált munkafolyamatok |
+| Ellenőrzési réteg | Emberi felügyelet és minőségbiztosítás |
+
+**Következtetés:** a hosszú távú intézményi MI-stratégiában a saját tudásbázisok és szemantikai kapcsolatok kialakítása fontosabb lehet, mint egyetlen technológiai szolgáltató kizárólagos használata.
+
+---
+
+## 4. A mesterséges intelligencia munkaerőpiaci hatása először a foglalkozások szerkezetében jelentkezhet
+
+Az Anthropic gazdasági kutatása alapján az összesített foglalkoztatási adatok viszonylagos stabilitása mellett már megjelenhetnek jelentős szerkezeti változások.
+
+Különösen fontos területek:
+
+- A pályakezdők elhelyezkedési lehetőségei.
+- A hagyományos junior munkakörök átalakulása.
+- A szakmai tapasztalatszerzés módja.
+- A vállalati munkaerő-felvételi gyakorlat.
+- Az informatikai és gazdasági képzések iránti kereslet.
+- Az önálló szakmai felelősség jelentősége.
+
+**Következtetés:** a felsőoktatásnak nem pusztán az MI-eszközök kezelésére, hanem az átalakuló szakmai környezetben történő önálló munkavégzésre kell felkészítenie a hallgatókat.
+
+---
+
+## 5. Az MI használatának indokoltsága önálló szakmai kompetenciává válik
+
+A Miskolci Egyetem oktatójának mai véleménycikke, az EY magyar felmérése és a gyógyszeripari vizsgálat ugyanarra az alapvető kérdésre mutat rá.
+
+Nem minden technológiailag megvalósítható MI-alkalmazás jelent tényleges szakmai előnyt.
+
+| Döntési kérdés | Értékelési szempont |
+|---|---|
+| Szükséges-e az MI használata? | Tényleges hozzáadott érték |
+| Megbízható-e az eredmény? | Szakmai ellenőrizhetőség |
+| Használhatók-e az adatok? | Adatvédelem és jogosultság |
+| Ki felel az eredményért? | Emberi és intézményi felelősség |
+| Van-e egyszerűbb megoldás? | Alternatív technológiák |
+| Megéri-e az alkalmazás? | Költség, idő és eredményesség |
+
+**Következtetés:** az MI-jártasság egyik legfontosabb eleme nemcsak annak tudása, hogyan alkalmazható a mesterséges intelligencia, hanem annak felismerése is, hogy mikor nem érdemes alkalmazni.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | December 17. kiemelt fejleménye |
+|---|---|
+| Frontier-MI biztonság | Négy amerikai tagállam bírósági eljárása |
+| Gyermekvédelem | Google–FTC: egymilliárd dolláros egyezség |
+| Nemzetközi szabályozás | OpenAI: önálló MI-felügyeleti hatóság javaslata |
+| Kiberbiztonság | Gemini Titanium: több mint száz új sérülékenység jelentése 48 óra alatt |
+| Multimodális MI | Gemini Live Duplex 1 |
+| MI és munkaerőpiac | Anthropic Economic Index |
+| Vállalati tudásmenedzsment | Databricks Unity Ontology |
+| MI-finanszírozás | Databricks: 4 milliárd USD új tőke |
+| Számítási infrastruktúra | Anthropic: 17 milliárd USD lehetséges chipfinanszírozás |
+| Magyar vállalati MI | EY: hiányos munkahelyi MI-szabályozás |
+| Magyar felsőoktatás | Miskolci Egyetem: vita az MI-használat indokoltságáról |
+| Magyar egészségügyi MI | Gyógyszerinformációs chatbotvizsgálat |
+| Magyar kreatívipar | Archív pécsi fotók MI-alapú animálása |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG ÉS A FELSŐOKTATÁS SZÁMÁRA
+
+## 1. A magyar egyetemeken célszerű egységes, de szerepkörönként differenciált MI-irányítási rendszert kialakítani
+
+Az EY kutatása alapján a mesterséges intelligencia tényleges használata sok esetben megelőzheti a szervezeti szabályozás fejlődését.
+
+A felsőoktatásban különböző felhasználói csoportok eltérő feladatokat végeznek és különböző érzékenységű adatokat kezelnek.
+
+| Felhasználói csoport | Kiemelt szabályozási terület |
+|---|---|
+| Hallgatók | Tanulmányi feladatok és tudományos integritás |
+| Oktatók | Tananyagfejlesztés és hallgatói értékelés |
+| Kutatók | Kutatási adatok és publikációs etika |
+| Adminisztratív munkatársak | Személyes adatok és belső dokumentumok |
+| Intézményi vezetők | Döntéstámogatás és felelősség |
+| Informatikai fejlesztők | Modellintegráció és információbiztonság |
+
+A teljes körű tiltás helyett célszerű lehet megfelelő intézményi alternatívákat biztosítani, és ezek használatát szakmai képzéssel támogatni.
+
+---
+
+## 2. A felsőoktatásban az MI-használat mellett az MI mellőzésének képességét is érdemes oktatni
+
+A Miskolci Egyetem oktatójának véleménye alapján az MI-kompetenciafejlesztésben új szemléletre lehet szükség.
+
+A hallgatónak nemcsak a technológia alkalmazását kell elsajátítania, hanem azt is, hogy felismerje azokat a helyzeteket, amelyekben az MI használata nem indokolt.
+
+### Javasolt hallgatói kompetenciaterületek
+
+| Kompetencia | Elvárt képesség |
+|---|---|
+| Feladatelemzés | A probléma pontos meghatározása |
+| Technológiaválasztás | A megfelelő eszköz kiválasztása |
+| MI-alkalmazás | Hatékony feladatdelegálás |
+| Önálló problémamegoldás | Gépi segítség nélküli szakmai működés |
+| Forráskritika | Megbízható információk azonosítása |
+| Minőségbiztosítás | Hibák felismerése és javítása |
+| Etikai mérlegelés | Az MI-használat indokoltságának megítélése |
+| Felelősségvállalás | Szakmai döntések megvédése |
+
+Ez a megközelítés különösen fontos lehet a Gábor Dénes Egyetem informatikai és műszaki képzéseiben, valamint az intézmény MI-jártassági programjainak továbbfejlesztésében.
+
+A fenti kompetenciamodell saját módszertani javaslat.
+
+---
+
+## 3. Érdemes egyetemi intézményi ontológiát és tudásgráfot kialakítani
+
+A Databricks új fejlesztése alapján az egyetemek számára különösen érdekes lehet saját intézményi szemantikai tudásréteg létrehozása.
+
+Egy ilyen rendszer nemcsak dokumentumokat tárolna, hanem az egyetemi működés fogalmai és szereplői közötti kapcsolatokat is strukturáltan kezelné.
+
+### Egy lehetséges egyetemi tudásmodell
+
+| Tudásterület | Példák |
+|---|---|
+| Képzések | Szakok, tantárgyak, specializációk |
+| Kompetenciák | Tanulási eredmények, előfeltételek |
+| Oktatók | Szakterületek, kutatási kompetenciák |
+| Kutatások | Projektek, publikációk, partnerek |
+| Intézményi szabályok | Szabályzatok, eljárások |
+| Adminisztráció | Ügytípusok, határidők, felelősségi körök |
+| Minőségbiztosítás | Akkreditációs és értékelési követelmények |
+| Külső kapcsolatok | Vállalati együttműködések, szakmai gyakorlatok |
+
+Az így kialakított tudásréteg több különböző MI-modellel és autonóm ügynökkel is összekapcsolható lehet.
+
+**A stratégiai előny:** az egyetem saját tudásvagyona hordozhatóbbá válhat, és kevésbé függhet egyetlen MI-szolgáltató technológiai döntéseitől.
+
+---
+
+## 4. Az egyetemi kiberbiztonsági képzésekben önálló területként érdemes kezelni az MI-alapú védelmet
+
+A Gemini Titanium fejlesztése azt mutatja, hogy a mesterséges intelligencia jelentősen átalakíthatja az információbiztonsági szakemberek munkáját.
+
+Kiemelt oktatási és kutatási területek lehetnek:
+
+- Biztonságos szoftverfejlesztés.
+- MI-vel támogatott kódaudit.
+- Automatizált sérülékenység-felismerés.
+- Biztonsági javítások ellenőrzése.
+- Autonóm ügynökök jogosultságkezelése.
+- Információbiztonsági incidensek elemzése.
+- Az MI-rendszerek sajátos biztonsági kockázatai.
+- Felelős sérülékenység-bejelentési eljárások.
+
+A képzésnek a technológiai képességek mellett az etikai, jogi és szakmai felhasználási korlátokra is ki kell térnie.
+
+---
+
+## 5. A pályakezdők szakmai tapasztalatszerzését intézményi szinten kell támogatni
+
+Az Anthropic új gazdasági jelentése alapján az MI hatása először bizonyos junior munkakörökben és felvételi gyakorlatokban válhat érzékelhetővé.
+
+A magyar felsőoktatás számára ezért különösen fontos lehet:
+
+- A vállalati projektalapú oktatás.
+- Az egyetemi gyakorlati fejlesztőműhelyek.
+- A hallgatói kutatási programok.
+- A szakmai mentorálás.
+- A valós üzleti és mérnöki problémák megoldása.
+- A vállalatokkal közösen szervezett szakmai kihívások.
+- A hallgatók önálló döntési és ellenőrzési képességeinek fejlesztése.
+
+A hosszú távú cél annak biztosítása, hogy a hallgatók akkor is valódi szakmai tapasztalatot szerezhessenek, ha a korábban pályakezdőkre bízott egyszerűbb feladatokat egyre gyakrabban mesterséges intelligencia végzi el.
+
+---
+
+# 📅 KÖVETENDŐ ESEMÉNYEK ÉS HATÁRIDŐK
+
+| Időpont | Követendő fejlemény |
+|---|---|
+| 2026. december 19. | A magyar MI- és hírközlési rendeletmódosítás társadalmi egyeztetésének határideje |
+| 2026. december vége | Az RTL MI-vel feldolgozott archív képeket is alkalmazó új sorozatának indulása |
+| 2027 eleje | Az Anthropic–NVIDIA finanszírozási tárgyalások lehetséges lezárása |
+| Folyamatos | A négy amerikai tagállam MI-fejlesztőkkel szembeni perének alakulása |
+| Folyamatos | A Google–FTC egyezség bírósági jóváhagyása |
+| Folyamatos | A Gemini Titanium hozzáférési programjának bővítése |
+| Folyamatos | Az OpenAI szövetségi MI-felügyeleti hatóságra vonatkozó kezdeményezése |
+
+**Kapcsolódó források:**
+
+[Magyarország Kormánya – MI-rendeletmódosítás társadalmi egyeztetése](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-mesterseges-intelligenciaval-es-elektronikus-hirkozlessel-osszefuggo-egyes-kormanyrendeletek-modositasarol)
+
+[Rhode Island főügyészsége – Az MI-fejlesztők elleni per dokumentációja](https://riag.ri.gov/ai)
+
+[FTC – Google Gemini, az ügy hivatalos nyilvántartása](https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini)
+
+[Google DeepMind – Gemini Titanium és Fairwind Beacon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A kiadást friss internetes forráskeresés alapján állítottam össze, elsősorban december 16–17-i közleményekből és sajtóbeszámolókból.
+- Az elsődleges hatósági, vállalati és kutatási dokumentumokat részesítettem előnyben.
+- A december 16-i kiadásban szereplő G20-nyilatkozatot, Lyria 4-et, matematikai bizonyításokat és magyar fintechinterjút új érdemi fejlemény hiányában nem ismételtem meg.
+- A négy amerikai tagállam keresetét folyamatban lévő jogi eljárásként ismertettem. Nem született még olyan bírósági döntés, amely általánosan leállította volna az érintett modellfejlesztéseket.
+- A Google egymilliárd dolláros egyezségét az FTC hivatalos közleménye és ügyirat-nyilvántartása alapján ismertettem.
+- Az OpenAI új hatósági kezdeményezése szakpolitikai javaslat, nem elfogadott jogszabály.
+- A Gemini Titanium eredményei fejlesztői mérések és előzetes kutatói tesztek alapján kerültek az összefoglalóba.
+- A Gemini Live Duplex 1 működését saját gyakorlati teszttel nem vizsgáltam.
+- Az Anthropic gazdasági kutatása december 15-i, a friss szakmai visszhang miatt szerepel a mai kiadásban.
+- Az Anthropic gazdasági vizsgálata nem bizonyít közvetlen okozati összefüggést a teljes termelékenységnövekedés és az MI-használat között.
+- A Databricks pénzügyi adatait hivatalos vállalati közlemény és Reuters-beszámoló alapján ismertettem.
+- Az Anthropic chipfinanszírozási tárgyalásainak adatai sajtóértesüléseken alapulnak.
+- Az EY magyar felmérésének teljes elsődleges dokumentumát nem sikerült közvetlenül ellenőrizni.
+- A Miskolci Egyetem oktatójának véleménycikkét egyéni szakmai álláspontként, nem hivatalos intézményi döntésként ismertettem.
+- A magyar gyógyszeripari kutatás eredményei szakmai sajtóbeszámolókból származnak. Teljes független klinikai validálást nem vizsgáltam.
+- Az RTL archívfelvétel-feldolgozását konkrét magyar kreatívipari alkalmazásként szerepeltettem.
+- Egyes nemzetközi gazdasági források előfizetéshez kötöttek lehetnek.
+- A hírek jelentőségi besorolása, a trendértékelések, az egyetemi tudásmodell és a stratégiai felsőoktatási javaslatok saját szakmai következtetések.
+
+---
+
+**Napi összegzés – 2026. december 17.: A mesterséges intelligencia fejlődésében egyre meghatározóbbá válik a technológiai képességek, az emberi ellenőrzés és az intézményi felelősség egyensúlya. A vezető MI-fejlesztők ellen indított amerikai per, a Google gyermekvédelmi egyezsége és az OpenAI új felügyeleti kezdeményezése azt mutatja, hogy a szabályozási kérdések egyre közvetlenebbül befolyásolhatják a technológia fejlődését. Ezzel párhuzamosan a Gemini Titanium, a Gemini Live Duplex és a Databricks intézményi tudásrétege új alkalmazási lehetőségeket nyit meg. Magyarország számára a mai hírek egyik legfontosabb tanulsága, hogy a mesterséges intelligencia eredményes alkalmazása nem azonos annak általános vagy kötelező használatával. A valódi versenyelőnyt a stabil szakmai alapkompetenciák, a saját intézményi tudásvagyon, a megfelelő biztonsági szabályozás és a mesterséges intelligencia tudatos, ellenőrizhető, indokolt alkalmazása teremtheti meg.**
