@@ -59,7 +59,11 @@ A diasor itt az oldalon is lapozható (az alsó menüvel vagy a Tovább gombbal)
 
 # A műhely felvétele
 
-A műhelyről készült videófelvétel a YouTube-on tekinthető meg; a link új lapon nyílik.
+A műhelyről készült videófelvétel itt az oldalon is lejátszható, vagy külön lapon a YouTube-on is megnyitható.
+
+::: {.emi-video}
+<iframe src="https://www.youtube-nocookie.com/embed/cYHEXt75irk" title="A mesterséges intelligencia a gyakorlatban – a Copilot-műhely videófelvétele" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="width:100%; aspect-ratio:16/9; border:1px solid rgba(127,127,127,.35); border-radius:8px;"></iframe>
+:::
 
 [Felvétel megnyitása a YouTube-on](https://youtu.be/cYHEXt75irk){.btn .btn-outline-primary target="_blank" rel="noopener"}
 
