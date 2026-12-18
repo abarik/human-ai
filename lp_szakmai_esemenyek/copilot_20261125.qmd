@@ -41,6 +41,10 @@ Helyszín
 Diasor
 
 : [Copilot az egyetemi mindennapokban – a műhely diasora](../lp_rovid_ismertetok/online_workshop_20261125_Copilot.html)
+
+Felvétel
+
+: [A műhely videófelvétele (YouTube)](https://youtu.be/cYHEXt75irk){target="_blank" rel="noopener"}
 :::
 
 # A műhely diasora
@@ -52,6 +56,12 @@ A diasor itt az oldalon is lapozható (az alsó menüvel vagy a Tovább gombbal)
 :::
 
 [Diasor megnyitása új lapon](../lp_rovid_ismertetok/online_workshop_20261125_Copilot.html){.btn .btn-outline-primary target="_blank" rel="noopener"}
+
+# A műhely felvétele
+
+A műhelyről készült videófelvétel a YouTube-on tekinthető meg; a link új lapon nyílik.
+
+[Felvétel megnyitása a YouTube-on](https://youtu.be/cYHEXt75irk){.btn .btn-outline-primary target="_blank" rel="noopener"}
 
 # Rövid beszámoló
 
@@ -69,6 +79,7 @@ A műhely összegzése szerint ugyanazt az eszközt a céltól függően máské
 
 # Kapcsolódó anyagok
 
+- [A műhely videófelvétele (YouTube)](https://youtu.be/cYHEXt75irk){target="_blank" rel="noopener"}
 - [Copilot az egyetemi mindennapokban – a műhely diasora](../lp_rovid_ismertetok/online_workshop_20261125_Copilot.html)
 - [Hujber-Mitru Szilvia bemutatkozó oldala](../kutatocsoportrol/hujber-mitru-szilvia.qmd)
 - [A mesterséges intelligencia ma – Abari Kálmán októberi online workshopja](honlap_20261028.qmd)
