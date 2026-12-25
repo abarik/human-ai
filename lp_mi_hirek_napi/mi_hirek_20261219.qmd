@@ -1,0 +1,998 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. december 19."
+author: "OpenAI - ChatGpt"
+date: "2026-12-19"
+temak: ["OpenAI: az emberi kutatók egyre nehezebben követik az autonóm MI-ügynökök kutatási döntéseit", "Anthropic: korlátozzák a Claude következő generációinak MI-modellfejlesztési kutatási képességeit", "Anthropic és Google: jelentős kutatási finanszírozással támogatják az MI által megfogalmazott tudományos hipotézisek ellenőrzését"]
+---
+
+**Hírlezárás:** 2026. december 19., 09:04 (CET)
+**Vizsgált időszak:** elsősorban 2026. december 17–19.
+**Tartalom:** 7 nemzetközi hír és 5 magyar vonatkozás.
+**Kiemelt témák:** az MI-fejlesztés emberi ellenőrzése, automatizált tudományos kutatás, biológiai felfedezések, valós idejű multimodális MI, robotika, európai technológiai szuverenitás, magyar versenyképesség és felsőoktatási innováció.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A mai hírösszefoglaló egyik legfontosabb megállapítása, hogy miközben a mesterséges intelligencia egyre eredményesebben támogatja saját technológiai fejlődését, az emberi kutatók számára egyre nehezebbé válhat az automatizált kutatási folyamatok teljes megértése.
+
+Az OpenAI belső vizsgálatában a kutatók az általuk legfontosabbnak minősített MI-döntések mindössze 51%-át tudták helyesen azonosítani. Ezzel párhuzamosan az Anthropic újabb korlátozásokat jelentett be a nagy nyelvi modellek fejlesztésével kapcsolatos kutatásokban.
+
+A tudományos alkalmazások területén ugyanakkor jelentős előrelépés történt: az Anthropic akár 100 millió dolláros támogatási programot indít az MI által megfogalmazott biológiai feltevések ellenőrzésére, a Google pedig szintén új kutatásfinanszírozási kezdeményezést jelentett be.
+
+**A nap legfontosabb fejleményei:**
+
+- Az OpenAI kutatói egyre nehezebben követik az autonóm MI-ügynökök által meghozott kutatási döntéseket.
+- Az Anthropic következő Opus modellje korlátozni fogja a nagy nyelvi modellek előtanításával kapcsolatos kutatási feladatokat.
+- A Claude Conjectures program több száz biológiai kutatási feltevést tesz nyilvánosan hozzáférhetővé, akár 100 millió dolláros kutatási finanszírozással.
+- A Google új támogatási programmal segíti az MI által előállított tudományos hipotézisek kísérleti ellenőrzését.
+- A Thinking Machines Lab elérhetővé tette Inkling Interaction modelljének korlátozott előzetes változatát, amely folyamatos kommunikáció közben párhuzamos munkafolyamatokat végezhet.
+- Neel Nanda, a Google DeepMind modellértelmezhetőségi kutatásainak egyik vezetője távozott a vállalattól, mert elégtelennek tartja a biztonsági kutatások fejlődési ütemét.
+- A Physical Intelligence új robotikai modellje összetettebb, hosszabb fizikai munkafolyamatokat támogat; a vállalat sajtóértesülések szerint több mint 1,5 milliárd dollárnyi finanszírozást vont be.
+- A francia Mistral AI 229 millió euró értékű, állami garanciával támogatott infrastruktúra-finanszírozáshoz jutott.
+- A Magyar Közgazdasági Társaság szakértői szerint a magyar vállalatok MI-alkalmazásában jelentős lemaradás mutatkozik.
+- A BME német és lengyel egyetemekkel közös, MI-ügynökök fejlesztésére koncentráló oktatási programot valósít meg.
+- Lezárult a magyar alapítású aiMotive felvásárlása: a vállalat a Qualcomm tulajdonába került.
+- Egy magyarországi iskolai fenyegetéssel kapcsolatos rendőrségi ügy rámutatott az MI-szolgáltatók és a hatóságok együttműködésének jelentőségére.
+- Ma jár le a magyar MI-felügyeleti és hírközlési rendeletmódosítás társadalmi egyeztetési határideje.
+
+**A nap fő üzenete:** a mesterséges intelligencia fejlődésében egyre kevésbé a megoldások előállítása, és egyre inkább azok megértése, ellenőrzése, kísérleti igazolása és felelős alkalmazása jelentheti a meghatározó emberi hozzáadott értéket.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 19.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#openai-az-emberi-kutatók-egyre-nehezebben-követik-az-autonóm-mi-ügynökök-kutatási-döntéseit">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Emberi ellenőrzés</span></span>
+<span class="emi-ig-adat">51%</span>
+<span class="emi-ig-adat-cimke">a legfontosabb MI-döntések helyes emberi azonosítása</span>
+<span class="emi-ig-tetel-cim">OpenAI: a kutatók egyre nehezebben követik az MI-ügynökök kutatási döntéseit</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#anthropic-korlátozzák-a-claude-következő-generációinak-mi-modellfejlesztési-kutatási-képességeit">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Modellbiztonság</span></span>
+<span class="emi-ig-adat">Előtanítás</span>
+<span class="emi-ig-adat-cimke">erre a kutatási területre irányul a korlátozás</span>
+<span class="emi-ig-tetel-cim">Anthropic: korlátozott MI-fejlesztési képességek a következő Opus modelltől</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#anthropic-és-google-jelentős-kutatási-finanszírozással-támogatják-az-mi-által-megfogalmazott-tudományos-hipotézisek-ellenőrzését">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Tudományos MI</span></span>
+<span class="emi-ig-adat">100 M USD</span>
+<span class="emi-ig-adat-cimke">a Claude Conjectures támogatási keretének felső határa</span>
+<span class="emi-ig-tetel-cim">Anthropic és Google: finanszírozás az MI által felvetett hipotézisek ellenőrzésére</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#thinking-machines-lab-az-inkling-interaction-folyamatos-kommunikáció-közben-több-autonóm-munkafolyamatot-is-kezelhet">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Multimodális MI</span></span>
+<span class="emi-ig-adat">410 Mrd</span>
+<span class="emi-ig-adat-cimke">körülbelüli teljes paraméterszám</span>
+<span class="emi-ig-tetel-cim">Thinking Machines Lab: Inkling Interaction, párbeszéd közben párhuzamos munka</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#google-deepmind-távozott-a-modellértelmezhetőségi-kutatások-egyik-vezetője-az-mi-fejlesztések-biztonsági-kockázatai-miatt">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">MI-biztonság</span></span>
+<span class="emi-ig-adat">Neel Nanda</span>
+<span class="emi-ig-adat-cimke">a METR szervezetnél folytatná munkáját</span>
+<span class="emi-ig-tetel-cim">Google DeepMind: biztonsági aggályok miatt távozott az egyik kutatásvezető</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#physical-intelligence-hosszabb-fizikai-munkafolyamatokat-végző-robotikai-mi-modell-és-több-mint-15-milliárd-dolláros-finanszírozás">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Robotika</span></span>
+<span class="emi-ig-adat">1,5 Mrd USD+</span>
+<span class="emi-ig-adat-cimke">új finanszírozás sajtóértesülések szerint</span>
+<span class="emi-ig-tetel-cim">Physical Intelligence: π₁ modell hosszabb fizikai munkafolyamatokra</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#mistral-ai-229-millió-eurós-francia-állami-garanciával-támogatott-mi-infrastruktúra-finanszírozás">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">Európai MI</span></span>
+<span class="emi-ig-adat">229 M EUR</span>
+<span class="emi-ig-adat-cimke">hitel, részleges francia állami garanciával</span>
+<span class="emi-ig-tetel-cim">Mistral AI: finanszírozás a számítási infrastruktúra bővítésére</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> A megoldások előállítása helyett egyre inkább azok megértése, ellenőrzése és kísérleti igazolása jelentheti a meghatározó emberi hozzáadott értéket.</p>
+</figure>
+```
+
+## 1. OpenAI: az emberi kutatók egyre nehezebben követik az autonóm MI-ügynökök kutatási döntéseit
+
+**Dátum:** 2026. december 18.
+**Kategória:** automatizált MI-kutatás, alignment, emberi ellenőrzés
+**Jelentőség:** 🔴 KIEMELT
+
+Az OpenAI közzétette Staying in the loop: Measuring human oversight of agent-mediated AI research című kutatását, amely azt vizsgálja, milyen mértékben értik meg a vállalat kutatói az általuk alkalmazott MI-ügynökök döntéseit.
+
+A kutatás szerint az autonóm rendszerek már nemcsak előre meghatározott kísérleteket hajtanak végre, hanem egyre gyakrabban maguk is meghatározzák a kísérleti módszertan egyes részleteit.
+
+### A vizsgálat legfontosabb eredményei
+
+| Mutató | Eredmény |
+|---|---:|
+| Vizsgált belső kontextusablakok | 150 000 |
+| Vizsgált időszak | 2026. április 1. – november 30. |
+| A Codex kutatástervezési döntéseinek növekedése | 16-szoros |
+| A használati forgalom növekedése | 8-szoros |
+| Kutatási beszélgetések legalább egy ügynöki tervezési döntéssel | 20% |
+| A legfontosabbnak minősített döntések helyes emberi azonosítása | 51% |
+| Véletlenszerű válaszadás referenciaértéke | 33% |
+
+A kutatók teljesítménye meghaladta a véletlenszerű válaszadásét, azonban az eredmények szerint még a legfontosabbnak tartott döntéseknél is jelentős információvesztés történhet.
+
+A vizsgálat azt is megállapította, hogy az újabban csatlakozott kutatók kevésbé ismerték a belső kutatási rendszerek működését, mint régebb óta dolgozó kollégáik.
+
+Ugyanakkor pozitív eredményeket is azonosítottak: az MI-ügynökök segíthetnek a döntésekhez szükséges információk összegyűjtésében, miközben a végső felelősség az embernél maradhat.
+
+### A kutatási döntések öt szintje
+
+| Szint | Döntéstípus |
+|---:|---|
+| 1. | Egyedi kísérleti beállítás |
+| 2. | Módszertani döntés |
+| 3. | Kísérleti terv kialakítása |
+| 4. | Kutatási kérdés meghatározása |
+| 5. | Kutatási irány kiválasztása |
+
+A jelentés szerint az első három szinten jelentős növekedés figyelhető meg, a magasabb szintű kutatási döntések automatizálására egyelőre kevesebb példát találtak.
+
+### Miért lényeges?
+
+Ez a mai nap egyik legfontosabb tudományos és MI-biztonsági fejleménye.
+
+Az emberi felügyelet önmagában nem feltétlenül elegendő, ha a felügyeletet végző szakember nem érti megfelelően az automatizált rendszer döntéseit.
+
+A tudományos kutatásokban ez közvetlenül érintheti a reprodukálhatóságot, a kísérleti eredmények értelmezését és a szakmai felelősséget.
+
+**Magyar felsőoktatási vonatkozás:** a hallgatók és kutatók MI-kompetenciáinak fejlesztésében külön hangsúlyt érdemelhet az automatizált kutatási döntések dokumentálása, visszakövethetősége és önálló szakmai megvédése.
+
+**Fontos:** az 51%-os eredmény nem azt jelenti, hogy az MI-rendszerek döntéseinek 49%-a hibás volt. A mutató azt méri, hogy a kutatók mennyire tudták azonosítani az ügynök által ténylegesen meghozott döntést. Belső vállalati vizsgálatról van szó, nem általános kutatói teljesítménymérésről.
+
+**Források:**
+
+[OpenAI – Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research/)
+
+[OpenAI – Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding/)
+
+---
+
+## 2. Anthropic: korlátozzák a Claude következő generációinak MI-modellfejlesztési kutatási képességeit
+
+**Dátum:** december 18.
+**Kategória:** frontier-MI, modellbiztonság, automatizált MI-fejlesztés
+**Jelentőség:** 🔴 KIEMELT
+
+Az Anthropic bejelentette, hogy következő Opus modelljétől kezdődően korlátozni fogja a nagy nyelvi modellek előtanításával kapcsolatos kutatási feladatokat.
+
+A vállalat emellett módosította a nyilvánosan kiadott modellek tanításának bizonyos elemeit annak érdekében, hogy lassítsa az MI-kutatási és modellfejlesztési képességeik növekedését.
+
+A cél az, hogy a nyilvánosan elérhető Claude-modellek ezen a speciális területen ne haladják meg jelentősen a Claude Opus 5.5 képességeit.
+
+### A korlátozások várható hatása
+
+| Terület | Bejelentett megközelítés |
+|---|---|
+| Nagy nyelvi modellek előtanítása | Korlátozott kutatási támogatás |
+| Általános szoftverfejlesztés | Nem célzott korlátozási terület |
+| Más típusú gépi tanulási modellek | Általában továbbra is támogatott |
+| Korábbi Claude-modellek | Bizonyos blokkolt feladatok folytathatók |
+| Belső Anthropic kutatási modellek | E konkrét korlátozások nem vonatkoznak rájuk |
+| Felhasználói tájékoztatás | Láthatóvá teszik a korlátozások aktiválását |
+
+A vállalat döntésének hátterében az a kockázat áll, hogy az MI-rendszerek egyre hatékonyabban járulhatnak hozzá újabb, még fejlettebb MI-rendszerek létrehozásához.
+
+Az Anthropic szerint ennek gyorsulása meghaladhatja a megfelelő emberi ellenőrzési és biztonsági módszerek fejlődési ütemét.
+
+### Miért lényeges?
+
+Ez fontos változás a nyilvánosan hozzáférhető MI-modellek fejlesztési filozófiájában.
+
+A vállalat nemcsak a kész modellek káros felhasználását kívánja korlátozni, hanem bizonyos kutatási képességek fejlődési ütemét is tudatosan mérsékelné.
+
+Ezzel párhuzamosan új kérdés merül fel a tudományos kutatás szabadsága, a legitim egyetemi felhasználás és a technológiai biztonság közötti egyensúlyról.
+
+**Magyar felsőoktatási vonatkozás:** az MI-kutatással foglalkozó egyetemek számára felértékelődhetnek a nyílt súlyú modellek, a saját számítási környezetek és a közvetlen nemzetközi kutatási együttműködések.
+
+**Fontos:** az Anthropic nem tiltja meg általánosságban a gépi tanulással vagy a programozással kapcsolatos feladatokat. A bejelentett korlátozások elsősorban a nagy nyelvi modellek előtanítására és az ehhez kapcsolódó kutatásra irányulnak. A vállalat elismeri, hogy a korlátozások tévesen legitim feladatokat is érinthetnek.
+
+**Források:**
+
+[Anthropic – Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+
+[Reuters – Anthropic expands Claude safeguards, to block pretraining research](https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077)
+
+---
+
+## 3. Anthropic és Google: jelentős kutatási finanszírozással támogatják az MI által megfogalmazott tudományos hipotézisek ellenőrzését
+
+**Eredeti bejelentések:** december 17.
+**Anthropic-közlemény aktualizálása:** december 18.
+**Kategória:** tudományos MI, biotechnológia, kutatásfinanszírozás
+**Jelentőség:** 🔴 KIEMELT
+
+Az Anthropic bemutatta Claude Conjectures nevű kutatási kezdeményezését, amelyben a Claude-ügynökök nyilvánosan hozzáférhető tudományos adatbázisok elemzésével új biológiai kutatási feltevéseket azonosítottak.
+
+A vállalat több száz, emberi kutatók által előzetesen értékelt feltevést tett nyilvánosan hozzáférhetővé.
+
+Az Anthropic akár 100 millió dolláros támogatási keretet biztosítana azoknak a kutatócsoportoknak, amelyek vállalják a kiválasztott feltevések kísérleti vizsgálatát.
+
+### A Claude Conjectures program főbb jellemzői
+
+| Terület | Bejelentett információ |
+|---|---|
+| Előzetesen azonosított kutatási lehetőségek | Több tízezer |
+| Nyilvánosan közzétett, válogatott feltevések | Több száz |
+| Teljes támogatási keret | Akár 100 millió USD |
+| Fő tudományterület | Molekuláris biológia |
+| Kutatási adatok | Nyilvános tudományos adatbázisok |
+| Kísérleti ellenőrzés | Független kutatócsoportok bevonása |
+| Pályázatok értékelésének kezdete | 2027 januárjának első hete |
+
+A nyilvános katalógus célja, hogy a kutatók megismerhessék a feltevéseket, az azok mellett szóló bizonyítékokat és a további vizsgálati lehetőségeket.
+
+Az Anthropic azt is ösztönzi, hogy a támogatott kutatócsoportok a negatív kísérleti eredményeket is hozzák nyilvánosságra.
+
+### Kapcsolódó Google-kezdeményezés
+
+A Google.org és a Google DeepMind szintén új tudományos támogatási alapot hozott létre.
+
+A Research Activation Fund kilenc kutatószervezetnek biztosít finanszírozást, számítási kapacitást és hozzáférést fejlett MI-rendszerekhez.
+
+A program többek között daganatos betegségek, ritka betegségek és mezőgazdasági problémák kutatását támogatja.
+
+### A tudományos munkafolyamat lehetséges átalakulása
+
+| Hagyományos kutatási folyamat | MI-vel támogatott folyamat |
+|---|---|
+| Szakirodalom feldolgozása | Nagy adatállományok automatizált elemzése |
+| Emberi hipotézisalkotás | Emberi és MI-alapú hipotézisalkotás |
+| Kutatási kérdések kiválasztása | Nagy számú lehetőség rangsorolása |
+| Kísérlettervezés | MI-vel támogatott tervezés |
+| Laboratóriumi ellenőrzés | Független kísérleti validálás |
+| Tudományos publikáció | Ellenőrzött eredmények közlése |
+
+### Miért lényeges?
+
+A tudományos mesterséges intelligencia fejlődésével a kutatási ötletek előállításának költsége jelentősen csökkenhet.
+
+A szűk keresztmetszet egyre inkább a kísérleti kapacitás, a megfelelő szakterületi szakértelem és az eredmények tudományos értékelése lehet.
+
+**Magyar vonatkozás:** a magyar egyetemek, gyógyszeripari kutatóhelyek és HUN-REN intézetek számára érdemes megvizsgálni a nemzetközi MI-alapú kutatási programokhoz való kapcsolódás lehetőségét.
+
+**Fontos:** a több száz közzétett feltevés nem jelent ugyanennyi igazolt tudományos felfedezést. A támogatási keret felső határ, nem már kifizetett finanszírozás. A magyar kutatócsoportokra vonatkozó valamennyi pályázati jogosultsági feltételt külön nem ellenőriztem.
+
+**Források:**
+
+[Anthropic – Claude Conjectures, hivatalos kutatási és támogatási program](https://www.anthropic.com/conjectures)
+
+[Google – A new fund to help scientists validate AI-generated ideas](https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/)
+
+---
+
+## 4. Thinking Machines Lab: az Inkling Interaction folyamatos kommunikáció közben több autonóm munkafolyamatot is kezelhet
+
+**Eredeti bejelentés:** december 17.
+**Friss nemzetközi beszámolók:** december 18–19.
+**Kategória:** multimodális MI, autonóm ügynökök, valós idejű együttműködés
+**Jelentőség:** 🔴 KIEMELT
+
+A Thinking Machines Lab bemutatta az Inkling Interaction modell nyilvánosan kipróbálható előzetes változatát.
+
+A rendszer egyik meghatározó újítása, hogy nem szükséges megszakítani a felhasználóval folytatott kommunikációt akkor sem, amikor az MI hosszabb számítási vagy elemzési feladatokat végez.
+
+A modell párhuzamos munkafolyamatokat indíthat, figyelheti azok előrehaladását, és az eredményeket visszaintegrálhatja a folyamatban lévő beszélgetésbe.
+
+### Az Inkling Interaction fontosabb képességei
+
+| Funkció | Alkalmazási lehetőség |
+|---|---|
+| Valós idejű hangfeldolgozás | Folyamatos párbeszéd |
+| Videó- és képernyőértelmezés | Interaktív munkatámogatás |
+| Párhuzamos munkafolyamatok | Több feladat egyidejű kezelése |
+| Proaktív visszajelzés | Hibák és további lehetőségek jelzése |
+| Külső eszközök használata | Fejlesztői integráció |
+| Összetett érvelés delegálása | További MI-modellek bevonása |
+| Teljes paraméterszám | Körülbelül 410 milliárd |
+| Aktív paraméterek | Körülbelül 11,6 milliárd |
+
+A fejlesztők többek között interaktív matematikai oktatási, szoftverhasználati és vizuális adatfeldolgozási példákat mutattak be.
+
+### Miért lényeges?
+
+A tegnapi és tegnapelőtti MI-fejlesztésekhez kapcsolódva az Inkling Interaction újabb példája annak, hogy az ember és az MI közötti együttműködés a hagyományos kérdés-válasz modell helyett folyamatos, interaktív munkavégzéssé alakulhat.
+
+Különösen értékes lehet az olyan oktatási helyzetekben, amelyekben az MI nem kész megoldást ad, hanem figyeli a hallgató munkáját, és megfelelő időpontban visszajelzést biztosít.
+
+**Magyar felsőoktatási vonatkozás:** ilyen rendszerekre épülhetnek intelligens programozási tutorok, interaktív mérnöki oktatóalkalmazások és virtuális szakmai mentorok.
+
+**Fontos:** a nyilvános tesztváltozat jelenleg korlátozottan, az Egyesült Államokban érhető el. Az API-hozzáférés fokozatosan bővül. A magyar nyelvű kommunikáció minőségét és a magyarországi elérhetőséget nem sikerült igazolni. A fejlesztői demonstrációk nem bizonyítják automatikusan a pedagógiai eredményességet.
+
+**Források:**
+
+[Thinking Machines Lab – Introducing Inkling Interaction](https://thinkingmachines.ai/news/inkling-interaction/)
+
+[SiliconANGLE – Thinking Machines debuts multimodal Inkling Interaction model](https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/)
+
+[The Next Web – Thinking Machines opens Inkling Interaction, its real-time AI, to US users](https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai)
+
+---
+
+## 5. Google DeepMind: távozott a modellértelmezhetőségi kutatások egyik vezetője az MI-fejlesztések biztonsági kockázatai miatt
+
+**Személyes bejelentés:** december 18.
+**Nemzetközi sajtóbeszámolók:** december 18–19.
+**Kategória:** MI-biztonság, modellértelmezhetőség, kutatói felelősség
+**Jelentőség:** 🔴 KIEMELT
+
+Neel Nanda, a Google DeepMind mechanisztikus modellértelmezhetőségi kutatásainak korábbi vezetője bejelentette távozását a vállalattól.
+
+A kutató a Guardianben megjelent véleménycikkében azzal indokolta döntését, hogy a fejlett MI-rendszerek képességei szerinte gyorsabban fejlődnek, mint az azok megértésére és biztonságos ellenőrzésére rendelkezésre álló módszerek.
+
+Nanda a független modellértékeléssel foglalkozó METR szervezetnél kívánja folytatni munkáját.
+
+### Mi a mechanisztikus modellértelmezhetőség?
+
+A mechanisztikus értelmezhetőség célja annak megértése, hogy a neurális hálózatok belső számítási folyamatai miként eredményezik a megfigyelhető viselkedést.
+
+A kutatási terület többek között azt vizsgálja, hogyan lehet feltárni az MI-rendszerek döntési mechanizmusait, belső reprezentációit és esetleges nem kívánt működési mintázatait.
+
+### Miért lényeges?
+
+A kutató távozása különösen érdekes a mai OpenAI-vizsgálat és az Anthropic új kutatási korlátozásainak fényében.
+
+A három fejlemény együttesen arra mutat rá, hogy a mesterséges intelligencia fejlődési sebessége és az emberi ellenőrzés képessége közötti kapcsolat az iparág egyik központi kérdésévé vált.
+
+A modellértelmezhetőség a jövőben nemcsak elméleti kutatási terület, hanem a fejlett rendszerek értékelésének és biztonságos bevezetésének fontos eleme lehet.
+
+**Magyar felsőoktatási vonatkozás:** az értelmezhető mesterséges intelligencia, a neurális hálózatok vizsgálata és a formális ellenőrzés önálló kutatási és képzési irányként is erősíthető.
+
+**Fontos:** a kutató által megfogalmazott kockázati előrejelzések egyéni szakmai álláspontot tükröznek. Nem bizonyítják, hogy a fejlett MI-rendszerek feletti emberi ellenőrzés már megszűnt volna. Az Associated Press beszámolója szerint a Google nem adott azonnali választ a távozással kapcsolatos megkeresésre.
+
+**Források:**
+
+[The Guardian – Neel Nanda: I’m resigning from Google DeepMind. We must slow AI development – now](https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development)
+
+[Associated Press – Second Google engineer resigns publicly amid AI concerns](https://apnews.com/article/fd1a6e106b8c44c65e6a79ed0a0fbab1)
+
+---
+
+## 6. Physical Intelligence: hosszabb fizikai munkafolyamatokat végző robotikai MI-modell és több mint 1,5 milliárd dolláros finanszírozás
+
+**Eredeti bejelentés és sajtóértesülések:** december 16–17.
+**Friss szakmai visszhang:** december 18.
+**Kategória:** fizikai MI, robotika, ipari automatizáció
+**Jelentőség:** 🔴 KIEMELT
+
+A Physical Intelligence bemutatta π₁ nevű új robotikai MI-modelljét, amely összetett, több egymásra épülő fizikai művelet végrehajtását támogatja.
+
+A fejlesztés központi célja, hogy a robotok ne kizárólag rövid, önálló mozdulatokat hajtsanak végre, hanem hosszabb munkafolyamatokat is képesek legyenek megtervezni és elvégezni.
+
+A bemutatott alkalmazások között szerepelnek háztartási és ipari feladatok, többek között tárgyak rendezése és kábelkötegek összeszerelése.
+
+### A fejlesztés és finanszírozás főbb adatai
+
+| Mutató | Közölt érték |
+|---|---:|
+| Új modell | π₁ |
+| Új finanszírozás | Több mint 1,5 milliárd USD |
+| Vállalatértékelés | 20,6 milliárd USD |
+| Fizikai feladatok időhorizontja a vizsgált benchmarkon | Közel 7 perc |
+| Fő technológiai terület | Általános célú robotvezérlés |
+
+A Reuters és a Forbes szerint a finanszírozási fordulót az Avenir és a Lux Capital vezette.
+
+### Miért lényeges?
+
+A fizikai mesterséges intelligencia egyik legfontosabb kihívása, hogy a robotok egyetlen művelet helyett összetett feladatsorokat is megbízhatóan végre tudjanak hajtani.
+
+Ez jelentős lehetőségeket teremthet a gyártásban, a logisztikában, az elektronikai összeszerelésben és más ipari folyamatokban.
+
+A tegnapi hírösszefoglalóban ismertetett debreceni humanoid robotikai kompetenciaközpont miatt a fejlemény Magyarország számára különösen érdekes.
+
+**Fontos:** a közel hétperces időhorizont meghatározott kutatási benchmarkra vonatkozik. Nem általános garancia valamennyi fizikai feladat sikeres autonóm végrehajtására. A finanszírozási adatokat a Reuters és a Forbes sajtóértesülései alapján ismertetem; a teljes tranzakció hivatalos vállalati dokumentációját nem ellenőriztem.
+
+**Források:**
+
+[Reuters / The Economic Times – Physical Intelligence launches new model after raising $1.5 billion in new round](https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms)
+
+[The Next Web – Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1](https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1)
+
+---
+
+## 7. Mistral AI: 229 millió eurós, francia állami garanciával támogatott MI-infrastruktúra-finanszírozás
+
+**Dátum:** december 17.
+**Friss stratégiai jelentőség:** december 18–19.
+**Kategória:** európai MI, technológiai szuverenitás, adatközpontok
+**Jelentőség:** 🔴 KIEMELT
+
+A francia Mistral AI 229 millió euró értékű hitelfinanszírozást szerzett számítási infrastruktúrájának bővítésére.
+
+A beruházás a Párizstól délre található Les Ulis térségében megvalósuló számítási kapacitások fejlesztését támogatja.
+
+A konstrukcióban több francia és nemzetközi pénzügyi intézmény vesz részt, a francia állam pedig a Bpifrance Assurance Export közreműködésével részleges garanciát biztosít.
+
+### A finanszírozás főbb jellemzői
+
+| Terület | Bejelentett információ |
+|---|---|
+| Finanszírozás összege | 229 millió EUR |
+| Finanszírozási forma | Hitel |
+| Cél | MI-számítási kapacitás bővítése |
+| Helyszín | Les Ulis, Franciaország |
+| Állami szerep | Részleges pénzügyi garancia |
+
+A fejlemény kiegészíti a tegnapi hírösszefoglalóban bemutatott Mistral 5 Nano és Flash modellbejelentéseket.
+
+### Miért lényeges?
+
+Az európai mesterséges intelligencia versenyképességéhez nemcsak fejlett modellekre, hanem megfelelő számítási infrastruktúrára és finanszírozási konstrukciókra is szükség van.
+
+A francia modell azt mutatja, hogy az állam nem feltétlenül kizárólag közvetlen támogatásokkal vagy saját adatközpontok létrehozásával segítheti az MI-iparágat.
+
+A magántőke, a banki finanszírozás és az állami kockázatmegosztás kombinációja szintén fontos eszköz lehet.
+
+**Magyar vonatkozás:** a hazai MI-számítási infrastruktúra tervezésekor érdemes vizsgálni az állami, banki, vállalati és európai finanszírozási formák együttes alkalmazhatóságát.
+
+**Fontos:** a 229 millió euró hitelfinanszírozás, nem vissza nem térítendő állami támogatás. A beruházás teljes költségét és a garanciavállalás pontos feltételeit nem sikerült teljes körűen ellenőrizni.
+
+**Forrás:**
+
+[Data Center Dynamics – Mistral AI secures €229m in state-backed debt funding](https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/)
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 19.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">5 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#magyar-közgazdasági-társaság-jelentős-a-magyar-vállalatok-mi-alkalmazási-lemaradása-miközben-a-munkaerőpiaci-hatások-bizonytalanok">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Versenyképesség</span></span>
+<span class="emi-ig-adat">51. hely</span>
+<span class="emi-ig-adat-cimke">Magyarország az ismertetett IMD-rangsorban, 70 országból</span>
+<span class="emi-ig-tetel-cim">Magyar Közgazdasági Társaság: lemaradás a vállalatok MI-alkalmazásában</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#bme-német-és-lengyel-egyetemekkel-közös-mi-ügynökök-fejlesztésére-épülő-oktatási-program-indult">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Felsőoktatás</span></span>
+<span class="emi-ig-adat">3 egyetem</span>
+<span class="emi-ig-adat-cimke">magyar, német és lengyel hallgatók közös programja</span>
+<span class="emi-ig-tetel-cim">BME: nemzetközi oktatási program MI-ügynökök fejlesztésére</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-technológiai-fejlemény-a-qualcomm-lezárta-a-magyar-alapítású-aimotive-felvásárlását">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Járműipari MI</span></span>
+<span class="emi-ig-adat">dec. 15.</span>
+<span class="emi-ig-adat-cimke">a felvásárlás lezárásának napja</span>
+<span class="emi-ig-tetel-cim">Qualcomm: lezárult a magyar alapítású aiMotive felvásárlása</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-rendőrségi-ügy-nemzetközi-mi-szolgáltatói-jelzés-alapján-intézkedtek-egy-iskolai-fenyegetéssel-kapcsolatban">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Gyermekvédelem</span></span>
+<span class="emi-ig-adat">dec. 18.</span>
+<span class="emi-ig-adat-cimke">rendőrségi közlemény; az eljárás folyamatban van</span>
+<span class="emi-ig-tetel-cim">Nemzeti Nyomozó Iroda: intézkedés MI-szolgáltatói jelzés alapján</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-mi-szabályozás-ma-jár-le-a-hatósági-felügyelethez-kapcsolódó-rendeletmódosítás-társadalmi-egyeztetési-határideje">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">MI-szabályozás</span></span>
+<span class="emi-ig-adat">dec. 19.</span>
+<span class="emi-ig-adat-cimke">a társadalmi egyeztetés határideje</span>
+<span class="emi-ig-tetel-cim">Magyar MI-felügyelet: három kormányrendelet tervezett módosítása</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> A technológiai infrastruktúra mellett a szervezeti alkalmazkodóképesség, a vezetői tudás és a gyakorlati felsőoktatási innováció teremthet tartós versenyelőnyt.</p>
+</figure>
+```
+
+A mai hazai blokk középpontjában a magyar gazdaság MI-alkalmazási lemaradása, az autonóm ügynökök egyetemi oktatása, a magyar járműipari MI-fejlesztések nemzetközi hasznosítása, a gyermekvédelem és a hazai szabályozási környezet áll.
+
+---
+
+## 1. Magyar Közgazdasági Társaság: jelentős a magyar vállalatok MI-alkalmazási lemaradása, miközben a munkaerőpiaci hatások bizonytalanok
+
+**Friss magyar szakmai publikáció:** december 19., 07:00.
+**Kategória:** magyar MI-stratégia, versenyképesség, munkaerőpiac
+**Jelentőség:** 🔴 KIEMELT MAGYAR HÍR
+
+A Portfolio oldalán megjelent MKT Blog-beszámoló a Magyar Közgazdasági Társaság Innovációs és Intellektuális Tőke Szakosztályának szakmai kerekasztal-beszélgetését ismerteti.
+
+A rendezvényen Csath Magdolna és más gazdasági szakértők a magyar vállalatok technológiai alkalmazkodóképességét, a vezetői kompetenciákat és az MI munkaerőpiaci következményeit vizsgálták.
+
+### A beszámolóban idézett fontosabb adatok
+
+| Mutató | Közölt érték |
+|---|---:|
+| Magyarország összesített helyezése az ismertetett IMD-rangsorban | 51. hely / 70 ország |
+| Technológiai keretrendszer | 21. hely |
+| Technológiai infrastruktúra | 32. hely |
+| Magyar vállalati beruházások fizikai eszközökbe | 71% |
+| Magyar vállalati beruházások immateriális eszközökbe | 29% |
+| Dán vállalati beruházások immateriális eszközökbe | 43% |
+
+A szakértők szerint Magyarország technológiai infrastruktúrájának helyzete kedvezőbb, mint az MI szervezeti alkalmazásához kapcsolódó vezetői, oktatási és társadalmi felkészültsége.
+
+### Vállalati termelékenységi tapasztalatok
+
+Janza Ákos, az AmCham elnöke és a Masterplast Group transzformációs igazgatója saját vállalati mérések alapján 19,7–22,5%-os személyes produktivitásjavulásról számolt be megfelelően integrált MI-eszközök alkalmazásakor.
+
+Kiemelte ugyanakkor, hogy az egyéni munkaidő-megtakarítás nem feltétlenül jelenik meg automatikusan a vállalat gazdasági teljesítményében.
+
+A nagyobb lehetőséget az összetett szervezeti folyamatok újratervezésében és az ellenőrzött MI-ügynökök alkalmazásában látja.
+
+### Munkaerőpiaci forgatókönyvek
+
+A beszélgetés során olyan becslés is elhangzott, amely szerint egy évtizedes időtávon akár félmillió magyarországi állás kerülhet veszélybe.
+
+Más résztvevők kedvezőbb forgatókönyvet valószínűsítenek, amelyben a technológia új gazdasági lehetőségeket és munkaköröket teremt.
+
+### Miért lényeges?
+
+Ez a mai összefoglaló egyik legfontosabb magyar gazdasági híre.
+
+A magyar MI-versenyképesség fejlesztésében önmagában az infrastruktúra és a technológiai hozzáférés bővítése nem feltétlenül elegendő.
+
+Szükség van vezetői kompetenciafejlesztésre, szervezeti innovációra, szakterületi MI-ismeretekre és mérhető eredményeket biztosító alkalmazásokra is.
+
+**Felsőoktatási vonatkozás:** különösen fontos lehet az informatikai és gazdasági képzések összekapcsolása az MI-alapú szervezeti transzformációval, a folyamatmenedzsmenttel és az eredményesség mérésével.
+
+**Fontos:** az 500 ezer veszélyeztetett állás szakértői forgatókönyv, nem hivatalos magyar foglalkoztatási előrejelzés vagy már bekövetkezett állásvesztés. Az idézett vállalati produktivitási eredmények nem általánosíthatók automatikusan a teljes magyar gazdaságra. Az eredeti IMD- és EIB-adatok teljes módszertanát külön nem ellenőriztem.
+
+**Forrás:**
+
+[Portfolio / MKT Blog – Félmillió munkahely is kockán foroghat, miközben a magyar cégek lemaradnak az AI-ban](https://www.portfolio.hu/mkt/20261219/felmillio-munkahely-is-kockan-foroghat-mikozben-a-magyar-cegek-lemaradnak-az-ai-ban-883956)
+
+---
+
+## 2. BME: német és lengyel egyetemekkel közös, MI-ügynökök fejlesztésére épülő oktatási program indult
+
+**Dátum:** december 18.
+**Kategória:** magyar felsőoktatás, autonóm MI-ügynökök, nemzetközi együttműködés
+**Jelentőség:** 🔴 KIEMELT MAGYAR HÍR
+
+A Budapesti Műszaki és Gazdaságtudományi Egyetem Gazdaság- és Társadalomtudományi Kara nemzetközi Erasmus+ oktatási együttműködést valósít meg az MI-ügynökök üzleti és szervezeti alkalmazása területén.
+
+Az AI Agents for Digital Transformation Projects című programban három európai egyetem hallgatói és oktatói vesznek részt.
+
+### A részt vevő intézmények
+
+| Egyetem | Ország |
+|---|---|
+| Budapesti Műszaki és Gazdaságtudományi Egyetem | Magyarország |
+| Friedrich-Alexander-Universität Erlangen-Nürnberg | Németország |
+| Krakow University of Economics | Lengyelország |
+
+A hallgatók nemzetközi csapatokban dolgoznak valós üzleti és szervezeti problémák megoldásán.
+
+### A program főbb oktatási elemei
+
+- Meglévő szervezeti folyamatok elemzése.
+- MI-alapú automatizálási lehetőségek azonosítása.
+- Intelligens munkafolyamatok megtervezése.
+- Autonóm MI-ügynökök prototípusainak fejlesztése.
+- A létrehozott rendszerek tesztelése.
+- Nemzetközi szakmai együttműködés.
+- Az elkészült megoldások bemutatása.
+
+Az online előkészítést 2027. január 18–22. között intenzív budapesti projekthét követi.
+
+A BME már a 2028-ra tervezett következő programhoz is keresi a vállalati együttműködés lehetőségeit.
+
+### Miért lényeges?
+
+Ez a mai nap egyik legfontosabb magyar felsőoktatási innovációs híre.
+
+A program jó példát mutat arra, hogyan lehet az MI-oktatást a hagyományos eszközhasználattól a valós szervezeti problémák megoldása felé elmozdítani.
+
+Különösen értékes eleme, hogy az informatikai kompetenciák mellett üzleti folyamatok elemzését, nemzetközi csapatmunkát és a fejlesztett megoldások tesztelését is megköveteli.
+
+**Gábor Dénes Egyetem számára releváns tanulság:** hasonló projektalapú programokban összekapcsolható az MI-ügynökök fejlesztése, a vállalati digitalizáció, a nemzetközi együttműködés és a hallgatói kompetenciák gyakorlati értékelése.
+
+**Fontos:** a program előkészítése folyamatban van, a személyes projekthét 2027 januárjában valósul meg. A hallgatói projektek eredményei és a képzés mérhető hatásai még nem ismertek.
+
+**Forrás:**
+
+[BME GTK – AI-ügynökök a digitális transzformációban – nemzetközi oktatási együttműködés a BME-n](https://www.gtk.bme.hu/blog/ai-ugynokok-a-digitalis-transzformacioban-nemzetkozi-oktatasi-egyuttmukodes-a-bme-n/)
+
+---
+
+## 3. Magyar technológiai fejlemény: a Qualcomm lezárta a magyar alapítású aiMotive felvásárlását
+
+**A tranzakció lezárása:** december 15.
+**Friss magyar szakmai beszámoló:** december 17.
+**Kategória:** magyar MI-innováció, járműipar, autonóm rendszerek
+**Jelentőség:** 🔴 KIEMELT MAGYAR HÍR
+
+Az amerikai Qualcomm hivatalosan bejelentette a magyar alapítású aiMotive felvásárlásának lezárását.
+
+Az aiMotive korábbi tulajdonosa a Stellantis autóipari vállalatcsoport volt.
+
+A magyar vállalkozás mesterségesintelligencia-alapú vezetéstámogató rendszerek, járműipari szimulációs technológiák és beágyazott szoftveres megoldások fejlesztésével foglalkozik.
+
+A Qualcomm az aiMotive technológiai kompetenciáit saját Snapdragon Ride autóipari platformjába integrálja.
+
+### A felvásárlás stratégiai területei
+
+| Terület | Várható szerep |
+|---|---|
+| Gépi látás | A közlekedési környezet értelmezése |
+| Vezetéstámogatás | Intelligens járműfunkciók |
+| Háromdimenziós modellezés | Digitális tesztkörnyezetek |
+| Szimuláció | Autonóm rendszerek ellenőrzése |
+| Beágyazott informatika | Járműfedélzeti MI |
+| Robotika | Lehetséges további alkalmazási terület |
+
+A Qualcomm közleménye szerint az aiMotive mérnöki szakértelme a járműiparon túl más autonóm rendszerek fejlesztésében is hasznosítható lehet.
+
+### Miért lényeges?
+
+A felvásárlás azt jelzi, hogy a magyar mérnöki és mesterségesintelligencia-fejlesztési kompetenciák nemzetközi technológiai értéket képviselnek.
+
+Ugyanakkor stratégiai kérdés, hogy a magyar fejlesztési eredményekből származó hozzáadott érték, kutatási kapacitás és szellemi tulajdon milyen mértékben marad hosszú távon Magyarországon.
+
+**Magyar felsőoktatási vonatkozás:** a gépi látás, a beágyazott rendszerek, a szimuláció, az autonóm járművek és a biztonságkritikus MI együttes oktatása továbbra is jelentős hazai ipari lehetőségeket kínálhat.
+
+**Fontos:** a felvásárlás pénzügyi részleteit nem hozták nyilvánosságra. A tranzakcióból nem következik automatikusan a magyarországi fejlesztési tevékenység megszűnése vagy bővítése. A konkrét hazai foglalkoztatási és kutatásfejlesztési terveket nem sikerült megerősíteni.
+
+A december 15-i tranzakció a korábbi napi összefoglalókban még nem szerepelt, ezért most pótlólag emeltem ki.
+
+**Források:**
+
+[Qualcomm – Qualcomm Completes aiMotive Acquisition, Building on Snapdragon Ride's Comprehensive ADAS and Automated Driving Portfolio](https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon)
+
+[Economx – Ötmilliárdot adott a kormány a magyar cégnek, most az amerikai chipóriás vitte el](https://monitoring.economx.hu/gazdasag/2026/12/17/aimotive-felvasarlas-qualcomm-stellantis-allami-tamogatas/)
+
+---
+
+## 4. Magyar rendőrségi ügy: nemzetközi MI-szolgáltatói jelzés alapján intézkedtek egy iskolai fenyegetéssel kapcsolatban
+
+**Hatósági intézkedés:** december 17.
+**Hivatalos rendőrségi közlemény:** december 18.
+**Kategória:** MI-biztonság, gyermekvédelem, digitális felelősség
+**Jelentőség:** 🔴 KIEMELT MAGYAR HÍR
+
+A Nemzeti Nyomozó Iroda tájékoztatása szerint egy amerikai technológiai vállalat jelzése alapján a magyar hatóságok tudomást szereztek egy iskolai erőszakkal összefüggő, MI-chatbotban folytatott beszélgetésről.
+
+A Nemzeti Média- és Hírközlési Hatóság továbbította az információt a nyomozó hatóságnak, amely intézkedett az ügyben.
+
+A rendőrség egy fiatalkorút hallgatott ki emberölés előkészületének gyanúja miatt.
+
+### Miért lényeges?
+
+Az eset konkrét magyar példája annak, hogy az MI-szolgáltatók biztonsági rendszerei és a hatóságok közötti együttműködés szerepet játszhatnak a potenciálisan súlyos veszélyhelyzetek felismerésében.
+
+Ugyanakkor fontos adatvédelmi és gyermekvédelmi kérdéseket is felvet:
+
+- Milyen feltételek mellett továbbíthatók a kockázatos beszélgetések adatai?
+- Hogyan előzhetők meg a téves riasztások?
+- Milyen emberi szakértői ellenőrzés szükséges?
+- Hogyan biztosítható az érintett fiatalkorúak jogainak védelme?
+- Miként kapcsolható össze a technológiai biztonság az iskolai mentálhigiénés támogatással?
+
+Az oktatási intézmények számára fontos tanulság, hogy a digitális tudatosság fejlesztése mellett megfelelő iskolai segítségnyújtási és gyermekvédelmi mechanizmusokra is szükség van.
+
+**Fontos:** folyamatban lévő büntetőeljárásról van szó, nem jogerős bírósági döntésről. A rendőrség nem nevezte meg az érintett MI-szolgáltatót. Nem áll rendelkezésre elegendő információ annak megítélésére, hogy a chatbot pontosan milyen szerepet játszott az eseményekben.
+
+**Források:**
+
+[Magyar Rendőrség – A Nemzeti Nyomozó Iroda december 18-i hivatalos közleménye](https://www.police.hu/hu/hirek-es-informaciok/legfrissebb-hireink/bunugyek/emberolesrol-csevegett-a-mesterseges)
+
+[24.hu – Beszámoló a magyarországi rendőrségi ügyről](https://24.hu/tech/2026/12/18/ai-mi-chatbot-szabolcs-szatmar-bereg-megye-rendorseg/)
+
+---
+
+## 5. Magyar MI-szabályozás: ma jár le a hatósági felügyelethez kapcsolódó rendeletmódosítás társadalmi egyeztetési határideje
+
+**A tervezet közzététele:** december 11.
+**Véleményezési határidő:** december 19.
+**Kategória:** magyar MI-szabályozás, AI Act, intézményi megfelelés
+**Jelentőség:** 🔴 KIEMELT MAGYAR AKTUALITÁS
+
+A Tudományos és Technológiai Minisztérium által közzétett, mesterséges intelligenciával és elektronikus hírközléssel összefüggő kormányrendelet-módosítások társadalmi egyeztetési határideje a hivatalos tájékoztatás szerint ma jár le.
+
+Az előterjesztés három kormányrendelet módosítását célozza.
+
+A tervezett változtatások többek között az MI-rendszerek felügyeletét, a kapcsolódó hatósági együttműködést és az uniós mesterségesintelligencia-rendelet hazai végrehajtását érintik.
+
+### A konzultációhoz közzétett dokumentumok
+
+| Dokumentum | Rendeltetés |
+|---|---|
+| Tartalmi összefoglaló | A változtatások céljainak bemutatása |
+| Normaszöveg | A tervezett rendelkezések |
+| Indokolás | A módosítások szakmai és jogi háttere |
+| Hatásvizsgálati lap | A várható következmények értékelése |
+
+### Miért lényeges?
+
+A magyar egyetemek, kutatóintézetek, vállalkozások és közigazgatási szervezetek MI-használati szabályzatainak kialakításakor nemcsak az uniós AI Act rendelkezéseit, hanem a hazai végrehajtási és hatósági környezet változásait is figyelembe kell venni.
+
+**Felsőoktatási vonatkozás:** indokolt lehet a saját intézményi MI-szabályzatok rendszeres felülvizsgálata, különös tekintettel a felelősségi körökre, az adatkezelésre, az autonóm rendszerek használatára és a dokumentációs kötelezettségekre.
+
+**Fontos:** a tervezet korábbi összefoglalókban már szerepelt. A mai aktualitás a véleményezési határidő elérkezése. Ez nem jelenti azt, hogy a rendeletet már elfogadták vagy hatályba léptették volna. A teljes normaszöveg részletes jogi elemzését nem végeztem el.
+
+**Forrás:**
+
+[Magyarország Kormánya – Társadalmi egyeztetés a mesterséges intelligenciával és elektronikus hírközléssel összefüggő egyes kormányrendeletek módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-mesterseges-intelligenciaval-es-elektronikus-hirkozlessel-osszefuggo-egyes-kormanyrendeletek-modositasarol)
+
+---
+
+# 🔬 TOVÁBBI FIGYELEMRE MÉLTÓ TUDOMÁNYOS FEJLESZTÉS
+
+## Google DeepMind: nyílt, specializált multimodális modell egészségügyi és biológiai adatok feldolgozására
+
+**Eredeti bejelentés:** december 16.
+**Kategória:** egészségügyi MI, multimodális adatfeldolgozás, helyi futtatás
+
+A Google bemutatta EmbeddingGemma for Biomedicine nevű modelljét, amely különböző egészségügyi és biológiai adattípusokat képes közös matematikai reprezentációs térben kezelni.
+
+A modell orvosi képek, klinikai szövegek és egysejtes génexpressziós adatok feldolgozását támogatja.
+
+Elsődleges alkalmazási területei a keresés, az osztályozás, a hasonlósági elemzés és a helyben működő tudományos adatfeldolgozó rendszerek kialakítása.
+
+### Miért érdemes figyelni?
+
+Az egészségügyi intézmények számára különösen értékesek lehetnek azok a technológiák, amelyek lehetővé teszik az érzékeny adatok helyben történő feldolgozását.
+
+A modell a hazai orvosegyetemek, bioinformatikai kutatócsoportok és egészségügyi informatikai fejlesztők számára is érdekes kiindulópont lehet.
+
+**Fontos:** az embeddingmodell nem önálló diagnosztikai rendszer. A helyi futtatás lehetősége nem jelent automatikus adatvédelmi vagy egészségügyi jogszabályi megfelelést.
+
+**Forrás:**
+
+[Google DeepMind – Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
+
+---
+
+# 📊 DECEMBER 19. LEGFONTOSABB MI-TRENDJEI
+
+## 1. Az emberi megértés az autonóm MI-rendszerek egyik legfontosabb szűk keresztmetszetévé válhat
+
+Az OpenAI új kutatása és az Anthropic korlátozásai arra mutatnak rá, hogy az autonóm rendszerek fejlődésével nem elegendő pusztán az eredmények minőségét mérni.
+
+Vizsgálni kell azt is, hogy az emberi szakértő mennyire érti az eredmény létrejöttének folyamatát.
+
+| Hagyományos ellenőrzési szempont | Új ellenőrzési követelmény |
+|---|---|
+| Helyes-e a végeredmény? | Megérthető-e az eredmény létrejötte? |
+| Működik-e a program? | Ismert-e a működési logika? |
+| Sikeres-e a kísérlet? | Indokolt-e a választott módszertan? |
+| Jóváhagyta-e az ember? | Megalapozott volt-e a jóváhagyás? |
+| Gyorsabb lett-e a munka? | Megmaradt-e a szakmai kompetencia? |
+
+**Következtetés:** az emberi felügyelet minőségét a jövőben önálló teljesítménymutatóként is érdemes lehet kezelni.
+
+---
+
+## 2. A tudományos kutatásban a hipotézisek előállítása helyett azok ellenőrzése kerülhet előtérbe
+
+Az Anthropic és a Google új kutatásfinanszírozási programjai arra utalnak, hogy a mesterséges intelligencia segítségével a tudományosan érdekes feltevések száma gyorsan növekedhet.
+
+Ezzel párhuzamosan felértékelődhet a kísérleti infrastruktúra, a laboratóriumi szakértelem, a reprodukálhatóság és a független tudományos értékelés.
+
+**Következtetés:** a tudományos MI fejlődése nem feltétlenül teszi szükségtelenné az egyetemeket és kutatóintézeteket. Ellenkezőleg, új feladatokat teremthet számukra a gépi eredmények kísérleti ellenőrzésében.
+
+---
+
+## 3. Az autonóm MI-ügynökök egyre inkább párhuzamos munkavégzést támogatnak
+
+A Thinking Machines Lab fejlesztése egy olyan alkalmazási modell felé mutat, amelyben az MI egyszerre kommunikál a felhasználóval és több háttérfeladatot koordinál.
+
+| Korábbi megközelítés | Új megközelítés |
+|---|---|
+| Kérdés és válasz | Folyamatos párbeszéd |
+| Egyetlen munkafolyamat | Párhuzamos feladatvégzés |
+| Statikus utasítás | Valós idejű módosítás |
+| A feladat végén adott eredmény | Folyamatos részeredmények |
+| Reaktív működés | Proaktív segítség |
+
+**Következtetés:** az MI-ügynökök koordinálása, megszakítása és eredményeik ellenőrzése új szakmai kompetenciává válhat.
+
+---
+
+## 4. Az európai MI-szuverenitásban a finanszírozás és az infrastruktúra szerepe növekszik
+
+A Mistral francia állami garanciával támogatott finanszírozása fontos példája annak, hogy az európai MI-versenyképesség technológiai és pénzügyi kérdés egyszerre.
+
+Magyarország számára különösen fontos lehet a saját számítási kapacitások, az európai együttműködések, a vállalati finanszírozás és az egyetemi kutatási infrastruktúrák összehangolása.
+
+**Következtetés:** a fenntartható nemzeti MI-infrastruktúra kialakításához a technológiai tervezés mellett megfelelő üzleti és finanszírozási modell is szükséges.
+
+---
+
+## 5. A magyar MI-versenyképességben egyre fontosabb a szervezeti és oktatási alkalmazkodóképesség
+
+A Magyar Közgazdasági Társaság mai elemzése és a BME nemzetközi oktatási programja ugyanarra a problémára két különböző oldalról ad választ.
+
+Miközben a magyar gazdaságban jelentős szervezeti alkalmazkodási hiányosságok mutatkoznak, a projektalapú, nemzetközi és gyakorlati MI-oktatás lehetőséget kínál ezek hosszabb távú mérséklésére.
+
+**Következtetés:** a magyar MI-stratégia sikerének egyik alapfeltétele a technológiai hozzáférés, a vezetői kompetenciák, a felsőoktatás és a vállalati innováció összehangolása.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | December 19. kiemelt fejleménye |
+|---|---|
+| Emberi ellenőrzés | OpenAI: a fontos MI-döntések 51%-ának helyes kutatói azonosítása |
+| Automatizált MI-kutatás | Anthropic: új előtanítási kutatási korlátozások |
+| Tudományos MI | Claude Conjectures |
+| Kutatásfinanszírozás | Akár 100 millió USD biológiai kutatásokra |
+| Tudományos validálás | Google Research Activation Fund |
+| Multimodális MI | Thinking Machines Inkling Interaction |
+| Modellértelmezhetőség | Neel Nanda távozása a Google DeepMindtól |
+| Fizikai MI | Physical Intelligence π₁ |
+| Robotikai finanszírozás | Több mint 1,5 milliárd USD |
+| Európai infrastruktúra | Mistral: 229 millió EUR hitelfinanszírozás |
+| Magyar versenyképesség | MKT: szervezeti és vezetői MI-alkalmazási lemaradás |
+| Magyar felsőoktatás | BME: nemzetközi MI-ügynökfejlesztési program |
+| Magyar járműipari MI | Qualcomm–aiMotive tranzakció |
+| Magyar MI-biztonság | Nemzetközi szolgáltatói és hatósági együttműködés |
+| Magyar MI-szabályozás | A társadalmi egyeztetés mai határideje |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG ÉS A FELSŐOKTATÁS SZÁMÁRA
+
+## 1. Az emberi szakmai megértést önállóan is mérni kell az MI-alapú oktatásban
+
+Az OpenAI mai kutatási eredménye közvetlenül kapcsolódik a felsőoktatási értékelés átalakulásához.
+
+Egy hallgató által MI segítségével létrehozott működő program vagy szakmailag megfelelő dokumentum nem feltétlenül bizonyítja, hogy a hallgató megérti az előállított megoldást.
+
+### Javasolt intézményi értékelési szempontok
+
+| Kompetencia | Lehetséges mérési módszer |
+|---|---|
+| A probléma megértése | Önálló szakmai magyarázat |
+| Az MI döntéseinek megértése | Döntési napló értelmezése |
+| Hibafelismerés | Hibás eredmények elemzése |
+| Módszertani tudás | Alternatív megoldások összehasonlítása |
+| Reprodukálhatóság | A folyamat önálló megismétlése |
+| Tudástranszfer | Új probléma megoldása |
+| Szakmai felelősség | Szóbeli megvédés |
+
+A Gábor Dénes Egyetem számára különösen érdekes lehet olyan értékelési módszertan kialakítása, amely külön méri a hallgatói produktum minőségét és az annak hátterében álló tényleges szakmai tudást.
+
+A táblázat saját módszertani javaslat.
+
+---
+
+## 2. Érdemes egyetemi MI-ügynökfejlesztési projektlaborokat létrehozni
+
+A BME nemzetközi programja és a Thinking Machines Lab új fejlesztése alapján az autonóm MI-ügynökök oktatása egyre fontosabb alkalmazott képzési területté válhat.
+
+### Egy lehetséges projektlabor működési modellje
+
+| Szakasz | Hallgatói feladat |
+|---|---|
+| 1. Problémafeltárás | Valós vállalati vagy intézményi probléma elemzése |
+| 2. Tervezés | Az automatizálható feladatok kiválasztása |
+| 3. Prototípus | MI-ügynök fejlesztése |
+| 4. Integráció | Kapcsolódás adatokhoz és alkalmazásokhoz |
+| 5. Tesztelés | Hibák és kockázatok azonosítása |
+| 6. Értékelés | Minőség, költség és időmegtakarítás mérése |
+| 7. Megvédés | A megoldás szakmai bemutatása |
+
+A Gábor Dénes Egyetem számára ez lehetőséget kínálhat vállalati partnerek bevonására és a projektalapú MI-oktatás továbbfejlesztésére.
+
+---
+
+## 3. A tudományos MI-kutatásban felértékelődik a validálási kompetencia
+
+A Claude Conjectures és a Google kutatásfinanszírozási programja alapján érdemes megvizsgálni, hogy a magyar kutatóhelyek milyen módon kapcsolódhatnak az MI által támogatott hipotézisalkotáshoz és tudományos ellenőrzéshez.
+
+A lehetséges intézményi szerepek:
+
+- Tudományos feltevések szakmai értékelése.
+- Szakterületi adatállományok elemzése.
+- Független kísérleti validálás.
+- Tudományos szoftverek fejlesztése.
+- Kutatási eredmények reprodukálása.
+- Az MI-alapú kutatási folyamatok auditálása.
+- Interdiszciplináris kutatási együttműködések.
+
+Az egyetemi kutatás értékét egyre inkább az is meghatározhatja, milyen megbízhatóan képes megkülönböztetni a tudományosan igazolt eredményt a nyelvileg meggyőző, de még ellenőrizetlen feltevéstől.
+
+---
+
+## 4. A magyar MI-kompetenciafejlesztésben a vállalati transzformációra is koncentrálni kell
+
+A Magyar Közgazdasági Társaság mai elemzése szerint a magyar versenyképességi problémák jelentős része nem pusztán technológiai jellegű.
+
+A felsőoktatásban ezért érdemes összekapcsolni az MI-technológiák oktatását a vállalati folyamatok elemzésével, a változásmenedzsmenttel és a gazdasági eredményesség mérésével.
+
+| Technológiai kompetencia | Szervezeti kompetencia |
+|---|---|
+| Modellhasználat | Üzleti probléma meghatározása |
+| Ügynökfejlesztés | Folyamatmenedzsment |
+| Adatfeldolgozás | Intézményi adatgazdálkodás |
+| Automatizáció | Szervezeti változáskezelés |
+| Programozás | Rendszerszintű tervezés |
+| Modellértékelés | Gazdasági megtérülés mérése |
+
+A jövő egyik fontos szakembertípusa olyan informatikai és gazdasági kompetenciákkal egyaránt rendelkező szakértő lehet, aki képes az MI-technológiát tényleges szervezeti értékteremtéssé alakítani.
+
+---
+
+## 5. Az MI-biztonság oktatásában a technológiai és társadalmi kockázatokat együtt kell kezelni
+
+A Google DeepMind kutatójának távozása, az Anthropic új korlátozásai és a magyar rendőrségi ügy eltérő szinteken, de egyaránt a biztonságos technológiai működés jelentőségét mutatják.
+
+### Egy lehetséges felsőoktatási MI-biztonsági kompetenciamodell
+
+| Terület | Tartalom |
+|---|---|
+| Technológiai biztonság | Modellhibák és nem kívánt viselkedés |
+| Információbiztonság | Adatok és hozzáférések védelme |
+| Modellértelmezhetőség | A rendszerek működésének megértése |
+| Emberi felügyelet | Kritikus döntések ellenőrzése |
+| Társadalmi biztonság | Manipuláció és káros felhasználás |
+| Jogi megfelelés | AI Act és hazai szabályozás |
+| Kutatásetika | Tudományos felelősség |
+| Szervezeti irányítás | Incidenskezelés és auditálhatóság |
+
+Az MI-biztonságot ezért célszerű lehet nem egyetlen technikai tantárgyként, hanem több képzési területet összekapcsoló intézményi kompetenciaként kezelni.
+
+---
+
+# 📅 KÖVETENDŐ ESEMÉNYEK ÉS HATÁRIDŐK
+
+| Időpont | Követendő fejlemény |
+|---|---|
+| 2026. december 19. | A magyar MI-rendeletmódosítás társadalmi egyeztetési határideje |
+| 2027. január első hete | A Claude Conjectures támogatási pályázatainak tervezett értékelése |
+| 2027. január 18–22. | A BME nemzetközi MI-ügynökfejlesztési projektintenzív hete |
+| Következő Claude Opus kiadás | Az új előtanítási kutatási korlátozások bevezetése |
+| Következő hónapok | Az Inkling Interaction API-hozzáférésének tervezett bővítése |
+| Folyamatos | A Physical Intelligence robotikai modelljének további értékelése |
+| Folyamatos | A Mistral francia számítási infrastruktúrájának fejlesztése |
+| Folyamatos | A Qualcomm és az aiMotive technológiai integrációja |
+| 2028 | A BME nemzetközi MI-ügynökfejlesztési programjának következő tervezett alkalma |
+
+**Kapcsolódó források:**
+
+[Magyarország Kormánya – MI-rendeletmódosítás társadalmi egyeztetése](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-mesterseges-intelligenciaval-es-elektronikus-hirkozlessel-osszefuggo-egyes-kormanyrendeletek-modositasarol)
+
+[Anthropic – Claude Conjectures](https://www.anthropic.com/conjectures)
+
+[BME GTK – Nemzetközi MI-ügynökfejlesztési oktatási program](https://www.gtk.bme.hu/blog/ai-ugynokok-a-digitalis-transzformacioban-nemzetkozi-oktatasi-egyuttmukodes-a-bme-n/)
+
+[Anthropic – Az MI-kutatási korlátozások hivatalos bejelentése](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+
+[Thinking Machines Lab – Inkling Interaction](https://thinkingmachines.ai/news/inkling-interaction/)
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A kiadást friss internetes forráskeresés alapján állítottam össze, elsősorban december 17–19-i publikációkból.
+- Az eredeti vállalati, kutatási, egyetemi és hatósági közleményeket részesítettem előnyben.
+- A tegnapi összefoglalóban ismertetett Mistral-modelleket, debreceni robotikai központot, Cohere North Code platformot és SZTE-képzést új érdemi fejlemény nélkül nem ismételtem meg.
+- A Mistral témájában a mai új elem az infrastruktúra-finanszírozás.
+- Az OpenAI 51%-os kutatási mutatója az emberi döntésazonosítás pontosságára, nem az MI hibaarányára vonatkozik.
+- Az Anthropic következő modelljeinek korlátozásai nem jelentik az általános MI-kutatás teljes tiltását.
+- A Claude Conjectures feltevései még nem tekinthetők igazolt tudományos felfedezéseknek.
+- A Google és az Anthropic tudományos programjait közös tematikus tételben ismertettem.
+- Az Inkling Interaction képességeit fejlesztői közlemények és szakmai sajtóbeszámolók alapján mutattam be.
+- Neel Nanda állításait egyéni szakmai véleményként kezeltem.
+- A Physical Intelligence pénzügyi adatai Reuters- és Forbes-értesüléseken alapulnak.
+- A Mistral 229 millió eurós finanszírozása hitelkonstrukció, nem közvetlen állami támogatás.
+- A magyar MKT-beszámolóban szereplő félmilliós munkaerőpiaci adat szakértői forgatókönyv, nem hivatalos prognózis.
+- A BME nemzetközi oktatási programjának tényleges pedagógiai eredményei még nem ismertek.
+- Az aiMotive felvásárlását december 15-én zárták le. Korábban nem tárgyalt hazai fejleményként került a kiadásba.
+- A magyar rendőrségi ügyben kizárólag a biztonsági, intézményi és társadalmi tanulságokra koncentráltam.
+- A magyar MI-rendeletmódosítást a mai véleményezési határidő miatt szerepeltettem ismét.
+- A hétvégi hírforgalom miatt néhány december 17-i, korábban nem tárgyalt fejleményt is bevontam.
+- A Google egészségügyi embeddingmodelljét kiegészítő tudományos fejlesztésként ismertettem.
+- Egyes gazdasági sajtóforrások előfizetéshez kötöttek lehetnek.
+- A jelentőségi besorolások, a trendértékelések és a Gábor Dénes Egyetem számára megfogalmazott fejlesztési lehetőségek saját szakmai következtetések, nem elfogadott intézményi döntések.
+
+---
+
+**Napi összegzés – 2026. december 19.: A mesterséges intelligencia fejlődésében egyre meghatározóbbá válik az emberi megértés és ellenőrzés megőrzése. Az OpenAI belső kutatási eredményei és az Anthropic új korlátozásai azt mutatják, hogy a technológiai képességek növekedése nem feltétlenül jár együtt az ellenőrizhetőség hasonló ütemű fejlődésével. Ezzel párhuzamosan a Claude Conjectures és a Google kutatásfinanszírozási programja új lehetőségeket teremt a tudományos felfedezések felgyorsítására, miközben a Thinking Machines és a Physical Intelligence fejlesztései az autonóm digitális és fizikai munkavégzés fejlődését támogatják. Magyarország számára a mai nap különösen fontos tanulsága, hogy a technológiai infrastruktúra mellett a szervezeti alkalmazkodóképesség, a vezetői tudás, a saját mérnöki kompetenciák és a gyakorlati felsőoktatási innováció teremthet tartós versenyelőnyt. A Gábor Dénes Egyetem és más hazai felsőoktatási intézmények számára kiemelt stratégiai lehetőség lehet az autonóm MI-ügynökök projektalapú oktatása, az emberi szakmai megértés önálló értékelése és a mesterséges intelligenciával támogatott tudományos eredmények ellenőrzésére épülő kutatási kompetenciák fejlesztése.**

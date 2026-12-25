@@ -1,0 +1,146 @@
+---
+title: "MI és pszichológia – 2026. dec. 14-20."
+author: "OpenAI - ChatGpt"
+date: "2026-12-21"
+temak: ["Az oktatási chatbotok használata alacsonyabb kognitív teszteredményekkel járt együtt serdülőknél", "A generatív MI-től való függés együtt járt a halogatással és az alacsonyabb tanulmányi jólléttel", "A hallgatók több negatív érzelmet fejeztek ki a ChatGPT-nek, mint társaiknak"]
+---
+
+**Vizsgált időszak:** 2026. december 14–20.
+
+Az összeállítás az elsőként ebben az időszakban online megjelent közleményeket tartalmazza. Ezen a héten a legerősebb eredmények az MI-használat kognitív és érzelmi összefüggéseiről, valamint az MI-alapú pszichológiai értékelés lehetőségeiről és kockázatairól érkeztek.
+
+## Nemzetközi hírek
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 14–20.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">6 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#az-oktatási-chatbotok-használata-alacsonyabb-kognitív-teszteredményekkel-járt-együtt-serdülőknél">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Serdülők</span></span>
+<span class="emi-ig-adat">780 fő</span>
+<span class="emi-ig-adat-cimke">átlagosan 16 évesek; keresztmetszeti, nem oksági eredmény</span>
+<span class="emi-ig-tetel-cim">Oktatási chatbotok: használatuk alacsonyabb kognitív teszteredményekkel járt együtt</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#a-generatív-mi-től-való-függés-együtt-járt-a-halogatással-és-az-alacsonyabb-tanulmányi-jólléttel">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Tanulmányi jóllét</span></span>
+<span class="emi-ig-adat">726 fő</span>
+<span class="emi-ig-adat-cimke">kínai egyetemista önbevallásos, keresztmetszeti adatai</span>
+<span class="emi-ig-tetel-cim">GenAI-függőség: több halogatással és alacsonyabb tanulmányi jólléttel társult</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#a-hallgatók-több-negatív-érzelmet-fejeztek-ki-a-chatgpt-nek-mint-társaiknak">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Érzelmek</span></span>
+<span class="emi-ig-adat">219 prompt</span>
+<span class="emi-ig-adat-cimke">összevetve 650 fórumbejegyzéssel, két kurzusban</span>
+<span class="emi-ig-tetel-cim">ChatGPT: a hallgatók több negatív érzelmet fejeztek ki neki, mint társaiknak</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#az-mi-által-vezérelt-reflexió-mérsékelte-a-hallgatók-túlzott-önbizalmát-egy-oktatójátékban">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">Randomizált kísérlet</span></span>
+<span class="emi-ig-adat">169 fő</span>
+<span class="emi-ig-adat-cimke">három csoportban, egyetlen rövid oktatójátékkal</span>
+<span class="emi-ig-tetel-cim">MI-alapú reflexió: mérsékelte a hallgatók túlzott önbizalmát</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#kockázati-keretrendszer-készült-az-mi-generált-képek-pszichoterápiás-használatához">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Pszichoterápia</span></span>
+<span class="emi-ig-adat">4 lépcső</span>
+<span class="emi-ig-adat-cimke">elméleti modell, klinikai hatásosságát nem tesztelték</span>
+<span class="emi-ig-tetel-cim">MI-generált képek: kockázati keretrendszer a terápiás használathoz</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#a-multimodális-mi-többféle-viselkedési-jelből-próbálta-felismerni-a-depressziót">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Depresszió</span></span>
+<span class="emi-ig-adat">2 adatbázis</span>
+<span class="emi-ig-adat-cimke">a köztük végzett tesztekben romlott a teljesítmény</span>
+<span class="emi-ig-tetel-cim">Multimodális MI: depresszió felismerése beszédből, arcból, tekintetből és szövegből</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az eredményekből nem rajzolódik ki egyszerűen „kedvező” vagy „káros” MI-hatás; a klinikai területen a külső validáció és az emberi szakmai felügyelet hiánya a fő korlát.</p>
+</figure>
+```
+
+### 1. Az oktatási chatbotok használata alacsonyabb kognitív teszteredményekkel járt együtt serdülőknél
+
+**Típus:** lektorált eredeti tanulmány  
+**Megjelenés:** 2026. december 15., *BMC Medicine*
+
+Az amerikai ABCD longitudinális kutatás 780, átlagosan 16 éves résztvevőjénél passzív androidos mobilhasználati adatok alapján vizsgálták a chatbotalkalmazásokat. Az oktatási chatbotot használó serdülők alacsonyabb összesített, fluid és kristályos intelligenciateszt-eredményeket értek el; az általános célú és társ-chatbotoknál nem találtak szignifikáns összefüggést. Az eredmény azért fontos, mert nem pusztán önbevallásra, hanem tényleges alkalmazáshasználatra támaszkodik, és külön kezeli a chatbotok típusait.
+
+**Korlátok:** a vizsgálat keresztmetszeti, ezért nem állapítható meg, hogy a chatbot használata rontotta-e a teljesítményt, vagy a tanulási nehézségekkel küzdők fordultak gyakrabban ilyen eszközökhöz. Csak az androidos alkalmazáshasználatot mérték, nem ismerték a beszélgetések tartalmát vagy célját, és a 2022–2024-ben gyűjtött adatok a mai chatbotokat nem feltétlenül reprezentálják.
+
+[Az eredeti tanulmány – DOI](https://doi.org/10.1186/s12916-026-05464-w)
+
+---
+
+### 2. A generatív MI-től való függés együtt járt a halogatással és az alacsonyabb tanulmányi jólléttel
+
+**Típus:** lektorált eredeti tanulmány  
+**Megjelenés:** 2026. december 14., *Frontiers in Psychology*
+
+Egy 726 kínai egyetemistával végzett kérdőíves vizsgálatban az erősebb GenAI-függőség magasabb tanulmányi halogatással és alacsonyabb szubjektív tanulmányi jólléttel társult. A statisztikai modell szerint a halogatás részben közvetítette ezt az összefüggést. A magasabb MI-műveltség gyengítette a függőség és a halogatás kapcsolatát, de közvetlenül nem védett a jóllét csökkenésével szemben. Ez arra utal, hogy a technikai eszközhasználat oktatása önmagában kevés lehet: az önszabályozást és a kritikus értékelést is fejleszteni kell.
+
+**Korlátok:** keresztmetszeti, önbevallásos és célzott mintavételű kutatásról van szó. A statisztikai közvetítés nem bizonyít oksági mechanizmust; az is elképzelhető, hogy az eleve rosszabb jóllétű vagy többet halogató hallgatók válnak függőbbé az MI-eszközöktől. Más kulturális és oktatási környezetben az eredmények eltérhetnek.
+
+[Az eredeti tanulmány – DOI](https://doi.org/10.3389/fpsyg.2026.1965469)
+
+---
+
+### 3. A hallgatók több negatív érzelmet fejeztek ki a ChatGPT-nek, mint társaiknak
+
+**Típus:** lektorált eredeti tanulmány  
+**Megjelenés:** 2026. december 16., *British Journal of Educational Technology*
+
+Két posztgraduális kurzus 650 fórumbejegyzését, 219 MI-promptját és 1710 kódolt reflexióját elemezve a kutatók azt találták, hogy a hallgatók több negatív érzelmet – különösen dühöt és undort – fejeztek ki a ChatGPT-nek címzett szövegekben, mint a társaiknak írt bejegyzésekben. A szemeszter elején mért érzelmi nyitottság együtt járt a későbbi aktivitással. Az eredmény azért figyelemre méltó, mert az oktatási chatbotok a tervezett tanulási funkció mellett informális érzelmi „lerakóhelyként” is működhetnek.
+
+**Korlátok:** a ChatGPT-beszélgetések privátak, míg a társaknak szóló bejegyzések nyilvánosabbak voltak, így az eltérés nem feltétlenül magának az MI-nek tulajdonítható. A minta két oktatási kurzusra korlátozódott, a szemeszteren belüli változás pedig nem érte el a statisztikai szignifikanciát. Az érzelmi megnyílás nem azonos pszichológiai segítségnyújtással.
+
+[Az eredeti tanulmány – DOI](https://doi.org/10.1111/bjet.70108)
+
+---
+
+### 4. Az MI által vezérelt reflexió mérsékelte a hallgatók túlzott önbizalmát egy oktatójátékban
+
+**Típus:** lektorált, randomizált kísérleti tanulmány  
+**Megjelenés:** 2026. december 17., *International Journal of Educational Technology in Higher Education*
+
+A kutatásban 169 kínai egyetemistát osztottak MI-alapú interaktív reflexiót, rögzített reflexiós kérdéseket vagy reflexió nélküli tanulást alkalmazó csoportba. Egy érzelemszabályozást tanító narratív játék után az MI-alapú, válaszfüggő kérdések csökkentették a memóriateljesítmény túlbecslését, és javították a felidézést a másik két feltételhez képest. A megértési feladatokban részleges előny mutatkozott, az új helyzetekre történő tudástranszferben viszont nem.
+
+**Korlátok:** egyetlen egyetem fiatal hallgatói, egy rövid játék és egyetlen témakör szerepelt a vizsgálatban. Nem tudható, hogy a hatás tartós-e, más MI-modellekkel megismételhető-e, vagy összetettebb tanulási feladatokra is átvihető-e. Az eredmény nem támasztja alá, hogy az MI-reflexió általában javítaná a magasabb rendű gondolkodást.
+
+[Az eredeti tanulmány – DOI](https://doi.org/10.1186/s41239-026-00649-y)
+
+---
+
+### 5. Kockázati keretrendszer készült az MI-generált képek pszichoterápiás használatához
+
+**Típus:** lektorált koncepcionális tanulmány – nem hatásvizsgálat  
+**Megjelenés:** 2026. december 14., *Journal of Technology in Behavioral Science*
+
+A szerzők négylépcsős modellt javasolnak arra, hogyan lehet belső élményeket MI-generált szimbolikus képekké alakítani és terápiás beszélgetésben feldolgozni. A kockázatot három dimenzió – a kép realizmusa, személyes vonatkozása és önéletrajzi közelsége – alapján értékelnék. Kiemelt veszélyként kezelik a szuggesztiót, a hamis emlékek kialakulását, az algoritmikus torzítást, az adatvédelmet és a páciens kontrolljának elvesztését. Kiindulópontként absztrakt, nem fotórealisztikus képeket ajánlanak, de ezt nem tekintik igazolt biztonsági megoldásnak.
+
+**Korlátok:** a modell elméleti konstrukció; sem megbízhatóságát, sem klinikai hatásosságát nem tesztelték. Főként nyugati, angol nyelvű szakirodalomra épül, felnőttek és statikus képek alkalmazására készült, a páciensek tapasztalatai pedig még nem épültek be a keretrendszerbe.
+
+[Az eredeti tanulmány – DOI](https://doi.org/10.1007/s41347-026-00779-0)
+
+---
+
+### 6. A multimodális MI többféle viselkedési jelből próbálta felismerni a depressziót
+
+**Típus:** lektorált eredeti módszertani tanulmány  
+**Megjelenés:** 2026. december 18., *BMC Medical Informatics and Decision Making*
+
+Az új modell beszéd-, arckifejezés-, tekintet-, fejmozgás- és interjúátirat-adatokat egyesít adaptív figyelmi mechanizmussal. A DAIC-WOZ és Extended-DAIC kutatási adatbázisokon a multimodális rendszer versenyképesebb volt több egymodalitású és hagyományos fúziós megoldásnál. A két adatbázis közötti tesztek ugyanakkor teljesítményromlást mutattak, ami jól szemlélteti, hogy a laboratóriumi pontosság nem jelent automatikus klinikai általánosíthatóságot.
+
+**Korlátok:** retrospektív, kurált benchmarkadatokon végzett fejlesztésről van szó, nem valós ellátásban zajló diagnosztikai vizsgálatról. A modell nem minden mérőszám szerint múlta felül a korábbi módszereket, értelmezhetősége korlátozott, és hiányzik a prospektív, többnyelvű, demográfiai alcsoportokra bontott klinikai validáció. Ezért jelenleg legfeljebb kutatási szűrőeszköz-jelölt, nem önálló diagnosztikai rendszer.
+
+[Az eredeti tanulmány – DOI](https://doi.org/10.1186/s12911-026-04081-0)
+
+## Magyar vonatkozású hírek
+
+A vizsgált héten nem azonosítható olyan új, ellenőrizhető magyar szerzőségű lektorált tanulmány, preprint vagy érdemi intézményi bejelentés, amely szorosan az MI és a pszichológia metszetéhez tartozna. A keresés során előkerült magyar egyetemi és kutatócsoporti oldalak, képzési információk és korábbi tanulmányok vagy a vizsgált időszak előtt jelentek meg, vagy nem közöltek új kutatási eredményt; ezért ezeket nem vettem fel pusztán a magyar rovat kitöltése érdekében.
+
+## Rövid összkép
+
+A hét eredményeiből nem rajzolódik ki egyszerűen „kedvező” vagy „káros” MI-hatás. Az oktatási alkalmazásoknál egyszerre jelent meg a kognitív kiszervezés és a halogatás kockázata, illetve a jól megtervezett, válaszfüggő reflexió lehetséges előnye. A klinikai területen továbbra is a külső validáció, az adatvédelem, az értelmezhetőség és az emberi szakmai felügyelet hiánya jelenti a legfontosabb korlátot.

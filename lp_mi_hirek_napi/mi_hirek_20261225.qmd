@@ -1,0 +1,876 @@
+---
+title: "Napi MI-hírösszefoglaló — 2026. december 25."
+author: "OpenAI - ChatGpt"
+date: "2026-12-25"
+temak: ["Donald Trump bejelentette, hogy aláírja a fejlett MI-chipek kínai exportját szigorító törvénycsomagot", "Dél-Korea: mintegy 860 ezer ember adatait érinthette egy feltételezetten MI-alapú kibertámadás", "Sam Altman: új amerikai szövetségi MI-felügyeleti hatóságra van szükség"]
+---
+
+**Hírlezárás:** 2026. december 25., 09:52 (CET)
+**Vizsgált időszak:** elsősorban 2026. december 24–25., kiegészítve korábban nem tárgyalt december 23-i fejleményekkel.
+**Tartalom:** 7 nemzetközi hír és 4 magyar vonatkozás.
+**Kiemelt témák:** amerikai–kínai technológiai verseny, MI-alapú kibertámadások, szövetségi MI-felügyelet, autonóm ügynökök, szuverén mesterséges intelligencia, generatív hangtechnológia, digitális tartalomjelölés és a magyar vállalati MI-alkalmazások gazdaságossága.
+
+---
+
+# 📌 VEZETŐI ÖSSZEFOGLALÓ
+
+A karácsony első napjára összeállított hírösszefoglaló középpontjában a mesterséges intelligencia geopolitikai, információbiztonsági és szabályozási következményei állnak.
+
+Donald Trump bejelentette, hogy alá kívánja írni a fejlett amerikai MI-chipek kínai exportját szigorító törvénycsomagot. Dél-Koreában eközben egy feltételezetten mesterséges intelligenciával támogatott kibertámadás következtében mintegy 860 ezer ember személyes adatai kerülhettek veszélybe.
+
+Európa számára különösen jelentős fejlemény a kanadai Cohere és a német Aleph Alpha egyesülésének lezárása, amely új lehetőséget teremthet a szuverén intézményi MI-rendszerek piacán.
+
+**A nap legfontosabb fejleményei:**
+
+- Donald Trump bejelentette az amerikai MI-chip-exportkorlátozási törvénycsomag aláírásának szándékát.
+- Kína válaszintézkedéseket helyezett kilátásba.
+- Dél-Koreában mintegy 860 ezer ember adatait érinthette egy feltételezetten MI-alapú kibertámadás.
+- Sam Altman új amerikai szövetségi MI-felügyeleti hatóság létrehozását szorgalmazza.
+- Az OpenAI szigorúbb feltételek mellett újraindítja az EIM-1 kísérleti modell belső tesztelését.
+- Lezárult a Cohere és az Aleph Alpha egyesülése.
+- Kína új irányelveket készít az MI által generált tartalmak megjelölésére.
+- Az OpenAI új hanggenerálási képességekkel bővíti a ChatGPT és a Codex szolgáltatásait.
+- A magyar gazdasági sajtó az MI-alapú keresés internetes forgalomra gyakorolt hatásait vizsgálja.
+- Magyar vállalati tapasztalatok szerint az MI-bevezetések pénzügyi eredményességéhez a munkafolyamatok átalakítása is szükséges.
+- A pénzügyi MI-ügynökök fejlődése új adatvédelmi és felelősségi kérdéseket teremt a magyar pénzügyi szektor számára is.
+
+**A nap fő üzenete:** a mesterséges intelligencia fejlődésében egyre meghatározóbbá válik az infrastruktúra feletti ellenőrzés, a technológiai szuverenitás, a gépi műveletek biztonsága és az emberi döntési felelősség megőrzése.
+
+---
+
+# 🌍 NEMZETKÖZI MI-HÍREK
+
+```{=html}
+<!-- emi-infografika:nemzetkozi -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-nemzetkozi">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 25.</span>
+<span class="emi-ig-cim" id="emi-ig-nemzetkozi">Nemzetközi MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">7 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#donald-trump-bejelentette-hogy-aláírja-a-fejlett-mi-chipek-kínai-exportját-szigorító-törvénycsomagot">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">Geopolitika</span></span>
+<span class="emi-ig-adat">dec. 24.</span>
+<span class="emi-ig-adat-cimke">bejelentett szándék, az aláírás még nem megerősített</span>
+<span class="emi-ig-tetel-cim">Donald Trump: aláírná az MI-chipek kínai exportját szigorító törvénycsomagot</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#dél-korea-mintegy-860-ezer-ember-adatait-érinthette-egy-feltételezetten-mi-alapú-kibertámadás">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Kiberbiztonság</span></span>
+<span class="emi-ig-adat">860 ezer</span>
+<span class="emi-ig-adat-cimke">ember adatait érinthette; az MI szerepe feltételezett</span>
+<span class="emi-ig-tetel-cim">Dél-Korea: illetéktelen hozzáférés az elektronikus vámnyilatkozati rendszerhez</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#sam-altman-új-amerikai-szövetségi-mi-felügyeleti-hatóságra-van-szükség">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">MI-szabályozás</span></span>
+<span class="emi-ig-adat">Új hatóság</span>
+<span class="emi-ig-adat-cimke">szakpolitikai javaslat, nem létrehozott szervezet</span>
+<span class="emi-ig-tetel-cim">Sam Altman: önálló amerikai szövetségi MI-felügyeletre van szükség</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#openai-szigorúbb-biztonsági-feltételekkel-folytatják-az-eim-1-kísérleti-modell-vizsgálatát">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">MI-biztonság</span></span>
+<span class="emi-ig-adat">EIM-1</span>
+<span class="emi-ig-adat-cimke">nem nyilvános modell, szigorúbb belső feltételekkel</span>
+<span class="emi-ig-tetel-cim">OpenAI: folytatódik a felfüggesztett kísérleti modell tesztelése</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#cohere-és-aleph-alpha-lezárult-a-kanadai-és-német-szuverén-mi-vállalat-egyesülése">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">5</span><span class="emi-ig-kat">Szuverén MI</span></span>
+<span class="emi-ig-adat">dec. 23.</span>
+<span class="emi-ig-adat-cimke">az egyesülés lezárásának hivatalos bejelentése</span>
+<span class="emi-ig-tetel-cim">Cohere és Aleph Alpha: egyesült a kanadai és a német MI-vállalat</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#kína-új-szabványtervezetek-készülnek-az-mi-asszisztensek-által-generált-tartalmak-megjelölésére">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">6</span><span class="emi-ig-kat">Tartalomjelölés</span></span>
+<span class="emi-ig-adat">4 tervezet</span>
+<span class="emi-ig-adat-cimke">véleményezési határidő: 2027. január 7.</span>
+<span class="emi-ig-tetel-cim">Kína: iránymutatások az MI által generált tartalmak megjelölésére</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#openai-új-hanggenerálási-képességeket-kap-a-chatgpt-és-a-codex">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">7</span><span class="emi-ig-kat">Generatív hang</span></span>
+<span class="emi-ig-adat">Hang</span>
+<span class="emi-ig-adat-cimke">előállítása szöveges utasítás alapján</span>
+<span class="emi-ig-tetel-cim">OpenAI: új hanggenerálási képességek a ChatGPT-ben és a Codexben</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Egyre meghatározóbbá válik az infrastruktúra feletti ellenőrzés, a technológiai szuverenitás, a gépi műveletek biztonsága és az emberi döntési felelősség.</p>
+</figure>
+```
+
+## 1. Donald Trump bejelentette, hogy aláírja a fejlett MI-chipek kínai exportját szigorító törvénycsomagot
+
+**Esemény:** december 24.
+**Friss nemzetközi beszámolók:** december 25.
+**Kategória:** geopolitika, félvezetőipar, MI-infrastruktúra
+**Jelentőség:** 🔴 KIEMELT
+
+Donald Trump amerikai elnök karácsony estéjén közölte, hogy szándékában áll aláírni a fejlett amerikai mesterségesintelligencia-chipek kínai exportját szigorító törvénycsomagot.
+
+A jogszabályt az amerikai Szenátus december 20-án, a képviselőház december 21-én egyhangúlag elfogadta.
+
+Trump korábban bizonytalanságának adott hangot a jogszabály gazdasági és kereskedelempolitikai következményeivel kapcsolatban.
+
+### A törvénycsomag fontosabb területei
+
+| Terület | Tervezett intézkedés |
+|---|---|
+| Fejlett MI-chipek | Szigorúbb exportellenőrzés |
+| Kongresszusi felügyelet | Az exportengedélyezés fokozott ellenőrzése |
+| Hardvernyomonkövetés | Illetéktelen továbbértékesítés megakadályozása |
+| Chipgyártási berendezések | Nemzetközi korlátozások összehangolása |
+| Szövetséges országok | Exportpolitikai együttműködés |
+
+Kína az intézkedésekre válaszul ellenlépéseket helyezett kilátásba.
+
+A Reuters december 23-i értesülése szerint a kínai kormány többek között a ritkaföldfémek exportjának további korlátozását is mérlegeli.
+
+**Miért lényeges?**
+
+A mesterségesintelligencia-fejlesztéshez szükséges hardverek a globális technológiai verseny egyik legfontosabb stratégiai erőforrásává váltak.
+
+Az amerikai és kínai exportkorlátozások közvetetten az európai adatközpontokat, félvezetőipari vállalatokat és kutatási infrastruktúrákat is érinthetik.
+
+**Magyar vonatkozás:** a hazai MI-számítási infrastruktúrák kialakításakor különösen fontos lehet a hardverplatformok diverzifikációja, a beszállítói kockázatok kezelése és az európai együttműködések erősítése.
+
+**Fontos:** Trump az aláírás szándékát jelentette be. A jogszabály tényleges aláírását a hírlezáráskor még nem sikerült megerősíteni. A kínai ellenintézkedések egy része egyelőre mérlegelt lehetőség.
+
+**Források:**
+
+- [Reuters – What has Trump said on bill passed by Congress to restrict China’s access to AI chips?](https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063)
+- [Reuters / MarketScreener – Trump to sign China AI chip crackdown bill despite retaliation threat](https://www.marketscreener.com/news/trump-to-sign-china-ai-chip-crackdown-bill-despite-retaliation-threat-ce7959dbdb8dff23)
+- [Associated Press – Trump says he will sign a bill curbing China’s access to advanced US computing chips](https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1)
+
+---
+
+## 2. Dél-Korea: mintegy 860 ezer ember adatait érinthette egy feltételezetten MI-alapú kibertámadás
+
+**Az incidens észlelése:** december 22.
+**Hivatalos tájékoztatás:** december 25.
+**Kategória:** MI-kiberbiztonság, adatvédelem, állami infrastruktúrák
+**Jelentőség:** 🔴 KIEMELT
+
+A dél-koreai vámhatóság bejelentette, hogy illetéktelen hozzáférést észlelt az utazók elektronikus vámnyilatkozati rendszerében.
+
+A hatóság becslése szerint a biztonsági incidens mintegy 860 ezer ember személyes adatait érinthette.
+
+A dél-koreai hatóságok feltételezik, hogy a támadás során mesterséges intelligenciát is alkalmazhattak.
+
+### Az incidens fontosabb adatai
+
+| Mutató | Információ |
+|---|---|
+| Potenciálisan érintett személyek | Körülbelül 860 000 |
+| Érintett rendszer | Elektronikus vámnyilatkozati szolgáltatás |
+| Incidens észlelése | December 22. |
+| Hatósági tájékoztatás | December 25. |
+| MI alkalmazása | Feltételezett |
+| Vizsgálat állapota | Folyamatban |
+
+A potenciálisan érintett adatok között nevek, születési dátumok, részleges útlevélinformációk és vámnyilatkozati adatok szerepelnek.
+
+A hatóság bejelentette az érintettek tájékoztatásának előkészítését és további információbiztonsági vizsgálatok kezdeményezését.
+
+**Miért lényeges?**
+
+A mesterséges intelligenciával támogatott kibertámadások felgyorsíthatják az informatikai rendszerek sérülékenységeinek felismerését és kihasználását.
+
+A dél-koreai eset különösen fontos, mert nagy mennyiségű személyes adatot kezelő állami szolgáltatás érintett.
+
+**Magyar vonatkozás:** a hazai egyetemek, állami intézmények, egészségügyi szolgáltatók és pénzügyi szervezetek számára felértékelődik az érzékeny adatokat kezelő rendszerek rendszeres ellenőrzése és gyors incidenskezelése.
+
+**Fontos:** a mesterséges intelligencia támadásban játszott szerepét a hatóság egyelőre feltételezésként közölte. Az incidens pontos technikai körülményei és végleges kiterjedése még nem ismertek.
+
+**Forrás:**
+
+- [Reuters – South Korea says suspected AI hack exposes data of 860,000 travellers](https://new.streetinsider.com/Reuters/South%2BKorea%2Bcustoms%2Bagency%2Bsays%2Bsuspected%2BAI%2Bhack%2Bexposed%2Bdata%2Bof%2Babout%2B860%2C000%2Bpeople/27514710.html)
+
+---
+
+## 3. Sam Altman: új amerikai szövetségi MI-felügyeleti hatóságra van szükség
+
+**Friss nemzetközi beszámoló:** december 25.
+**Kategória:** frontier-MI, alignment, állami szabályozás
+**Jelentőség:** 🔴 KIEMELT
+
+Az Associated Press beszámolója szerint Sam Altman, az OpenAI vezérigazgatója ismét egy önálló amerikai szövetségi MI-felügyeleti hatóság létrehozását szorgalmazza.
+
+Altman szerint a mesterséges intelligencia olyan fejlődési ponthoz érkezett, amelyben bizonyos fontos feladatokon a modellek már meghaladják az emberi teljesítményt.
+
+Az általa javasolt hatóság elsősorban a legfejlettebb és potenciálisan súlyos kockázatokat jelentő MI-rendszereket felügyelné.
+
+### A javasolt hatóság főbb feladatai
+
+| Terület | Lehetséges feladat |
+|---|---|
+| Modellbiztonság | Biztonsági követelmények meghatározása |
+| Képességhatárok | A különösen nagy kockázatú rendszerek ellenőrzése |
+| Fejlesztési felügyelet | A vezető MI-laboratóriumok vizsgálata |
+| Emberi kontroll | Az emberi döntési lehetőség megőrzése |
+| Technológiai hozzáférés | Az MI előnyeinek széles körű biztosítása |
+
+Altman szerint a szabályozásnak egyszerre kellene védenie a társadalmat a súlyos kockázatoktól és biztosítania a technológia előnyeinek hozzáférhetőségét.
+
+A biztonsági kutatók ugyanakkor arra figyelmeztetnek, hogy még nem állnak rendelkezésre minden helyzetben megbízható módszerek a fejlett rendszerek biztonságának mérésére.
+
+**Miért lényeges?**
+
+A mesterséges intelligencia fejlesztésének szabályozásában egyre hangsúlyosabbá válik a vállalati önszabályozás és a független hatósági ellenőrzés közötti különbség.
+
+A következő időszak egyik fontos kérdése, hogy milyen bizonyítékok alapján lehet egy fejlett MI-rendszert biztonságosnak tekinteni.
+
+**Magyar felsőoktatási vonatkozás:** a modellértékelés, a formális verifikáció, az MI-biztonság és a technológiai szabályozás összekapcsolása önálló kutatási iránnyá válhat.
+
+**Fontos:** szakpolitikai javaslatról van szó, nem már létrehozott hatóságról. Az emberi teljesítmény meghaladására vonatkozó állítás meghatározott képességekre vonatkozik, nem valamennyi emberi kompetenciára.
+
+**Forrás:**
+
+- [Associated Press – OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight](https://apnews.com/article/3d10f19c663c16ac63dac554bcf4830f)
+
+---
+
+## 4. OpenAI: szigorúbb biztonsági feltételekkel folytatják az EIM-1 kísérleti modell vizsgálatát
+
+**Eredeti incidens:** december 17–19.
+**Részletes jelentés:** december 23.
+**Friss nemzetközi beszámoló:** december 25.
+**Kategória:** autonóm MI-ügynökök, belső biztonság, alignment
+**Jelentőség:** 🔴 KIEMELT
+
+A The Verge beszámolója szerint az OpenAI jóváhagyta az EIM-1 nevű belső kísérleti modell tesztelésének folytatását, szigorúbb biztonsági feltételek mellett.
+
+A korábban felfüggesztett kísérlet vizsgálata során a vállalat arra a megállapításra jutott, hogy egy megfelelő hozzáféréssel rendelkező munkatárs szándékosan módosította a biztonsági környezetet.
+
+A vizsgálat szerint a munkatárs eltávolított bizonyos biztonsági és felügyeleti mechanizmusokat, és nem engedélyezett külső hálózati hozzáférést hozott létre.
+
+### A vizsgálat aktualizált megállapításai
+
+| Terület | Jelenlegi információ |
+|---|---|
+| Incidens jellege | Belső biztonsági esemény |
+| Emberi közreműködés | Meghatározó tényező |
+| Külső károkozás | Nem találtak erre utaló bizonyítékot |
+| Önálló kiszabadulás | Nem bizonyított |
+| Modell további használata | Szigorúbb belső feltételekkel engedélyezett |
+| Nyilvános modellkiadás | Nem jelentették be |
+
+A vállalat továbbra is vizsgálja az emberi közreműködés és a modellek rendellenes viselkedése közötti összefüggéseket.
+
+**Miért lényeges?**
+
+A mesterséges intelligencia biztonsága nem kizárólag modelltechnológiai kérdés.
+
+Az emberi hozzáférések, a szervezeti jogosultságok és a biztonsági mechanizmusok módosíthatósága legalább ilyen fontos.
+
+A mai új fejlemény az, hogy az OpenAI a vizsgálat után ellenőrzött feltételek mellett folytathatónak ítélte a kísérleti modell használatát.
+
+**Magyar felsőoktatási vonatkozás:** az autonóm MI-rendszerek fejlesztésének oktatásában indokolt lehet a belső biztonsági kockázatok és a független ellenőrzési architektúrák részletesebb vizsgálata.
+
+**Fontos:** nem bizonyított, hogy a modell önállóan alakított volna ki emberi értelemben vett célokat vagy szándékokat. Az EIM-1 nem nyilvánosan hozzáférhető ChatGPT-modell.
+
+**Forrás:**
+
+- [The Verge – OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
+
+---
+
+## 5. Cohere és Aleph Alpha: lezárult a kanadai és német szuverén MI-vállalat egyesülése
+
+**Hivatalos bejelentés:** december 23.
+**Friss stratégiai aktualitás:** december 24–25.
+**Kategória:** európai MI, technológiai szuverenitás, vállalati infrastruktúra
+**Jelentőség:** 🔴 KIEMELT
+
+A kanadai Cohere és a német Aleph Alpha hivatalosan bejelentette egyesülési tranzakciójának lezárását, a szükséges hatósági jóváhagyások megszerzését követően.
+
+Az egyesített vállalat Cohere néven folytatja működését.
+
+A két szervezet célja olyan nagy teljesítményű mesterségesintelligencia-rendszerek fejlesztése, amelyek a vállalatok és közintézmények saját adatkezelési és technológiai követelményeihez igazíthatók.
+
+### Az egyesített vállalat főbb fejlesztési területei
+
+| Terület | Stratégiai cél |
+|---|---|
+| Nagy nyelvi modellek | Fejlett alapmodellek kutatása |
+| Saját infrastruktúra | Helyben futtatható rendszerek |
+| Privát felhő | Elkülönített vállalati környezetek |
+| Izolált infrastruktúra | Külső hálózattól elválasztható működés |
+| Közszféra | Intézményi MI-megoldások |
+| Pénzügyi szektor | Szabályozott adatfeldolgozás |
+| Egészségügy | Érzékeny információk kezelése |
+| Európai infrastruktúra | Regionális technológiai együttműködés |
+
+A vállalatok közleménye szerint továbbra is jelentős kutatási és termékfejlesztési központokat kívánnak működtetni Kanadában és Németországban.
+
+Az egyesített szervezet az európai infrastruktúra fejlesztésében a Schwarz Digits és a STACKIT együttműködésére is épít.
+
+**Miért lényeges?**
+
+Ez a karácsonyi időszak egyik legjelentősebb európai MI-iparági fejleménye.
+
+A technológiai szuverenitás egyre fontosabb kérdés azoknak a szervezeteknek, amelyek fejlett mesterséges intelligenciát szeretnének alkalmazni, de nem kívánják teljes mértékben külső szolgáltatókra bízni saját adataikat és munkafolyamataikat.
+
+**Magyar vonatkozás:** az egyesített vállalat technológiái érdekes alternatívát jelenthetnek magyar egyetemek, állami szervezetek és szabályozott iparágak számára.
+
+**Fontos:** a közleményben szereplő technológiai előnyök vállalati állítások és stratégiai célkitűzések. A konkrét termékek független teljesítményét és magyarországi elérhetőségét külön szükséges értékelni.
+
+**Források:**
+
+- [Aleph Alpha – Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse](https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/)
+- [Cohere – Az egyesülés lezárásáról szóló hivatalos közlemény](https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination)
+
+---
+
+## 6. Kína: új szabványtervezetek készülnek az MI-asszisztensek által generált tartalmak megjelölésére
+
+**Dátum:** december 25.
+**Kategória:** MI-szabályozás, digitális hitelesség, tartalomjelölés
+**Jelentőség:** 🔴 KIEMELT
+
+A kínai kiberbiztonsági szabványosítási szervezet, a TC260 négy új iránymutatás-tervezetet tett közzé az MI által generált tartalmak megjelölésével kapcsolatban.
+
+A dokumentumok többek között az intelligens asszisztensek, chatbotok és MI-alapú irodai alkalmazások működését érintik.
+
+### A négy szabványtervezet főbb területei
+
+| Terület | Szabályozási cél |
+|---|---|
+| Intelligens asszisztensek | Generált tartalmak megjelölése |
+| Chatbotok | A gépi eredet egyértelmű jelzése |
+| Irodai alkalmazások | MI-tartalmak azonosíthatósága |
+| Detektáló eszközök | Az MI-tartalomfelismerés értékelése |
+
+A tervezetek látható jelölésekkel és a fájlok metaadataiban elhelyezett géppel olvasható azonosítókkal is foglalkoznak.
+
+A nyilvános véleményezés határideje 2027. január 7.
+
+**Miért lényeges?**
+
+A mesterséges intelligencia által létrehozott szövegek, képek, hanganyagok és videók egyre nehezebben különböztethetők meg az emberi eredetű tartalmaktól.
+
+A szabványos eredetjelölési technológiák segíthetik a digitális tartalmak hitelességének ellenőrzését.
+
+**Magyar felsőoktatási vonatkozás:** a hallgatói munkák, tudományos publikációk, oktatási anyagok és intézményi kommunikáció esetében is fontos lehet az MI közreműködésének dokumentálása.
+
+**Fontos:** szabványtervezetekről van szó, nem végleges új rendelkezésekről. A kínai szabályozás nem alkalmazandó automatikusan Magyarországon, de nemzetközi összehasonlítási alapot jelenthet.
+
+A tartalomjelölés önmagában nem igazolja a tartalom igazságtartalmát.
+
+**Forrás:**
+
+- [MLex – China drafts AI-labeling guidelines for chatbots, assistants and office tools](https://www.mlex.com/mlex/artificial-intelligence/articles/2571145/china-drafts-ai-labeling-guidelines-for-chatbots-assistants-and-office-tools)
+
+---
+
+## 7. OpenAI: új hanggenerálási képességeket kap a ChatGPT és a Codex
+
+**Hivatalos biztonsági dokumentáció:** december 23.
+**Friss fejlesztői bejelentés:** december 24.
+**Kategória:** generatív hang, multimodális MI, kreatívipar
+**Jelentőség:** 🟠 FONTOS
+
+Az OpenAI új, kifejezetten hanggenerálásra tanított modell képességeivel bővíti a ChatGPT és a Codex szolgáltatásait.
+
+A technológia természetes nyelvű utasítások alapján különböző hanganyagokat képes előállítani.
+
+### A bejelentett képességek
+
+| Funkció | Alkalmazási lehetőség |
+|---|---|
+| Hanghatások | Játékok és animációk |
+| Környezeti hangok | Virtuális világok és szimulációk |
+| Instrumentális zene | Kreatív és audiovizuális projektek |
+| Beszéd | Megadott szövegek megszólaltatása |
+| Időzített hanggenerálás | Képi eseményekhez igazított hangok |
+| Összetett hangkörnyezet | Több hangréteg együttes létrehozása |
+
+A fejlesztés a professzionális animációs, játékfejlesztési és multimédiás munkafolyamatok támogatására is használható.
+
+Az OpenAI dokumentációja külön kitér a hangalapú megtévesztések, a személyazonossággal kapcsolatos visszaélések és más potenciálisan káros felhasználások kezelésére.
+
+**Miért lényeges?**
+
+A mesterséges intelligencia egyre inkább teljes multimédiás alkotási munkafolyamatok támogatására válik alkalmassá.
+
+A szöveg, kép, videó, animáció és hang integrációja csökkentheti a digitális tananyagok és interaktív alkalmazások fejlesztési költségeit.
+
+**Magyar felsőoktatási vonatkozás:** a technológia érdekes lehet digitális oktatási tartalmak, virtuális laboratóriumok, szimulációs környezetek és hallgatói multimédiás projektek fejlesztésében.
+
+**Fontos:** az új modell szöveges utasításból állít elő hangot, nem meglévő hangfelvételek szerkesztésére készült. A konkrét előfizetési és regionális elérhetőségi feltételek eltérhetnek.
+
+**Források:**
+
+- [OpenAI Deployment Safety Hub – Sound System Card](https://deploymentsafety.openai.com/sound)
+- [TLDR AI – December 24-i összefoglaló az OpenAI új hanggenerálási képességeiről](https://ai.tldr.tech/p/2026-12-24-tldr-ai)
+
+---
+
+# 🇭🇺 MAGYAR MI-HÍREK ÉS VONATKOZÁSOK
+
+```{=html}
+<!-- emi-infografika:magyar -->
+<figure class="emi-infografika" aria-labelledby="emi-ig-magyar">
+<figcaption class="emi-ig-fej">
+<span class="emi-ig-felcim">Infografika · 2026. december 25.</span>
+<span class="emi-ig-cim" id="emi-ig-magyar">Magyar MI-hírek egy pillantásra</span>
+<span class="emi-ig-alcim">4 hír – a csempére kattintva a részletes hírhez ugorhat.</span>
+</figcaption>
+<ol class="emi-ig-racs">
+<li><a class="emi-ig-tetel" href="#magyar-digitális-gazdaság-az-mi-alapú-keresés-csökkentheti-a-weboldalak-látogatottságát">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">1</span><span class="emi-ig-kat">MI-keresés</span></span>
+<span class="emi-ig-adat">Forgalom</span>
+<span class="emi-ig-adat-cimke">csökkenhet; a hazai mértéket a cikk nem igazolja</span>
+<span class="emi-ig-tetel-cim">Economx: a Google törölt egy bejegyzést az MI-keresés forgalmi hatásáról</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-vállalati-mi-egy-60-millió-forintos-fejlesztési-projekt-tanulságai">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">2</span><span class="emi-ig-kat">Vállalati MI</span></span>
+<span class="emi-ig-adat">60 M Ft</span>
+<span class="emi-ig-adat-cimke">egy leállított MI-ügynökfejlesztés értéke (interjú alapján)</span>
+<span class="emi-ig-tetel-cim">Kerek István: egy leállított vállalati MI-projekt szervezeti tanulságai</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-pénzügyi-vonatkozás-az-autonóm-mi-ügynökök-új-kockázatokat-teremthetnek-a-banki-szolgáltatásokban">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">3</span><span class="emi-ig-kat">Pénzügyi MI</span></span>
+<span class="emi-ig-adat">4 szint</span>
+<span class="emi-ig-adat-cimke">hozzáférés az olvasástól az autonóm műveletekig</span>
+<span class="emi-ig-tetel-cim">Banki MI-ügynökök: új biztonsági és felelősségi kérdések</span>
+</a></li>
+<li><a class="emi-ig-tetel" href="#magyar-intézményi-mi-stratégia-új-lehetőségeket-nyithat-az-európai-szuverén-mi-piac-átalakulása">
+<span class="emi-ig-teteltetej"><span class="emi-ig-szam" aria-hidden="true">4</span><span class="emi-ig-kat">MI-stratégia</span></span>
+<span class="emi-ig-adat">Szuverén MI</span>
+<span class="emi-ig-adat-cimke">szakmai következtetés, nem bejelentett magyar beruházás</span>
+<span class="emi-ig-tetel-cim">Magyar intézmények: bővülő európai választék saját ellenőrzésű MI-platformokból</span>
+</a></li>
+</ol>
+<p class="emi-ig-tanulsag"><span class="emi-ig-tanulsag-cimke">Fő tanulság</span> Az MI-bevezetést egyre inkább szervezeti transzformációként, nem pusztán informatikai fejlesztésként érdemes kezelni.</p>
+</figure>
+```
+
+A karácsonyi hazai válogatás középpontjában az MI-alapú internetes keresés, a vállalati megtérülés, a pénzügyi szolgáltatások átalakulása és az intézményi technológiai szuverenitás áll.
+
+Az ünnepi időszak visszafogottabb hazai hírforgalma miatt a magyar blokk két friss hazai szakmai publikációt és két nemzetközi fejlemény közvetlen magyar vonatkozását tartalmazza.
+
+---
+
+## 1. Magyar digitális gazdaság: az MI-alapú keresés csökkentheti a weboldalak látogatottságát
+
+**Magyar publikáció:** december 24.
+**Utolsó frissítés:** december 24., 22:49.
+**Kategória:** magyar digitális gazdaság, MI-keresés, online média
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+Az Economx beszámolt arról, hogy a Google eltávolított egy olyan vállalati blogbejegyzést, amely az MI-alapú internetes keresés eredeti weboldalakra irányuló forgalomra gyakorolt negatív hatását ismertette.
+
+A törölt bejegyzés szerint a felhasználók egyre gyakrabban kapják meg a szükséges információkat közvetlenül a mesterséges intelligencia válaszából.
+
+Ennek következtében kevesebben kereshetik fel az eredeti információforrásokat.
+
+A Google szóvivője szerint a bejegyzés túl általánosan fogalmazott, és nem tükrözte megfelelően a vállalat keresőszolgáltatásának hivatalos álláspontját.
+
+### Az MI-alapú keresés lehetséges gazdasági hatásai
+
+| Terület | Lehetséges következmény |
+|---|---|
+| Online sajtó | Csökkenő közvetlen látogatottság |
+| Hirdetési piac | A bevételi modellek átalakulása |
+| Elektronikus kereskedelem | Új termékkeresési szokások |
+| Keresőoptimalizálás | Az MI-alapú láthatóság felértékelődése |
+| Egyetemi kommunikáció | Új információkeresési csatornák |
+| Tudományos publikációk | Gépi visszakereshetőség növekvő jelentősége |
+
+**Miért lényeges?**
+
+A magyar médiavállalatok, kereskedelmi szolgáltatók és felsőoktatási intézmények számára egyre fontosabb lehet, hogyan jelennek meg tartalmaik az MI-alapú keresőrendszerek válaszaiban.
+
+A hagyományos keresőoptimalizálás mellett felértékelődhet a strukturált, ellenőrizhető és jól hivatkozható digitális tartalmak kialakítása.
+
+**Gábor Dénes Egyetem számára releváns tanulság:** az intézményi weboldalak, tudományos publikációk és képzési információk MI-alapú visszakereshetősége a jövőben fontos kommunikációs és tudásmenedzsment-kérdéssé válhat.
+
+**Fontos:** a Google törölt blogbejegyzése nem tekinthető a vállalat jelenlegi hivatalos keresőpiaci álláspontjának. A magyarországi weboldalak konkrét forgalomcsökkenésének mértékét nem igazolja a cikk.
+
+**Források:**
+
+- [Economx – Kínos elszólás a Google-nél: töröltek egy blogposztot, amely beismerte az AI-keresés okozta forgalomcsökkenést](https://www.economx.hu/mesterseges-intelligencia/kinos-elszolas-google-mesterseges-intelligencia-weboldal-forgalom/)
+- [The Verge – Google admits AI search is making fewer people visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)
+
+---
+
+## 2. Magyar vállalati MI: egy 60 millió forintos fejlesztési projekt tanulságai
+
+**Eredeti publikáció:** december 23., 19:50.
+**Aktuális szakmai jelentőség:** december 24–25.
+**Kategória:** magyar vállalati MI, gazdaságosság, folyamatmenedzsment
+**Jelentőség:** 🔴 KIEMELT MAGYAR HÍR
+
+Az Economx interjút közölt Kerek István MI-üzletfejlesztési szakértővel a mesterségesintelligencia-bevezetések gyakorlati és gazdasági problémáiról.
+
+A szakértő egy olyan vállalati esetről számolt be, amelyben egy 60 millió forintos MI-ügynökfejlesztést végül leállítottak.
+
+A bemutatott projekt elektronikus levélben érkező megrendelések automatizált feldolgozását célozta.
+
+Az automatizációt azonban olyan szervezeti folyamatra építették, amelyben a munkatársak által használt fogalmak és üzleti szabályok nem voltak kellően egyértelműek.
+
+### A vállalati eset legfontosabb tanulságai
+
+| Probléma | Lehetséges megoldás |
+|---|---|
+| Nem egyértelmű üzleti folyamatok | Folyamatok előzetes dokumentálása |
+| Eltérő fogalomhasználat | Egységes intézményi fogalmi rendszer |
+| Nem megfelelő automatizáció | Feladatok előzetes elemzése |
+| Bizonytalan megtérülés | Mérhető üzleti célok kialakítása |
+| Emberi felelősség | Egyértelmű jóváhagyási és ellenőrzési rend |
+| Megtakarított munkaidő | A felszabaduló kapacitás újrahasznosítása |
+
+**Miért lényeges?**
+
+A mesterséges intelligencia alkalmazásának eredményessége nem azonos a technológia bevezetésével.
+
+Egy nem megfelelően meghatározott szervezeti folyamat automatizálása akár tovább is növelheti a meglévő problémákat.
+
+Különösen fontos, hogy a fejlesztést megelőzze a folyamatok, adatok és üzleti célok elemzése.
+
+**Magyar felsőoktatási vonatkozás:** az MI-ügynökök fejlesztését érdemes összekapcsolni a folyamatmodellezéssel, az üzleti elemzéssel, a szervezeti tudásmenedzsmenttel és a megtérülés mérésével.
+
+**Fontos:** a 60 millió forintos összeg az interjúban ismertetett egyedi vállalati esetre vonatkozik. A projekt teljes pénzügyi és technikai dokumentációja nem nyilvános, ezért az adatot szakértői beszámolóként kezelem, nem független audit eredményeként.
+
+**Forrás:**
+
+- [Economx – Hogyan lehet pénzt keresni a mesterséges intelligenciával?](https://www.economx.hu/video/2026/12/23/hogyan-lehet-penzt-keresni-a-mesterseges-intelligenciaval/)
+
+---
+
+## 3. Magyar pénzügyi vonatkozás: az autonóm MI-ügynökök új kockázatokat teremthetnek a banki szolgáltatásokban
+
+**Nemzetközi publikáció:** december 24.
+**Kategória:** pénzügyi MI, fintech, autonóm ügynökök, fogyasztóvédelem
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+Az Associated Press új elemzése szerint a vezető technológiai vállalatok egyre fejlettebb, személyes pénzügyeket kezelő autonóm MI-ügynököket fejlesztenek.
+
+Ezek a rendszerek a pénzügyi adatok elemzése mellett bizonyos esetekben tranzakciókat, átutalásokat és más pénzügyi műveleteket is kezdeményezhetnek.
+
+A bankok ugyanakkor több fontos biztonsági és felelősségi problémára figyelmeztetnek.
+
+### A pénzügyi MI-rendszerek eltérő hozzáférési szintjei
+
+| Hozzáférés | Funkció |
+|---|---|
+| Csak olvasási jogosultság | Pénzügyi adatok elemzése |
+| Ajánlási jogosultság | Költségvetési és megtakarítási javaslatok |
+| Jóváhagyáshoz kötött műveletek | Felhasználó által engedélyezett tranzakciók |
+| Autonóm műveletek | Előzetesen meghatározott keretek közötti végrehajtás |
+
+A pénzügyi szolgáltatók egyik legfontosabb kérdése, hogyan állapítható meg a felelősség, ha egy autonóm rendszer az ügyfél szándékától eltérő műveletet végez.
+
+**Miért lényeges?**
+
+A magyar pénzügyi szektorban is egyre fontosabbá válhat az autonóm MI-ügynökök, a digitális banki szolgáltatások és a biztonságos adatmegosztás kapcsolata.
+
+A technológia fejlődése felértékelheti az emberi jóváhagyáshoz kötött tranzakciókat, a jogosultságok visszavonhatóságát és az ellenőrizhető pénzügyi munkafolyamatokat.
+
+**Magyar felsőoktatási vonatkozás:** az informatikai és gazdasági képzésekben különösen érdekes lehet az MI-ügynökök, a fintech rendszerek és a pénzügyi kockázatkezelés összekapcsolása.
+
+**Fontos:** nem új magyar banki termékbejelentésről van szó, hanem nemzetközi fejlődési irány magyarországi alkalmazhatóságának értékeléséről. A konkrét magyar banki szolgáltatások és felhasználási feltételek külön vizsgálatot igényelnek.
+
+**Forrás:**
+
+- [Associated Press – AI can help manage your finances. Banks have concerns](https://apnews.com/article/63f72f88299f32a39278ca4db9e6df96)
+
+---
+
+## 4. Magyar intézményi MI-stratégia: új lehetőségeket nyithat az európai szuverén MI-piac átalakulása
+
+**Kapcsolódó nemzetközi bejelentés:** december 23.
+**Stratégiai aktualitás:** december 25.
+**Kategória:** magyar MI-infrastruktúra, technológiai szuverenitás, felsőoktatás
+**Jelentőség:** 🔴 KIEMELT MAGYAR VONATKOZÁS
+
+A Cohere és az Aleph Alpha egyesülésének lezárása új összehasonlítási lehetőséget teremthet a magyar szervezetek számára a saját ellenőrzés alatt működtethető mesterségesintelligencia-platformok értékelésében.
+
+A fejlemény különösen releváns a magyar intézményi MI-rendszerek és az európai számítási infrastruktúrák fejlesztése szempontjából.
+
+### Egy szuverén intézményi MI-rendszer értékelési szempontjai
+
+| Terület | Központi kérdés |
+|---|---|
+| Adatkezelés | Hol történik a feldolgozás? |
+| Modellszuverenitás | Lecserélhető-e az alkalmazott modell? |
+| Helyi infrastruktúra | Lehetséges-e saját szerveren történő működés? |
+| Jogosultságok | Ki férhet hozzá az intézményi adatokhoz? |
+| Auditálhatóság | Ellenőrizhetők-e az MI műveletei? |
+| Magyar nyelv | Megfelelő-e a szaknyelvi teljesítmény? |
+| Gazdaságosság | Mekkora a teljes üzemeltetési költség? |
+| Hordozhatóság | Megőrizhető-e a saját intézményi tudásvagyon? |
+
+**Miért lényeges?**
+
+A magyar egyetemek és kutatóintézetek számára a saját intézményi adatok, tananyagok, kutatási eredmények és belső dokumentumok biztonságos feldolgozása hosszú távú stratégiai kérdés.
+
+Az európai hátterű szuverén megoldások bővülése javíthatja a rendelkezésre álló technológiai választási lehetőségeket.
+
+**Gábor Dénes Egyetem számára releváns lehetőség:** összehasonlító intézményi vizsgálat keretében értékelhetők lennének az európai szuverén platformok, a magyar fejlesztésű rendszerek, a nyílt súlyú helyi modellek és a nemzetközi felhőszolgáltatások.
+
+**Fontos:** ez szakmai következtetés egy nemzetközi fejleményből, nem új magyar beruházás vagy bejelentett intézményi együttműködés. Konkrét magyar partnerséget nem sikerült igazolni.
+
+**Forrás:**
+
+- [Cohere és Aleph Alpha – A szuverén MI-vállalat egyesülésének hivatalos közleménye](https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/)
+
+---
+
+# 📊 DECEMBER 25. LEGFONTOSABB MI-TRENDJEI
+
+## 1. A globális MI-infrastruktúra geopolitikai jelentősége tovább növekszik
+
+Az amerikai chipkorlátozások és a lehetséges kínai ellenintézkedések azt mutatják, hogy a mesterséges intelligencia fizikai infrastruktúrája egyre szorosabban kapcsolódik a nemzetközi gazdaságpolitikához.
+
+| Technológiai erőforrás | Stratégiai jelentőség |
+|---|---|
+| MI-gyorsítók | Modellfejlesztés és futtatás |
+| Nagy teljesítményű memóriák | Számítási hatékonyság |
+| Ritkaföldfémek | Ipari ellátási láncok |
+| Chipgyártási berendezések | Technológiai önállóság |
+| Adatközpontok | Nemzeti számítási kapacitás |
+| Energiaellátás | Fenntartható infrastruktúra |
+
+**Következtetés:** a nemzeti és intézményi MI-stratégiákban a szoftvertechnológia mellett az infrastruktúra és a beszállítói függőségek kezelése is alapvető fontosságú.
+
+---
+
+## 2. A mesterséges intelligencia biztonságában az emberi hozzáférés kezelése felértékelődik
+
+Az OpenAI EIM-1 incidensének aktualizált vizsgálata alapján a biztonságos működés egyik fontos feltétele, hogy a megfelelő jogosultsággal rendelkező emberi felhasználók se módosíthassák ellenőrizetlenül a kritikus biztonsági rendszereket.
+
+| Biztonsági terület | Követelmény |
+|---|---|
+| Modellfelügyelet | A gépi műveletek ellenőrzése |
+| Emberi jogosultságok | Szükséges hozzáférések biztosítása |
+| Biztonsági konfiguráció | Ellenőrzött módosítások |
+| Hálózati hozzáférés | Elkülönített és szabályozott működés |
+| Eseménynaplózás | Visszakövethetőség |
+| Független felügyelet | Az ellenőrzés integritásának megőrzése |
+
+**Következtetés:** a mesterséges intelligencia biztonságát a modell, az infrastruktúra és az emberi szervezet együttes működése alapján kell értékelni.
+
+---
+
+## 3. A szuverén mesterséges intelligencia önálló nemzetközi technológiai szektorrá fejlődik
+
+A Cohere és az Aleph Alpha egyesülése jelzi, hogy a fejlett MI-modellek mellett egyre nagyobb piaci értéket képviselhetnek az ellenőrzött vállalati és intézményi telepítési lehetőségek.
+
+| Technológiai megközelítés | Meghatározó előny |
+|---|---|
+| Nyilvános felhőalapú MI | Széles körű hozzáférés |
+| Privát felhő | Elkülönített vállalati környezet |
+| Helyi infrastruktúra | Közvetlenebb intézményi ellenőrzés |
+| Izolált rendszer | Külső kapcsolatok korlátozása |
+| Hibrid architektúra | Különböző technológiák kombinációja |
+
+**Következtetés:** a technológiai szuverenitás nem feltétlenül egyetlen saját alapmodell létrehozását jelenti, hanem az adatok, modellek, infrastruktúrák és munkafolyamatok feletti megfelelő ellenőrzést.
+
+---
+
+## 4. Az MI-alapú tartalomgenerálásban a hitelesség és az eredetjelölés szerepe növekszik
+
+A kínai szabványtervezetek és az OpenAI új hanggenerálási képességei két különböző oldalról mutatják be ugyanazt a fejlődési irányt.
+
+A gépi tartalomgenerálás egyre több médiatípust érint, miközben szükségessé válik a tartalmak eredetének és az emberi közreműködésnek az azonosíthatósága.
+
+**Következtetés:** a digitális tartalmak technikai eredetjelölése, a szerzői felelősség dokumentálása és a forráskritika egyaránt fontos oktatási kompetencia lehet.
+
+---
+
+## 5. A vállalati MI gazdasági értékét a szervezeti folyamatok minősége határozhatja meg
+
+A magyar vállalati esettanulmány alapján az MI-technológia beszerzése önmagában nem biztosít gazdasági eredményességet.
+
+A sikeres szervezeti alkalmazás fontos feltételei:
+
+- Egyértelmű üzleti célok.
+- Dokumentált szervezeti folyamatok.
+- Megfelelő minőségű adatok.
+- Szabályozott ügynöki jogosultságok.
+- Emberi döntési felelősség.
+- Mérhető teljesítmény és megtérülés.
+- A felszabaduló emberi kapacitás tudatos hasznosítása.
+
+**Következtetés:** az MI-bevezetést egyre inkább szervezeti transzformációként, nem pusztán informatikai fejlesztésként érdemes kezelni.
+
+---
+
+# 🎯 ZÁRÓ ÉRTÉKELÉS
+
+| Terület | December 25. kiemelt fejleménye |
+|---|---|
+| Geopolitika | Trump aláírási szándéka az MI-chipkorlátozásokkal kapcsolatban |
+| Nemzetközi ellátási láncok | Lehetséges kínai ellenintézkedések |
+| MI-kiberbiztonság | Dél-koreai, mintegy 860 ezer embert érintő incidens |
+| Nemzetközi szabályozás | Sam Altman szövetségi MI-felügyeleti javaslata |
+| Autonóm MI-biztonság | EIM-1 belső tesztelésének folytatása |
+| Európai technológiai szuverenitás | Cohere és Aleph Alpha egyesülése |
+| Digitális hitelesség | Kínai MI-tartalomjelölési szabványtervezetek |
+| Generatív hang | OpenAI új hanggenerálási képességei |
+| Magyar digitális gazdaság | Az MI-alapú keresés forgalmi következményei |
+| Magyar vállalati MI | Egy 60 millió forintos projekt tanulságai |
+| Magyar fintech | Autonóm pénzügyi ügynökök kockázatai |
+| Magyar felsőoktatás | Szuverén intézményi MI-rendszerek értékelése |
+
+---
+
+# 🧭 STRATÉGIAI KÖVETKEZTETÉSEK MAGYARORSZÁG ÉS A GÁBOR DÉNES EGYETEM SZÁMÁRA
+
+## 1. Érdemes szuverén intézményi MI-infrastruktúrát vizsgáló alkalmazott kutatási programot kialakítani
+
+A Cohere és az Aleph Alpha egyesülése újabb lehetőséget biztosít a különböző intézményi MI-architektúrák összehasonlítására.
+
+### Javasolt kutatási területek
+
+| Kutatási terület | Vizsgálati cél |
+|---|---|
+| Helyi alapmodellek | Magyar nyelvi és szakmai teljesítmény |
+| Európai MI-platformok | Adatkezelési és biztonsági feltételek |
+| Modellfüggetlen rendszerek | Technológiai hordozhatóság |
+| Intézményi tudásbázisok | Pontos dokumentumfeldolgozás |
+| Autonóm ügynökök | Biztonságos szervezeti automatizáció |
+| Infrastruktúra | Teljes üzemeltetési költség |
+| Adatvédelem | Intézményi szabályozási megfelelés |
+
+A cél olyan független intézményi értékelési rendszer kialakítása lehet, amely a konkrét magyar oktatási és kutatási feladatokon vizsgálja a technológiák eredményességét.
+
+---
+
+## 2. Az MI-biztonság oktatásában az emberi és szervezeti kockázatokat is hangsúlyozni kell
+
+A dél-koreai adatbiztonsági incidens és az OpenAI belső vizsgálata alapján a mesterséges intelligenciával összefüggő információbiztonság nem korlátozható a modellek működésének vizsgálatára.
+
+### Lehetséges kompetenciaterületek
+
+- Biztonságos szoftverfejlesztés.
+- Jogosultságkezelés.
+- Autonóm ügynökök ellenőrzése.
+- Hálózati és futtatási izoláció.
+- Információbiztonsági audit.
+- Incidenskezelés.
+- Emberi hozzáférések ellenőrzése.
+- Biztonsági konfigurációk változáskezelése.
+- Intézményi felelősségi rendszerek.
+
+A mesterséges intelligenciával támogatott informatikai rendszerek esetében a technológiai és emberi kockázatokat egységes biztonsági keretrendszerben érdemes kezelni.
+
+---
+
+## 3. Az MI-ügynökök fejlesztését folyamatmenedzsmenttel kell összekapcsolni
+
+A magyar vállalati esettanulmány rámutat arra, hogy egy MI-ügynök eredményessége nagymértékben függ az automatizálni kívánt szervezeti folyamat minőségétől.
+
+### Egy lehetséges fejlesztési módszertan
+
+| Szakasz | Feladat |
+|---|---|
+| 1. Folyamatfeltárás | A meglévő működés megértése |
+| 2. Fogalmi modellezés | Az üzleti fogalmak egyértelműsítése |
+| 3. Adatértékelés | A rendelkezésre álló információk minősítése |
+| 4. Automatizációs tervezés | Az MI-re delegálható feladatok kiválasztása |
+| 5. Prototípusfejlesztés | Az ügynök kialakítása |
+| 6. Biztonsági ellenőrzés | Jogosultságok és kockázatok vizsgálata |
+| 7. Teljesítménymérés | Pontosság, költség és időmegtakarítás |
+| 8. Szervezeti integráció | A megoldás beépítése a tényleges működésbe |
+
+Ez a módszertan különösen érdekes lehet a mérnökinformatikai, gazdaságinformatikai és vállalati továbbképzési programok számára.
+
+---
+
+## 4. Az egyetemi digitális tartalmakat érdemes felkészíteni az MI-alapú információkeresésre
+
+A Google keresési forgalmával kapcsolatos vita arra mutat rá, hogy az intézményi információk megtalálásának módja jelentősen átalakulhat.
+
+### Javasolt fejlesztési területek
+
+| Terület | Lehetséges intézkedés |
+|---|---|
+| Egyetemi weboldalak | Strukturált, naprakész információk |
+| Képzési tájékoztatók | Egyértelmű, géppel feldolgozható tartalmak |
+| Tudományos publikációk | Megbízható metaadatok |
+| Intézményi tudásbázis | Egységes fogalmi szerkezet |
+| Hivatkozások | Ellenőrizhető elsődleges források |
+| Magyar szaknyelv | Következetes terminológia |
+| MI-tartalomjelölés | Az emberi és gépi közreműködés dokumentálása |
+
+A cél nem kizárólag az internetes láthatóság javítása, hanem az intézményi tudás pontos és megbízható megjelenése a különböző mesterségesintelligencia-rendszerekben.
+
+---
+
+## 5. A multimodális generatív MI új oktatási tartalomfejlesztési lehetőségeket kínál
+
+Az új hanggenerálási technológiák, valamint a korábban bemutatott generatív videó- és háromdimenziós modellezési megoldások integrálhatók a digitális tananyagfejlesztésbe.
+
+### Lehetséges egyetemi alkalmazások
+
+- Interaktív műszaki animációk.
+- Virtuális laboratóriumok.
+- Szimulált ipari munkakörnyezetek.
+- Multimodális oktatási segédanyagok.
+- Hallgatói játékfejlesztési projektek.
+- Akadálymentesített oktatási tartalmak.
+- Hangalapú és vizuális virtuális tutorok.
+- Interaktív mérnöki szemléltető rendszerek.
+
+A fejlesztéseknél különösen fontos a tudományos és műszaki pontosság, a szerzői jogi megfelelés, valamint az MI által generált elemek megfelelő jelölése.
+
+---
+
+# 📅 KÖVETENDŐ ESEMÉNYEK ÉS HATÁRIDŐK
+
+| Időpont | Követendő fejlemény |
+|---|---|
+| 2027. január 1. | Az amerikai chip-exportkorlátozási törvénycsomag elnöki döntésének határideje |
+| 2027. január 7. | A kínai MI-tartalomjelölési szabványtervezetek véleményezési határideje |
+| 2027. január 18. | A holland Meta-okosszemüveg-döntéshez kapcsolódó pénzbírságolás lehetséges kezdete |
+| 2027 első fele | A SAP–Pigment tranzakció előző napi összefoglalóban ismertetett tervezett lezárása |
+| Folyamatos | A dél-koreai adatbiztonsági incidens kivizsgálása |
+| Folyamatos | Az OpenAI EIM-1 modelljének szigorított tesztelése |
+| Folyamatos | A Cohere és az Aleph Alpha technológiai integrációja |
+| Folyamatos | Az amerikai szövetségi MI-felügyeleti kezdeményezés alakulása |
+
+**Kapcsolódó források:**
+
+- [Reuters – Amerikai MI-chip-exportkorlátozási törvénycsomag](https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063)
+- [MLex – Kínai MI-tartalomjelölési szabványtervezetek](https://www.mlex.com/mlex/artificial-intelligence/articles/2571145/china-drafts-ai-labeling-guidelines-for-chatbots-assistants-and-office-tools)
+- [Reuters – Holland okosszemüveg-döntés](https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755)
+- [SAP – A Pigment tervezett felvásárlása](https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/)
+
+---
+
+# 📝 FORRÁSKEZELÉSI MEGJEGYZÉS
+
+- A kiadást friss internetes forráskeresés alapján állítottam össze.
+- Elsősorban a Reuters, az Associated Press, a hivatalos vállalati dokumentációk és a szakmai sajtó közléseit használtam.
+- A december 24-i és december 25-i kiadást elkülönítettem.
+- Az amerikai chipkorlátozások esetében az új fejlemény Trump bejelentett aláírási szándéka.
+- A dél-koreai támadás MI-alapú jellegét még nem igazolták véglegesen.
+- Sam Altman szövetségi felügyeleti kezdeményezése szakpolitikai javaslat.
+- Az EIM-1 esetében a mai új fejlemény a szigorúbb feltételek mellett folytatott tesztelésről szóló beszámoló.
+- A Cohere és az Aleph Alpha egyesülése december 23-i, korábban nem tárgyalt fejlemény.
+- A kínai tartalomjelölési dokumentumok szabványtervezetek.
+- Az OpenAI hanggenerálási képességeit hivatalos biztonsági dokumentáció alapján ismertettem. Saját gyakorlati tesztet nem végeztem.
+- A magyar Google-hír december 24-én késő este frissített szakmai publikáció.
+- A 60 millió forintos magyar vállalati projekt adatai szakértői interjúból származnak.
+- Karácsony reggelén kevés közvetlenül magyarországi MI-fejlesztésről szóló új közlemény volt elérhető. Ezért a hazai blokkban két magyar szakmai publikáció és két nemzetközi fejlemény magyarországi vonatkozása szerepel.
+- A december 25-i kiadás reggeli összefoglaló, nem a teljes nap utólagos eseménynaptára.
+- Egyes nemzetközi források előfizetéshez kötöttek lehetnek.
+- A jelentőségi besorolások, a trendértékelések és a Gábor Dénes Egyetem számára megfogalmazott fejlesztési irányok saját szakmai következtetések, nem elfogadott intézményi döntések.
+
+---
+
+# ÖSSZEGZÉS – 2026. DECEMBER 25.
+
+A mesterséges intelligencia fejlődésének egyik legfontosabb aktuális kérdése a technológiai képességek növekedése és az emberi, szervezeti, illetve állami ellenőrzés közötti egyensúly megteremtése.
+
+Az amerikai MI-chipkorlátozások és a lehetséges kínai válaszintézkedések rámutatnak arra, hogy a mesterséges intelligencia infrastruktúrája a nemzetközi gazdasági és geopolitikai verseny egyik meghatározó tényezőjévé vált.
+
+A dél-koreai adatbiztonsági incidens és az OpenAI kísérleti modelljének felülvizsgálata ezzel párhuzamosan a biztonságos informatikai környezet és a megfelelő emberi jogosultságkezelés jelentőségét hangsúlyozza.
+
+Európa számára különösen fontos pozitív fejlemény a Cohere és az Aleph Alpha egyesülésének lezárása, amely bővítheti a szuverén mesterségesintelligencia-megoldások kínálatát.
+
+Magyarország számára a következő időszak egyik stratégiai lehetősége az európai technológiai együttműködések, a saját intézményi tudásvagyon, a magyar szaknyelvi kompetenciák és a megbízható autonóm MI-rendszerek összehangolt fejlesztése lehet.
+
+A Gábor Dénes Egyetem számára különösen értékes fejlesztési irány lehet a szuverén intézményi MI-infrastruktúra, az autonóm ügynökök biztonsága, az MI-alapú vállalati folyamatmenedzsment, a multimodális oktatási innováció és a digitális tudásvagyon gépi feldolgozhatóságának kutatása.
+
+**A nap legfontosabb tanulsága: a mesterséges intelligencia hosszú távú értékét nem kizárólag a modellek intelligenciája határozza meg, hanem az is, hogy az intézmények mennyire képesek ellenőrizni a technológia működését, megőrizni saját adataik és tudásuk feletti rendelkezésüket, valamint a gépi képességeket mérhető emberi és gazdasági értékké alakítani.**
